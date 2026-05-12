@@ -1,0 +1,2137 @@
+Customer_ID,Churn_Probability,Risk_Tier,CLV_Tier,KMeans_Label,Revenue,Review_Rating,Recommended_Action
+3359,0.9999,Critical,Low CLV,Potential,295.0,3.4,Offer Subscription — Email Campaign
+2340,0.9999,Critical,Low CLV,Potential,325.0,3.4,Offer Subscription — Email Campaign
+3799,0.9999,Critical,Low CLV,Potential,144.0,3.2,Offer Subscription — Email Campaign
+3144,0.9999,Critical,Low CLV,Potential,22.0,2.9,Offer Subscription — Email Campaign
+2611,0.9999,Critical,Low CLV,Potential,93.0,3.1,Offer Subscription — Email Campaign
+1457,0.9999,Critical,Medium CLV,Potential,270.0,2.7,Offer Subscription — Email Campaign
+1646,0.9999,Critical,Low CLV,Potential,64.8,2.8,Offer Subscription — Email Campaign
+3258,0.9999,Critical,Medium CLV,Potential,392.0,3.3,Offer Subscription — Email Campaign
+2327,0.9999,Critical,Low CLV,Potential,126.0,2.6,Offer Subscription — Email Campaign
+3808,0.9999,Critical,Low CLV,Potential,78.0,2.9,Offer Subscription — Email Campaign
+2851,0.9999,Critical,Low CLV,Potential,79.0,3.0,Offer Subscription — Email Campaign
+2083,0.9999,Critical,Low CLV,Potential,445.0,2.9,Offer Subscription — Email Campaign
+3268,0.9999,Critical,Low CLV,Potential,225.0,3.0,Offer Subscription — Email Campaign
+2495,0.9999,Critical,Low CLV,Potential,81.0,2.6,Offer Subscription — Email Campaign
+3179,0.9999,Critical,Low CLV,Potential,170.0,2.7,Offer Subscription — Email Campaign
+2155,0.9999,Critical,Medium CLV,Potential,296.0,3.4,Offer Subscription — Email Campaign
+1733,0.9999,Critical,Low CLV,Potential,100.0,2.6,Offer Subscription — Email Campaign
+2910,0.9999,Critical,High CLV,Potential,390.0,3.0,Priority Retention — Personal Outreach + Discount
+1790,0.9999,Critical,Low CLV,Potential,68.0,3.0,Offer Subscription — Email Campaign
+2751,0.9999,Critical,Low CLV,Potential,198.0,2.7,Offer Subscription — Email Campaign
+3733,0.9999,Critical,Low CLV,Potential,368.0,3.3,Offer Subscription — Email Campaign
+1935,0.9999,Critical,Low CLV,Potential,215.0,2.7,Offer Subscription — Email Campaign
+2440,0.9999,Critical,Low CLV,Potential,88.0,2.8,Offer Subscription — Email Campaign
+1748,0.9999,Critical,Low CLV,Potential,46.0,2.9,Offer Subscription — Email Campaign
+2009,0.9999,Critical,Low CLV,Potential,96.0,2.5,Offer Subscription — Email Campaign
+2640,0.9999,Critical,Low CLV,Potential,175.0,2.6,Offer Subscription — Email Campaign
+3459,0.9999,Critical,Low CLV,Potential,148.0,3.4,Offer Subscription — Email Campaign
+1115,0.9999,Critical,Low CLV,Potential,90.0,2.6,Offer Subscription — Email Campaign
+3776,0.9999,Critical,Low CLV,Potential,126.0,2.7,Offer Subscription — Email Campaign
+2686,0.9999,Critical,Low CLV,Potential,100.0,2.7,Offer Subscription — Email Campaign
+3400,0.9999,Critical,Low CLV,Potential,165.0,3.3,Offer Subscription — Email Campaign
+3773,0.9999,Critical,Low CLV,Potential,52.0,3.1,Offer Subscription — Email Campaign
+1585,0.9999,Critical,Medium CLV,Potential,171.0,3.1,Offer Subscription — Email Campaign
+2740,0.9999,Critical,High CLV,Potential,400.0,2.5,Priority Retention — Personal Outreach + Discount
+3712,0.9999,Critical,Low CLV,Potential,186.0,3.2,Offer Subscription — Email Campaign
+4579,0.9999,Critical,Medium CLV,Potential,195.0,1.0,Offer Subscription — Email Campaign
+3513,0.9999,Critical,Low CLV,Potential,230.0,3.4,Offer Subscription — Email Campaign
+3361,0.9999,Critical,Low CLV,Potential,243.0,3.3,Offer Subscription — Email Campaign
+3222,0.9999,Critical,High CLV,Potential,380.0,3.2,Priority Retention — Personal Outreach + Discount
+1511,0.9999,Critical,Low CLV,Potential,54.0,3.0,Offer Subscription — Email Campaign
+2802,0.9999,Critical,Low CLV,Potential,224.0,2.6,Offer Subscription — Email Campaign
+1241,0.9999,Critical,Low CLV,Potential,71.1,2.9,Offer Subscription — Email Campaign
+2947,0.9999,Critical,Low CLV,Potential,231.0,2.8,Offer Subscription — Email Campaign
+2796,0.9999,Critical,Low CLV,Potential,35.0,3.4,Offer Subscription — Email Campaign
+2346,0.9999,Critical,Low CLV,Potential,32.0,3.3,Offer Subscription — Email Campaign
+3688,0.9999,Critical,Low CLV,Potential,220.0,2.9,Offer Subscription — Email Campaign
+3806,0.9999,Critical,Medium CLV,Potential,228.0,3.1,Offer Subscription — Email Campaign
+1631,0.9999,Critical,Low CLV,Potential,86.4,2.9,Offer Subscription — Email Campaign
+2319,0.9999,Critical,Low CLV,Potential,84.0,3.1,Offer Subscription — Email Campaign
+1849,0.9999,Critical,Medium CLV,Potential,219.0,2.7,Offer Subscription — Email Campaign
+3891,0.9999,Critical,High CLV,Potential,324.0,2.6,Priority Retention — Personal Outreach + Discount
+1059,0.9999,Critical,Low CLV,Potential,59.4,3.1,Offer Subscription — Email Campaign
+3858,0.9999,Critical,Low CLV,Potential,21.0,3.1,Offer Subscription — Email Campaign
+3735,0.9999,Critical,Low CLV,Potential,264.0,3.4,Offer Subscription — Email Campaign
+2599,0.9999,Critical,Medium CLV,Potential,172.0,3.3,Offer Subscription — Email Campaign
+2764,0.9999,Critical,Medium CLV,Potential,208.0,2.9,Offer Subscription — Email Campaign
+1311,0.9999,Critical,Medium CLV,Potential,212.4,3.1,Offer Subscription — Email Campaign
+1472,0.9999,Critical,Low CLV,Potential,127.8,2.8,Offer Subscription — Email Campaign
+1352,0.9999,Critical,Low CLV,Potential,83.7,2.8,Offer Subscription — Email Campaign
+3805,0.9999,Critical,Low CLV,Potential,154.0,2.7,Offer Subscription — Email Campaign
+2204,0.9999,Critical,Low CLV,Potential,79.0,3.1,Offer Subscription — Email Campaign
+2456,0.9999,Critical,High CLV,Potential,392.0,3.4,Priority Retention — Personal Outreach + Discount
+2260,0.9999,Critical,Low CLV,Potential,192.0,3.3,Offer Subscription — Email Campaign
+3073,0.9999,Critical,Medium CLV,Potential,392.0,3.1,Offer Subscription — Email Campaign
+1973,0.9999,Critical,Low CLV,Potential,31.0,3.3,Offer Subscription — Email Campaign
+3644,0.9999,Critical,Medium CLV,Potential,192.0,3.2,Offer Subscription — Email Campaign
+2353,0.9999,Critical,Medium CLV,Potential,138.0,2.8,Offer Subscription — Email Campaign
+4119,0.9999,Critical,High CLV,Potential,1172.44,1.0,Priority Retention — Personal Outreach + Discount
+1056,0.9999,Critical,Low CLV,Potential,97.2,3.3,Offer Subscription — Email Campaign
+1845,0.9999,Critical,Low CLV,Potential,104.0,2.7,Offer Subscription — Email Campaign
+4605,0.9999,Critical,Medium CLV,Potential,325.0,3.0,Offer Subscription — Email Campaign
+3646,0.9999,Critical,Low CLV,Potential,180.0,3.4,Offer Subscription — Email Campaign
+2282,0.9999,Critical,Low CLV,Potential,54.0,3.0,Offer Subscription — Email Campaign
+1621,0.9999,Critical,Low CLV,Potential,126.9,3.1,Offer Subscription — Email Campaign
+4555,0.9999,Critical,High CLV,Potential,707.36,2.0,Priority Retention — Personal Outreach + Discount
+3900,0.9999,Critical,Low CLV,Potential,162.0,3.1,Offer Subscription — Email Campaign
+1765,0.9999,Critical,Low CLV,Potential,280.0,3.0,Offer Subscription — Email Campaign
+2902,0.9999,Critical,Low CLV,Potential,86.0,2.6,Offer Subscription — Email Campaign
+3612,0.9999,Critical,Medium CLV,Potential,246.0,2.9,Offer Subscription — Email Campaign
+2186,0.9999,Critical,Low CLV,Potential,128.0,2.5,Offer Subscription — Email Campaign
+2664,0.9999,Critical,Low CLV,Potential,260.0,2.9,Offer Subscription — Email Campaign
+1482,0.9999,Critical,Low CLV,Potential,59.4,3.3,Offer Subscription — Email Campaign
+3879,0.9999,Critical,Low CLV,Potential,84.0,3.4,Offer Subscription — Email Campaign
+3820,0.9999,Critical,Medium CLV,Potential,396.0,2.9,Offer Subscription — Email Campaign
+1598,0.9999,Critical,Low CLV,Potential,75.6,2.6,Offer Subscription — Email Campaign
+2508,0.9999,Critical,Medium CLV,Potential,144.0,2.9,Offer Subscription — Email Campaign
+4503,0.9999,Critical,Low CLV,Potential,65.0,1.0,Offer Subscription — Email Campaign
+1822,0.9999,Critical,Low CLV,Potential,159.0,2.8,Offer Subscription — Email Campaign
+2177,0.9999,Critical,Low CLV,Potential,455.0,3.4,Offer Subscription — Email Campaign
+2296,0.9999,Critical,Low CLV,Potential,22.0,2.9,Offer Subscription — Email Campaign
+3667,0.9999,Critical,Low CLV,Potential,250.0,3.0,Offer Subscription — Email Campaign
+1258,0.9999,Critical,Low CLV,Potential,301.5,3.0,Offer Subscription — Email Campaign
+2004,0.9999,Critical,Low CLV,Potential,288.0,3.1,Offer Subscription — Email Campaign
+4072,0.9999,Critical,Medium CLV,Potential,175.5,1.0,Offer Subscription — Email Campaign
+1557,0.9999,Critical,Medium CLV,Potential,256.5,2.7,Offer Subscription — Email Campaign
+4651,0.9999,Critical,Medium CLV,Potential,175.5,3.0,Offer Subscription — Email Campaign
+4519,0.9999,Critical,Medium CLV,Potential,265.38,1.0,Offer Subscription — Email Campaign
+2108,0.9999,Critical,Low CLV,Potential,150.0,3.3,Offer Subscription — Email Campaign
+2357,0.9999,Critical,Low CLV,Potential,290.0,3.0,Offer Subscription — Email Campaign
+1308,0.9999,Critical,Low CLV,Potential,86.4,3.1,Offer Subscription — Email Campaign
+2721,0.9999,Critical,Medium CLV,Potential,208.0,2.8,Offer Subscription — Email Campaign
+3681,0.9999,Critical,Low CLV,Potential,108.0,2.9,Offer Subscription — Email Campaign
+1432,0.9999,Critical,Medium CLV,Potential,396.0,2.9,Offer Subscription — Email Campaign
+3198,0.9999,Critical,Low CLV,Potential,213.0,3.2,Offer Subscription — Email Campaign
+2100,0.9999,Critical,Medium CLV,Potential,312.0,2.9,Offer Subscription — Email Campaign
+1452,0.9999,Critical,Low CLV,Potential,91.8,2.5,Offer Subscription — Email Campaign
+1640,0.9999,Critical,Low CLV,Potential,117.0,3.3,Offer Subscription — Email Campaign
+2885,0.9999,Critical,Low CLV,Potential,200.0,3.4,Offer Subscription — Email Campaign
+4891,0.9999,Critical,High CLV,Potential,325.0,2.0,Priority Retention — Personal Outreach + Discount
+4412,0.9997,Critical,High CLV,Champion,4372.16,2.0,Priority Retention — Personal Outreach + Discount
+2785,0.9996,Critical,Low CLV,At-Risk,210.0,3.1,Offer Subscription — Email Campaign
+1518,0.9996,Critical,Low CLV,At-Risk,73.8,3.4,Offer Subscription — Email Campaign
+2897,0.9996,Critical,Low CLV,At-Risk,91.0,3.3,Offer Subscription — Email Campaign
+2909,0.9996,Critical,Low CLV,At-Risk,261.0,3.1,Offer Subscription — Email Campaign
+3452,0.9996,Critical,Low CLV,At-Risk,219.0,3.0,Offer Subscription — Email Campaign
+2070,0.9996,Critical,Low CLV,At-Risk,246.0,3.4,Offer Subscription — Email Campaign
+1550,0.9996,Critical,Low CLV,At-Risk,148.5,2.9,Offer Subscription — Email Campaign
+2673,0.9996,Critical,Low CLV,At-Risk,28.0,2.9,Offer Subscription — Email Campaign
+2294,0.9996,Critical,Low CLV,At-Risk,136.0,3.3,Offer Subscription — Email Campaign
+1630,0.9996,Critical,Low CLV,At-Risk,158.4,3.3,Offer Subscription — Email Campaign
+1976,0.9996,Critical,Low CLV,At-Risk,154.0,2.9,Offer Subscription — Email Campaign
+3591,0.9996,Critical,Low CLV,At-Risk,261.0,2.9,Offer Subscription — Email Campaign
+3417,0.9996,Critical,Low CLV,At-Risk,265.0,3.2,Offer Subscription — Email Campaign
+2420,0.9996,Critical,Low CLV,At-Risk,120.0,2.7,Offer Subscription — Email Campaign
+1141,0.9996,Critical,Low CLV,At-Risk,140.4,2.6,Offer Subscription — Email Campaign
+3029,0.9996,Critical,Low CLV,At-Risk,200.0,3.0,Offer Subscription — Email Campaign
+3888,0.9996,Critical,Low CLV,At-Risk,68.0,2.7,Offer Subscription — Email Campaign
+3857,0.9996,Critical,Low CLV,At-Risk,234.0,2.5,Offer Subscription — Email Campaign
+2518,0.9996,Critical,Low CLV,At-Risk,152.0,2.9,Offer Subscription — Email Campaign
+3701,0.9996,Critical,Low CLV,At-Risk,168.0,3.4,Offer Subscription — Email Campaign
+1412,0.9996,Critical,Low CLV,At-Risk,108.0,2.8,Offer Subscription — Email Campaign
+3416,0.9996,Critical,Low CLV,At-Risk,272.0,3.0,Offer Subscription — Email Campaign
+1932,0.9996,Critical,Low CLV,At-Risk,42.0,2.7,Offer Subscription — Email Campaign
+1492,0.9996,Critical,Low CLV,At-Risk,243.0,2.7,Offer Subscription — Email Campaign
+3523,0.9996,Critical,Low CLV,At-Risk,255.0,3.2,Offer Subscription — Email Campaign
+2214,0.9996,Critical,High CLV,At-Risk,376.0,2.9,Priority Retention — Personal Outreach + Discount
+2997,0.9996,Critical,Low CLV,At-Risk,364.0,2.9,Offer Subscription — Email Campaign
+3762,0.9996,Critical,Low CLV,At-Risk,150.0,2.8,Offer Subscription — Email Campaign
+2500,0.9996,Critical,Low CLV,At-Risk,365.0,3.1,Offer Subscription — Email Campaign
+1999,0.9996,Critical,Low CLV,At-Risk,90.0,3.4,Offer Subscription — Email Campaign
+2831,0.9996,Critical,Low CLV,At-Risk,180.0,2.9,Offer Subscription — Email Campaign
+2625,0.9996,Critical,Low CLV,At-Risk,118.0,3.3,Offer Subscription — Email Campaign
+1334,0.9996,Critical,Low CLV,At-Risk,248.4,2.7,Offer Subscription — Email Campaign
+2175,0.9996,Critical,Low CLV,At-Risk,147.0,2.9,Offer Subscription — Email Campaign
+3553,0.9996,Critical,Low CLV,At-Risk,198.0,2.9,Offer Subscription — Email Campaign
+1642,0.9996,Critical,Low CLV,At-Risk,28.8,3.4,Offer Subscription — Email Campaign
+2726,0.9996,Critical,Low CLV,At-Risk,297.0,2.7,Offer Subscription — Email Campaign
+3635,0.9996,Critical,Low CLV,At-Risk,44.0,3.3,Offer Subscription — Email Campaign
+2055,0.9996,Critical,Low CLV,At-Risk,112.0,2.9,Offer Subscription — Email Campaign
+3763,0.9996,Critical,Low CLV,At-Risk,376.0,2.9,Offer Subscription — Email Campaign
+3235,0.9996,Critical,Low CLV,At-Risk,96.0,2.5,Offer Subscription — Email Campaign
+1960,0.9996,Critical,Low CLV,At-Risk,360.0,3.1,Offer Subscription — Email Campaign
+2848,0.9996,Critical,Low CLV,At-Risk,63.0,2.8,Offer Subscription — Email Campaign
+2867,0.9996,Critical,Low CLV,At-Risk,300.0,3.1,Offer Subscription — Email Campaign
+3316,0.9996,Critical,Low CLV,At-Risk,136.0,2.9,Offer Subscription — Email Campaign
+2369,0.9996,Critical,Low CLV,At-Risk,190.0,3.3,Offer Subscription — Email Campaign
+1946,0.9996,Critical,Low CLV,At-Risk,152.0,2.9,Offer Subscription — Email Campaign
+1720,0.9996,Critical,Low CLV,At-Risk,117.0,3.2,Offer Subscription — Email Campaign
+2059,0.9996,Critical,Low CLV,At-Risk,294.0,3.3,Offer Subscription — Email Campaign
+3869,0.9996,Critical,Low CLV,At-Risk,58.0,3.3,Offer Subscription — Email Campaign
+2689,0.9996,Critical,Low CLV,At-Risk,63.0,2.9,Offer Subscription — Email Campaign
+2080,0.9996,Critical,Low CLV,At-Risk,48.0,3.1,Offer Subscription — Email Campaign
+3666,0.9996,Critical,Low CLV,At-Risk,77.0,3.4,Offer Subscription — Email Campaign
+4049,0.9996,Critical,High CLV,At-Risk,1440.5500000000002,1.0,Priority Retention — Personal Outreach + Discount
+3012,0.9996,Critical,Low CLV,At-Risk,280.0,3.0,Offer Subscription — Email Campaign
+1537,0.9996,Critical,Low CLV,At-Risk,73.8,2.6,Offer Subscription — Email Campaign
+1987,0.9996,Critical,Low CLV,At-Risk,48.0,3.4,Offer Subscription — Email Campaign
+1997,0.9996,Critical,Low CLV,At-Risk,27.0,3.3,Offer Subscription — Email Campaign
+3706,0.9996,Critical,Low CLV,At-Risk,130.0,3.2,Offer Subscription — Email Campaign
+1502,0.9996,Critical,Low CLV,At-Risk,148.5,2.7,Offer Subscription — Email Campaign
+3132,0.9996,Critical,Low CLV,At-Risk,295.0,2.9,Offer Subscription — Email Campaign
+4371,0.9996,Critical,High CLV,At-Risk,2222.53,3.0,Priority Retention — Personal Outreach + Discount
+2750,0.9996,Critical,Medium CLV,At-Risk,265.0,3.4,Offer Subscription — Email Campaign
+1681,0.9996,Critical,Low CLV,At-Risk,185.0,3.4,Offer Subscription — Email Campaign
+1591,0.9996,Critical,Low CLV,At-Risk,288.0,3.0,Offer Subscription — Email Campaign
+4147,0.9996,Critical,High CLV,At-Risk,677.2,1.0,Priority Retention — Personal Outreach + Discount
+1691,0.9996,Critical,Low CLV,At-Risk,60.0,3.2,Offer Subscription — Email Campaign
+2984,0.9996,Critical,Low CLV,At-Risk,220.0,2.8,Offer Subscription — Email Campaign
+1735,0.9996,Critical,Low CLV,At-Risk,196.0,3.1,Offer Subscription — Email Campaign
+3465,0.9996,Critical,Low CLV,At-Risk,177.0,2.7,Offer Subscription — Email Campaign
+2390,0.9996,Critical,Low CLV,At-Risk,174.0,3.1,Offer Subscription — Email Campaign
+3208,0.9996,Critical,Low CLV,At-Risk,58.0,2.7,Offer Subscription — Email Campaign
+3605,0.9996,Critical,Low CLV,At-Risk,86.0,3.3,Offer Subscription — Email Campaign
+1420,0.9996,Critical,Low CLV,At-Risk,67.5,2.6,Offer Subscription — Email Campaign
+1872,0.9996,Critical,Medium CLV,At-Risk,192.0,2.7,Offer Subscription — Email Campaign
+2003,0.9996,Critical,Low CLV,At-Risk,130.0,2.7,Offer Subscription — Email Campaign
+3560,0.9996,Critical,Low CLV,At-Risk,100.0,3.0,Offer Subscription — Email Campaign
+2051,0.9996,Critical,Low CLV,At-Risk,96.0,3.4,Offer Subscription — Email Campaign
+3669,0.9996,Critical,Low CLV,At-Risk,213.0,3.2,Offer Subscription — Email Campaign
+1138,0.9996,Critical,Low CLV,At-Risk,163.8,2.8,Offer Subscription — Email Campaign
+2299,0.9996,Critical,Low CLV,At-Risk,348.0,2.9,Offer Subscription — Email Campaign
+2115,0.9996,Critical,Low CLV,At-Risk,102.0,2.9,Offer Subscription — Email Campaign
+3160,0.9996,Critical,Low CLV,At-Risk,89.0,2.9,Offer Subscription — Email Campaign
+4247,0.9996,Critical,Medium CLV,At-Risk,292.5,1.0,Offer Subscription — Email Campaign
+3729,0.9996,Critical,Low CLV,At-Risk,62.0,3.0,Offer Subscription — Email Campaign
+1374,0.9996,Critical,Low CLV,At-Risk,180.0,2.6,Offer Subscription — Email Campaign
+2756,0.9996,Critical,Low CLV,At-Risk,97.0,3.3,Offer Subscription — Email Campaign
+2724,0.9996,Critical,Low CLV,At-Risk,147.0,2.9,Offer Subscription — Email Campaign
+4424,0.9996,Critical,High CLV,Champion,2202.89,1.0,Priority Retention — Personal Outreach + Discount
+3011,0.9996,Critical,Low CLV,At-Risk,45.0,3.3,Offer Subscription — Email Campaign
+3145,0.9996,Critical,Low CLV,At-Risk,70.0,2.6,Offer Subscription — Email Campaign
+3315,0.9996,Critical,Medium CLV,At-Risk,470.0,3.3,Offer Subscription — Email Campaign
+1593,0.9996,Critical,Low CLV,At-Risk,224.1,3.3,Offer Subscription — Email Campaign
+1361,0.9996,Critical,Low CLV,At-Risk,116.1,2.8,Offer Subscription — Email Campaign
+1655,0.9996,Critical,Low CLV,At-Risk,45.0,2.6,Offer Subscription — Email Campaign
+3877,0.9996,Critical,Low CLV,At-Risk,170.0,2.6,Offer Subscription — Email Campaign
+2998,0.9996,Critical,Low CLV,At-Risk,80.0,2.7,Offer Subscription — Email Campaign
+4063,0.9995,Critical,Medium CLV,At-Risk,121.05,1.0,Offer Subscription — Email Campaign
+1166,0.9995,Critical,Low CLV,Loyal,230.4,2.9,Offer Subscription — Email Campaign
+4569,0.9995,Critical,Low CLV,Loyal,117.0,2.0,Offer Subscription — Email Campaign
+2773,0.9992,Critical,Medium CLV,At-Risk,376.0,3.5,Offer Subscription — Email Campaign
+3013,0.9992,Critical,Low CLV,At-Risk,260.0,3.5,Offer Subscription — Email Campaign
+2995,0.9992,Critical,Low CLV,At-Risk,300.0,3.5,Offer Subscription — Email Campaign
+2678,0.9991,Critical,Low CLV,At-Risk,129.0,3.8,Offer Subscription — Email Campaign
+1772,0.9991,Critical,Low CLV,At-Risk,410.0,4.7,Offer Subscription — Email Campaign
+1911,0.9991,Critical,Low CLV,At-Risk,152.0,3.8,Offer Subscription — Email Campaign
+2623,0.9991,Critical,Low CLV,At-Risk,150.0,4.9,Offer Subscription — Email Campaign
+1877,0.9991,Critical,Low CLV,At-Risk,108.0,2.6,Offer Subscription — Email Campaign
+1119,0.9991,Critical,Low CLV,At-Risk,175.5,4.9,Offer Subscription — Email Campaign
+3184,0.9991,Critical,Low CLV,At-Risk,112.0,3.5,Offer Subscription — Email Campaign
+1752,0.9991,Critical,Low CLV,Lost,40.0,3.2,Offer Subscription — Email Campaign
+3533,0.9991,Critical,Medium CLV,At-Risk,136.0,4.6,Offer Subscription — Email Campaign
+2635,0.9991,Critical,Low CLV,At-Risk,232.0,3.2,Offer Subscription — Email Campaign
+2302,0.9991,Critical,Low CLV,At-Risk,80.0,2.9,Offer Subscription — Email Campaign
+1950,0.9991,Critical,Low CLV,At-Risk,240.0,4.7,Offer Subscription — Email Campaign
+2546,0.9991,Critical,Low CLV,At-Risk,250.0,3.9,Offer Subscription — Email Campaign
+3476,0.9991,Critical,Low CLV,At-Risk,176.0,4.4,Offer Subscription — Email Campaign
+3374,0.9991,Critical,Low CLV,At-Risk,104.0,3.5,Offer Subscription — Email Campaign
+3312,0.9991,Critical,Low CLV,At-Risk,156.0,4.0,Offer Subscription — Email Campaign
+2680,0.9991,Critical,Low CLV,At-Risk,136.0,3.8,Offer Subscription — Email Campaign
+3392,0.9991,Critical,Low CLV,At-Risk,171.0,3.7,Offer Subscription — Email Campaign
+1859,0.9991,Critical,Low CLV,At-Risk,276.0,4.9,Offer Subscription — Email Campaign
+3561,0.9991,Critical,Low CLV,At-Risk,96.0,3.5,Offer Subscription — Email Campaign
+4152,0.9991,Critical,Medium CLV,At-Risk,260.0,1.0,Offer Subscription — Email Campaign
+4188,0.9991,Critical,Medium CLV,At-Risk,195.0,3.7,Offer Subscription — Email Campaign
+3720,0.9991,Critical,Low CLV,At-Risk,182.0,4.1,Offer Subscription — Email Campaign
+1244,0.9991,Critical,Low CLV,At-Risk,62.1,3.0,Offer Subscription — Email Campaign
+3379,0.9991,Critical,Low CLV,At-Risk,300.0,4.5,Offer Subscription — Email Campaign
+3183,0.9991,Critical,Low CLV,At-Risk,388.0,3.6,Offer Subscription — Email Campaign
+3415,0.9991,Critical,Low CLV,At-Risk,282.0,4.9,Offer Subscription — Email Campaign
+1673,0.9991,Critical,High CLV,At-Risk,328.5,3.8,Priority Retention — Personal Outreach + Discount
+4270,0.9991,Critical,High CLV,At-Risk,1162.0500000000002,3.7,Priority Retention — Personal Outreach + Discount
+4654,0.9991,Critical,Medium CLV,At-Risk,520.92,3.7,Offer Subscription — Email Campaign
+2472,0.9991,Critical,Low CLV,At-Risk,332.0,4.3,Offer Subscription — Email Campaign
+3261,0.9991,Critical,Low CLV,At-Risk,180.0,4.5,Offer Subscription — Email Campaign
+1271,0.9991,Critical,Low CLV,At-Risk,88.2,3.3,Offer Subscription — Email Campaign
+1351,0.9991,Critical,Low CLV,At-Risk,319.5,4.3,Offer Subscription — Email Campaign
+3726,0.9991,Critical,Low CLV,At-Risk,300.0,4.4,Offer Subscription — Email Campaign
+3327,0.9991,Critical,Low CLV,At-Risk,475.0,4.3,Offer Subscription — Email Campaign
+1743,0.9991,Critical,Low CLV,At-Risk,400.0,4.3,Offer Subscription — Email Campaign
+3564,0.9991,Critical,Low CLV,At-Risk,270.0,4.9,Offer Subscription — Email Campaign
+3376,0.9991,Critical,Medium CLV,At-Risk,392.0,4.9,Offer Subscription — Email Campaign
+1135,0.9991,Critical,Low CLV,At-Risk,291.6,3.7,Offer Subscription — Email Campaign
+2524,0.9991,Critical,Low CLV,At-Risk,48.0,3.4,Offer Subscription — Email Campaign
+3832,0.9991,Critical,Low CLV,At-Risk,258.0,4.0,Offer Subscription — Email Campaign
+3569,0.9991,Critical,Low CLV,At-Risk,284.0,4.8,Offer Subscription — Email Campaign
+4297,0.9991,Critical,High CLV,At-Risk,1365.05,5.0,Priority Retention — Personal Outreach + Discount
+2224,0.9991,Critical,Low CLV,At-Risk,325.0,4.7,Offer Subscription — Email Campaign
+2136,0.9991,Critical,Low CLV,At-Risk,470.0,4.6,Offer Subscription — Email Campaign
+4123,0.9991,Critical,High CLV,Champion,2036.16,2.0,Priority Retention — Personal Outreach + Discount
+1984,0.9991,Critical,Low CLV,At-Risk,291.0,2.6,Offer Subscription — Email Campaign
+4540,0.9991,Critical,High CLV,At-Risk,1605.67,3.7,Priority Retention — Personal Outreach + Discount
+2266,0.9991,Critical,Low CLV,At-Risk,188.0,3.9,Offer Subscription — Email Campaign
+3876,0.9991,Critical,Low CLV,At-Risk,153.0,3.3,Offer Subscription — Email Campaign
+1309,0.9991,Critical,Low CLV,At-Risk,136.8,4.4,Offer Subscription — Email Campaign
+2109,0.9991,Critical,Low CLV,At-Risk,230.0,4.2,Offer Subscription — Email Campaign
+3395,0.9991,Critical,Low CLV,At-Risk,392.0,4.2,Offer Subscription — Email Campaign
+1729,0.9991,Critical,Low CLV,At-Risk,240.0,4.3,Offer Subscription — Email Campaign
+2800,0.9991,Critical,Low CLV,At-Risk,267.0,3.9,Offer Subscription — Email Campaign
+2094,0.9991,Critical,Low CLV,At-Risk,182.0,4.2,Offer Subscription — Email Campaign
+1670,0.9991,Critical,Low CLV,At-Risk,106.2,2.7,Offer Subscription — Email Campaign
+1449,0.9991,Critical,Medium CLV,At-Risk,427.5,3.6,Offer Subscription — Email Campaign
+1533,0.9991,Critical,Low CLV,At-Risk,207.0,4.4,Offer Subscription — Email Campaign
+1222,0.9991,Critical,Low CLV,At-Risk,248.4,4.5,Offer Subscription — Email Campaign
+2973,0.9991,Critical,Low CLV,At-Risk,195.0,4.2,Offer Subscription — Email Campaign
+1992,0.9991,Critical,Low CLV,At-Risk,145.0,3.7,Offer Subscription — Email Campaign
+1856,0.9991,Critical,Low CLV,At-Risk,380.0,4.7,Offer Subscription — Email Campaign
+2062,0.9991,Critical,Low CLV,At-Risk,280.0,2.6,Offer Subscription — Email Campaign
+2798,0.9991,Critical,Low CLV,At-Risk,84.0,3.5,Offer Subscription — Email Campaign
+3699,0.9991,Critical,Low CLV,At-Risk,162.0,4.0,Offer Subscription — Email Campaign
+1209,0.9991,Critical,Low CLV,At-Risk,180.0,3.7,Offer Subscription — Email Campaign
+2879,0.9991,Critical,Low CLV,At-Risk,258.0,4.3,Offer Subscription — Email Campaign
+2594,0.9991,Critical,Low CLV,At-Risk,180.0,4.7,Offer Subscription — Email Campaign
+2914,0.9991,Critical,Low CLV,At-Risk,83.0,3.5,Offer Subscription — Email Campaign
+1788,0.9991,Critical,Low CLV,At-Risk,190.0,4.9,Offer Subscription — Email Campaign
+2807,0.9991,Critical,Low CLV,Lost,78.0,2.7,Offer Subscription — Email Campaign
+2566,0.9991,Critical,Low CLV,At-Risk,215.0,3.6,Offer Subscription — Email Campaign
+2479,0.9991,Critical,Low CLV,At-Risk,279.0,4.8,Offer Subscription — Email Campaign
+2954,0.9991,Critical,Low CLV,At-Risk,164.0,4.8,Offer Subscription — Email Campaign
+2836,0.9991,Critical,Low CLV,At-Risk,168.0,4.9,Offer Subscription — Email Campaign
+1438,0.9991,Critical,Low CLV,At-Risk,349.2,4.2,Offer Subscription — Email Campaign
+1924,0.9991,Critical,Medium CLV,At-Risk,180.0,4.3,Offer Subscription — Email Campaign
+2890,0.9991,Critical,Low CLV,At-Risk,172.0,3.3,Offer Subscription — Email Campaign
+4010,0.9991,Critical,Medium CLV,At-Risk,371.9,3.7,Offer Subscription — Email Campaign
+3498,0.9991,Critical,Low CLV,At-Risk,240.0,4.3,Offer Subscription — Email Campaign
+2693,0.9991,Critical,Low CLV,At-Risk,180.0,4.2,Offer Subscription — Email Campaign
+4479,0.9991,Critical,High CLV,At-Risk,1580.96,3.7,Priority Retention — Personal Outreach + Discount
+3038,0.9991,Critical,Low CLV,At-Risk,220.0,4.8,Offer Subscription — Email Campaign
+2956,0.9991,Critical,Low CLV,Lost,67.0,2.6,Offer Subscription — Email Campaign
+1158,0.9991,Critical,Low CLV,At-Risk,118.8,4.4,Offer Subscription — Email Campaign
+4405,0.9991,Critical,High CLV,At-Risk,292.5,3.7,Priority Retention — Personal Outreach + Discount
+1769,0.9991,Critical,Low CLV,At-Risk,135.0,3.9,Offer Subscription — Email Campaign
+3623,0.9991,Critical,Low CLV,At-Risk,123.0,4.3,Offer Subscription — Email Campaign
+2622,0.9991,Critical,Low CLV,At-Risk,230.0,3.0,Offer Subscription — Email Campaign
+1868,0.9991,Critical,Low CLV,At-Risk,156.0,3.4,Offer Subscription — Email Campaign
+1839,0.9991,Critical,Low CLV,At-Risk,120.0,4.1,Offer Subscription — Email Campaign
+2309,0.9991,Critical,Low CLV,At-Risk,243.0,3.4,Offer Subscription — Email Campaign
+2882,0.9991,Critical,Low CLV,At-Risk,270.0,4.2,Offer Subscription — Email Campaign
+3408,0.9991,Critical,Low CLV,At-Risk,230.0,2.6,Offer Subscription — Email Campaign
+1387,0.9991,Critical,Medium CLV,At-Risk,252.0,4.0,Offer Subscription — Email Campaign
+2655,0.9991,Critical,Low CLV,At-Risk,280.0,4.1,Offer Subscription — Email Campaign
+4580,0.9991,Critical,High CLV,At-Risk,1478.28,3.0,Priority Retention — Personal Outreach + Discount
+1467,0.9991,Critical,Low CLV,At-Risk,319.5,4.5,Offer Subscription — Email Campaign
+2562,0.9991,Critical,Low CLV,At-Risk,40.0,2.7,Offer Subscription — Email Campaign
+2118,0.9991,Critical,Low CLV,At-Risk,140.0,3.8,Offer Subscription — Email Campaign
+1978,0.9991,Critical,Low CLV,Lost,49.0,2.6,Offer Subscription — Email Campaign
+2978,0.9991,Critical,Low CLV,At-Risk,141.0,3.4,Offer Subscription — Email Campaign
+2576,0.9991,Critical,Low CLV,At-Risk,288.0,4.0,Offer Subscription — Email Campaign
+3094,0.9991,Critical,Low CLV,At-Risk,189.0,4.8,Offer Subscription — Email Campaign
+3752,0.9991,Critical,Low CLV,At-Risk,194.0,4.2,Offer Subscription — Email Campaign
+3579,0.9991,Critical,Low CLV,At-Risk,22.0,2.6,Offer Subscription — Email Campaign
+4550,0.9991,Critical,Medium CLV,At-Risk,260.0,5.0,Offer Subscription — Email Campaign
+1878,0.9991,Critical,Low CLV,At-Risk,186.0,3.6,Offer Subscription — Email Campaign
+3204,0.9991,Critical,Low CLV,At-Risk,145.0,4.1,Offer Subscription — Email Campaign
+2958,0.9991,Critical,Low CLV,At-Risk,140.0,4.7,Offer Subscription — Email Campaign
+2278,0.9991,Critical,Low CLV,At-Risk,224.0,4.6,Offer Subscription — Email Campaign
+1424,0.9991,Critical,Low CLV,At-Risk,54.0,3.5,Offer Subscription — Email Campaign
+4572,0.999,Critical,High CLV,At-Risk,1270.13,1.0,Priority Retention — Personal Outreach + Discount
+3604,0.999,Critical,High CLV,At-Risk,204.0,2.7,Priority Retention — Personal Outreach + Discount
+2933,0.999,Critical,Low CLV,At-Risk,88.0,3.9,Offer Subscription — Email Campaign
+4066,0.999,Critical,Medium CLV,At-Risk,117.0,2.0,Offer Subscription — Email Campaign
+2801,0.999,Critical,Medium CLV,At-Risk,152.0,3.4,Offer Subscription — Email Campaign
+2237,0.999,Critical,High CLV,At-Risk,352.0,2.7,Priority Retention — Personal Outreach + Discount
+4230,0.999,Critical,High CLV,At-Risk,111.05,2.0,Priority Retention — Personal Outreach + Discount
+3310,0.999,Critical,Medium CLV,At-Risk,94.0,3.1,Offer Subscription — Email Campaign
+3648,0.999,Critical,High CLV,At-Risk,225.0,2.9,Priority Retention — Personal Outreach + Discount
+2151,0.999,Critical,Medium CLV,At-Risk,80.0,2.6,Offer Subscription — Email Campaign
+4939,0.999,Critical,High CLV,At-Risk,527.03,3.0,Priority Retention — Personal Outreach + Discount
+4106,0.999,Critical,High CLV,At-Risk,58.5,2.0,Priority Retention — Personal Outreach + Discount
+3186,0.999,Critical,Low CLV,At-Risk,71.0,4.7,Offer Subscription — Email Campaign
+3072,0.999,Critical,Low CLV,At-Risk,41.0,3.4,Offer Subscription — Email Campaign
+2795,0.999,Critical,Medium CLV,At-Risk,120.0,3.3,Offer Subscription — Email Campaign
+2759,0.999,Critical,High CLV,At-Risk,490.0,3.2,Priority Retention — Personal Outreach + Discount
+3383,0.999,Critical,Medium CLV,At-Risk,35.0,2.8,Offer Subscription — Email Campaign
+1650,0.999,Critical,Low CLV,At-Risk,113.4,4.9,Offer Subscription — Email Campaign
+1971,0.999,Critical,Medium CLV,At-Risk,94.0,2.9,Offer Subscription — Email Campaign
+1972,0.999,Critical,Low CLV,At-Risk,58.0,3.4,Offer Subscription — Email Campaign
+1688,0.999,Critical,Low CLV,At-Risk,70.0,3.7,Offer Subscription — Email Campaign
+1891,0.999,Critical,High CLV,At-Risk,285.0,3.4,Priority Retention — Personal Outreach + Discount
+1428,0.999,Critical,Low CLV,At-Risk,81.0,4.9,Offer Subscription — Email Campaign
+3157,0.999,Critical,Medium CLV,At-Risk,200.0,3.1,Offer Subscription — Email Campaign
+1319,0.999,Critical,High CLV,At-Risk,334.8,2.7,Priority Retention — Personal Outreach + Discount
+3658,0.999,Critical,Low CLV,At-Risk,82.0,3.7,Offer Subscription — Email Campaign
+3496,0.999,Critical,Medium CLV,At-Risk,132.0,2.8,Offer Subscription — Email Campaign
+2058,0.999,Critical,Low CLV,At-Risk,37.0,4.2,Offer Subscription — Email Campaign
+3191,0.999,Critical,Medium CLV,At-Risk,78.0,3.4,Offer Subscription — Email Campaign
+4463,0.999,Critical,High CLV,At-Risk,325.0,3.0,Priority Retention — Personal Outreach + Discount
+1508,0.999,Critical,Low CLV,At-Risk,77.4,3.7,Offer Subscription — Email Campaign
+3578,0.999,Critical,Medium CLV,At-Risk,105.0,2.6,Offer Subscription — Email Campaign
+1089,0.999,Critical,Medium CLV,At-Risk,37.8,2.7,Offer Subscription — Email Campaign
+1846,0.999,Critical,Low CLV,Lost,234.0,2.8,Offer Subscription — Email Campaign
+1626,0.999,Critical,Medium CLV,At-Risk,40.5,3.0,Offer Subscription — Email Campaign
+3461,0.999,Critical,High CLV,At-Risk,390.0,3.1,Priority Retention — Personal Outreach + Discount
+3540,0.999,Critical,Medium CLV,At-Risk,280.0,3.2,Offer Subscription — Email Campaign
+3550,0.999,Critical,Medium CLV,At-Risk,136.0,3.4,Offer Subscription — Email Campaign
+2877,0.999,Critical,Medium CLV,At-Risk,168.0,3.4,Offer Subscription — Email Campaign
+3749,0.999,Critical,Low CLV,At-Risk,25.0,3.9,Offer Subscription — Email Campaign
+3661,0.999,Critical,High CLV,At-Risk,370.0,3.1,Priority Retention — Personal Outreach + Discount
+1423,0.999,Critical,Medium CLV,At-Risk,24.3,3.4,Offer Subscription — Email Campaign
+1974,0.999,Critical,Low CLV,At-Risk,60.0,4.5,Offer Subscription — Email Campaign
+2481,0.999,Critical,Medium CLV,At-Risk,182.0,2.9,Offer Subscription — Email Campaign
+1078,0.999,Critical,Low CLV,At-Risk,50.4,3.7,Offer Subscription — Email Campaign
+2579,0.999,Critical,Low CLV,At-Risk,48.0,3.9,Offer Subscription — Email Campaign
+1555,0.999,Critical,Medium CLV,At-Risk,172.8,2.7,Offer Subscription — Email Campaign
+1189,0.999,Critical,High CLV,At-Risk,104.4,3.3,Priority Retention — Personal Outreach + Discount
+1656,0.999,Critical,Medium CLV,At-Risk,291.6,3.2,Offer Subscription — Email Campaign
+3800,0.999,Critical,Medium CLV,At-Risk,104.0,2.6,Offer Subscription — Email Campaign
+2770,0.999,Critical,High CLV,At-Risk,356.0,3.0,Priority Retention — Personal Outreach + Discount
+2187,0.999,Critical,Low CLV,At-Risk,23.0,4.3,Offer Subscription — Email Campaign
+1313,0.999,Critical,Low CLV,At-Risk,71.1,3.0,Offer Subscription — Email Campaign
+2387,0.999,Critical,Medium CLV,At-Risk,165.0,2.9,Offer Subscription — Email Campaign
+3790,0.999,Critical,Low CLV,At-Risk,75.0,3.8,Offer Subscription — Email Campaign
+4853,0.999,Critical,High CLV,At-Risk,1481.42,1.0,Priority Retention — Personal Outreach + Discount
+1054,0.999,Critical,Medium CLV,At-Risk,63.0,3.3,Offer Subscription — Email Campaign
+3855,0.999,Critical,Low CLV,At-Risk,100.0,4.2,Offer Subscription — Email Campaign
+4115,0.999,Critical,High CLV,At-Risk,195.0,3.0,Priority Retention — Personal Outreach + Discount
+2632,0.999,Critical,Medium CLV,At-Risk,88.0,2.7,Offer Subscription — Email Campaign
+2249,0.999,Critical,Medium CLV,At-Risk,66.0,3.4,Offer Subscription — Email Campaign
+3255,0.999,Critical,Low CLV,At-Risk,93.0,4.9,Offer Subscription — Email Campaign
+2888,0.999,Critical,Medium CLV,At-Risk,28.0,2.8,Offer Subscription — Email Campaign
+3721,0.999,Critical,Low CLV,At-Risk,56.0,3.6,Offer Subscription — Email Campaign
+2447,0.999,Critical,High CLV,At-Risk,325.0,2.9,Priority Retention — Personal Outreach + Discount
+2847,0.999,Critical,Medium CLV,At-Risk,72.0,2.8,Offer Subscription — Email Campaign
+2448,0.999,Critical,Medium CLV,At-Risk,188.0,3.2,Offer Subscription — Email Campaign
+2494,0.999,Critical,Low CLV,At-Risk,115.0,4.8,Offer Subscription — Email Campaign
+1340,0.999,Critical,Low CLV,At-Risk,50.4,5.0,Offer Subscription — Email Campaign
+2818,0.999,Critical,Medium CLV,At-Risk,195.0,3.4,Offer Subscription — Email Campaign
+3114,0.999,Critical,High CLV,At-Risk,465.0,2.6,Priority Retention — Personal Outreach + Discount
+3656,0.999,Critical,Medium CLV,At-Risk,81.0,2.9,Offer Subscription — Email Campaign
+2134,0.999,Critical,Low CLV,At-Risk,102.0,3.8,Offer Subscription — Email Campaign
+2279,0.999,Critical,Low CLV,At-Risk,100.0,3.8,Offer Subscription — Email Campaign
+4318,0.999,Critical,Medium CLV,At-Risk,302.2,2.0,Offer Subscription — Email Campaign
+1154,0.999,Critical,Low CLV,At-Risk,36.9,4.0,Offer Subscription — Email Campaign
+3563,0.999,Critical,Medium CLV,At-Risk,108.0,3.4,Offer Subscription — Email Campaign
+3143,0.999,Critical,Low CLV,At-Risk,63.0,4.0,Offer Subscription — Email Campaign
+3863,0.999,Critical,Medium CLV,At-Risk,147.0,2.8,Offer Subscription — Email Campaign
+1580,0.999,Critical,Low CLV,At-Risk,72.0,3.1,Offer Subscription — Email Campaign
+2918,0.999,Critical,Low CLV,Lost,135.0,2.9,Offer Subscription — Email Campaign
+2202,0.999,Critical,Low CLV,At-Risk,50.0,4.9,Offer Subscription — Email Campaign
+3634,0.999,Critical,Medium CLV,At-Risk,102.0,2.8,Offer Subscription — Email Campaign
+2312,0.999,Critical,Low CLV,At-Risk,28.0,4.8,Offer Subscription — Email Campaign
+1390,0.999,Critical,Medium CLV,At-Risk,129.6,2.6,Offer Subscription — Email Campaign
+2972,0.999,Critical,Low CLV,At-Risk,100.0,3.9,Offer Subscription — Email Campaign
+1147,0.999,Critical,Low CLV,At-Risk,102.6,4.2,Offer Subscription — Email Campaign
+1229,0.999,Critical,Low CLV,At-Risk,99.0,3.9,Offer Subscription — Email Campaign
+2005,0.999,Critical,Medium CLV,At-Risk,70.0,3.2,Offer Subscription — Email Campaign
+3535,0.999,Critical,High CLV,At-Risk,415.0,3.2,Priority Retention — Personal Outreach + Discount
+2813,0.999,Critical,Low CLV,At-Risk,91.0,3.8,Offer Subscription — Email Campaign
+3153,0.999,Critical,Medium CLV,At-Risk,270.0,3.1,Offer Subscription — Email Campaign
+3317,0.999,Critical,Medium CLV,At-Risk,225.0,3.1,Offer Subscription — Email Campaign
+2152,0.999,Critical,Medium CLV,At-Risk,116.0,2.6,Offer Subscription — Email Campaign
+3356,0.999,Critical,Medium CLV,At-Risk,56.0,2.6,Offer Subscription — Email Campaign
+2702,0.999,Critical,Medium CLV,At-Risk,30.0,2.8,Offer Subscription — Email Campaign
+1088,0.999,Critical,Low CLV,At-Risk,127.8,3.4,Offer Subscription — Email Campaign
+3353,0.999,Critical,High CLV,At-Risk,384.0,2.9,Priority Retention — Personal Outreach + Discount
+1573,0.999,Critical,High CLV,At-Risk,331.2,3.4,Priority Retention — Personal Outreach + Discount
+3290,0.999,Critical,Low CLV,At-Risk,50.0,4.0,Offer Subscription — Email Campaign
+4279,0.999,Critical,Medium CLV,At-Risk,65.0,1.0,Offer Subscription — Email Campaign
+3044,0.999,Critical,High CLV,At-Risk,392.0,2.6,Priority Retention — Personal Outreach + Discount
+2373,0.999,Critical,Medium CLV,At-Risk,117.0,3.1,Offer Subscription — Email Campaign
+1341,0.999,Critical,Low CLV,At-Risk,64.8,4.4,Offer Subscription — Email Campaign
+2907,0.999,Critical,Low CLV,At-Risk,54.0,3.9,Offer Subscription — Email Campaign
+2349,0.999,Critical,Low CLV,At-Risk,84.0,4.9,Offer Subscription — Email Campaign
+1471,0.999,Critical,Low CLV,At-Risk,97.2,3.9,Offer Subscription — Email Campaign
+1881,0.999,Critical,Low CLV,At-Risk,165.0,3.1,Offer Subscription — Email Campaign
+3732,0.999,Critical,Low CLV,Lost,186.0,3.1,Offer Subscription — Email Campaign
+3716,0.999,Critical,Low CLV,At-Risk,170.0,3.4,Offer Subscription — Email Campaign
+3489,0.999,Critical,Low CLV,At-Risk,81.0,4.9,Offer Subscription — Email Campaign
+1267,0.999,Critical,Low CLV,At-Risk,111.6,4.0,Offer Subscription — Email Campaign
+3151,0.999,Critical,Medium CLV,At-Risk,100.0,2.6,Offer Subscription — Email Campaign
+3138,0.999,Critical,Low CLV,At-Risk,220.0,2.7,Offer Subscription — Email Campaign
+3684,0.999,Critical,High CLV,At-Risk,231.0,3.0,Priority Retention — Personal Outreach + Discount
+1658,0.999,Critical,Medium CLV,At-Risk,32.4,3.2,Offer Subscription — Email Campaign
+3829,0.999,Critical,High CLV,At-Risk,164.0,3.4,Priority Retention — Personal Outreach + Discount
+2793,0.999,Critical,High CLV,At-Risk,132.0,3.2,Priority Retention — Personal Outreach + Discount
+1383,0.999,Critical,Low CLV,At-Risk,99.0,4.8,Offer Subscription — Email Campaign
+1785,0.999,Critical,Low CLV,At-Risk,93.0,4.8,Offer Subscription — Email Campaign
+4087,0.999,Critical,High CLV,At-Risk,260.0,2.0,Priority Retention — Personal Outreach + Discount
+4057,0.999,Critical,Low CLV,At-Risk,117.0,3.7,Offer Subscription — Email Campaign
+2735,0.999,Critical,High CLV,At-Risk,465.0,2.7,Priority Retention — Personal Outreach + Discount
+2917,0.999,Critical,Medium CLV,At-Risk,66.0,2.7,Offer Subscription — Email Campaign
+2605,0.999,Critical,Medium CLV,At-Risk,54.0,3.4,Offer Subscription — Email Campaign
+3368,0.999,Critical,Medium CLV,At-Risk,48.0,3.1,Offer Subscription — Email Campaign
+2792,0.999,Critical,Medium CLV,At-Risk,180.0,2.8,Offer Subscription — Email Campaign
+1123,0.999,Critical,Low CLV,At-Risk,111.6,4.3,Offer Subscription — Email Campaign
+3254,0.999,Critical,Medium CLV,At-Risk,120.0,3.2,Offer Subscription — Email Campaign
+1212,0.999,Critical,Low CLV,At-Risk,84.6,4.6,Offer Subscription — Email Campaign
+1148,0.999,Critical,Low CLV,At-Risk,64.8,4.3,Offer Subscription — Email Campaign
+1689,0.999,Critical,Low CLV,At-Risk,130.0,3.0,Offer Subscription — Email Campaign
+2763,0.999,Critical,Low CLV,At-Risk,41.0,3.8,Offer Subscription — Email Campaign
+3796,0.999,Critical,High CLV,At-Risk,460.0,2.5,Priority Retention — Personal Outreach + Discount
+2333,0.999,Critical,Medium CLV,At-Risk,106.0,2.6,Offer Subscription — Email Campaign
+1278,0.999,Critical,Medium CLV,At-Risk,87.3,5.0,Offer Subscription — Email Campaign
+3150,0.999,Critical,Low CLV,At-Risk,40.0,4.6,Offer Subscription — Email Campaign
+1629,0.999,Critical,Low CLV,At-Risk,115.2,3.1,Offer Subscription — Email Campaign
+1854,0.999,Critical,Medium CLV,At-Risk,67.0,2.9,Offer Subscription — Email Campaign
+1547,0.999,Critical,Low CLV,At-Risk,45.9,3.8,Offer Subscription — Email Campaign
+3280,0.999,Critical,Medium CLV,At-Risk,150.0,3.0,Offer Subscription — Email Campaign
+3840,0.999,Critical,Low CLV,At-Risk,29.0,3.9,Offer Subscription — Email Campaign
+3435,0.999,Critical,Medium CLV,At-Risk,72.0,3.3,Offer Subscription — Email Campaign
+2656,0.999,Critical,High CLV,At-Risk,249.0,3.4,Priority Retention — Personal Outreach + Discount
+2819,0.999,Critical,Low CLV,At-Risk,73.0,4.7,Offer Subscription — Email Campaign
+1870,0.999,Critical,Low CLV,At-Risk,77.0,3.9,Offer Subscription — Email Campaign
+1195,0.999,Critical,Medium CLV,At-Risk,207.0,3.1,Offer Subscription — Email Campaign
+1648,0.999,Critical,Low CLV,At-Risk,70.2,4.9,Offer Subscription — Email Campaign
+1156,0.999,Critical,Low CLV,Lost,190.8,2.6,Offer Subscription — Email Campaign
+3292,0.999,Critical,Medium CLV,At-Risk,204.0,2.6,Offer Subscription — Email Campaign
+1384,0.999,Critical,Low CLV,At-Risk,261.0,3.3,Offer Subscription — Email Campaign
+1265,0.999,Critical,Medium CLV,At-Risk,165.6,2.5,Offer Subscription — Email Campaign
+3158,0.999,Critical,Medium CLV,At-Risk,34.0,3.1,Offer Subscription — Email Campaign
+1478,0.999,Critical,Low CLV,At-Risk,86.4,4.3,Offer Subscription — Email Campaign
+3414,0.999,Critical,Medium CLV,At-Risk,90.0,2.5,Offer Subscription — Email Campaign
+1917,0.999,Critical,Medium CLV,At-Risk,50.0,3.0,Offer Subscription — Email Campaign
+2736,0.999,Critical,Medium CLV,At-Risk,29.0,3.0,Offer Subscription — Email Campaign
+2533,0.999,Critical,High CLV,At-Risk,258.0,2.6,Priority Retention — Personal Outreach + Discount
+1732,0.999,Critical,Medium CLV,At-Risk,174.0,3.1,Offer Subscription — Email Campaign
+3355,0.999,Critical,Medium CLV,At-Risk,45.0,2.8,Offer Subscription — Email Campaign
+2835,0.999,Critical,High CLV,At-Risk,86.0,2.9,Priority Retention — Personal Outreach + Discount
+1172,0.999,Critical,Low CLV,At-Risk,99.0,3.9,Offer Subscription — Email Campaign
+2828,0.999,Critical,High CLV,At-Risk,288.0,3.1,Priority Retention — Personal Outreach + Discount
+3217,0.999,Critical,High CLV,At-Risk,170.0,3.4,Priority Retention — Personal Outreach + Discount
+2465,0.999,Critical,High CLV,At-Risk,420.0,2.8,Priority Retention — Personal Outreach + Discount
+2244,0.999,Critical,Low CLV,At-Risk,63.0,3.7,Offer Subscription — Email Campaign
+3892,0.999,Critical,Low CLV,At-Risk,90.0,4.7,Offer Subscription — Email Campaign
+3251,0.999,Critical,High CLV,At-Risk,360.0,2.9,Priority Retention — Personal Outreach + Discount
+3567,0.999,Critical,Medium CLV,At-Risk,176.0,3.1,Offer Subscription — Email Campaign
+3768,0.999,Critical,Medium CLV,At-Risk,153.0,3.1,Offer Subscription — Email Campaign
+1493,0.999,Critical,Low CLV,At-Risk,34.2,4.5,Offer Subscription — Email Campaign
+2581,0.999,Critical,Low CLV,At-Risk,87.0,3.6,Offer Subscription — Email Campaign
+2334,0.999,Critical,Low CLV,At-Risk,77.0,3.8,Offer Subscription — Email Campaign
+1852,0.999,Critical,Medium CLV,At-Risk,80.0,3.1,Offer Subscription — Email Campaign
+4805,0.999,Critical,Medium CLV,At-Risk,175.5,3.0,Offer Subscription — Email Campaign
+3602,0.999,Critical,Low CLV,At-Risk,94.0,3.0,Offer Subscription — Email Campaign
+3398,0.999,Critical,Medium CLV,At-Risk,114.0,2.7,Offer Subscription — Email Campaign
+1217,0.999,Critical,Low CLV,At-Risk,28.8,3.7,Offer Subscription — Email Campaign
+3026,0.999,Critical,Medium CLV,At-Risk,120.0,3.4,Offer Subscription — Email Campaign
+3169,0.999,Critical,Medium CLV,At-Risk,48.0,2.9,Offer Subscription — Email Campaign
+3784,0.999,Critical,Medium CLV,At-Risk,132.0,3.2,Offer Subscription — Email Campaign
+3238,0.999,Critical,Medium CLV,At-Risk,114.0,2.8,Offer Subscription — Email Campaign
+1338,0.999,Critical,Medium CLV,At-Risk,154.8,3.4,Offer Subscription — Email Campaign
+1157,0.999,Critical,Low CLV,At-Risk,75.6,4.8,Offer Subscription — Email Campaign
+3518,0.999,Critical,Low CLV,Lost,276.0,3.1,Offer Subscription — Email Campaign
+1243,0.999,Critical,Low CLV,At-Risk,97.2,4.0,Offer Subscription — Email Campaign
+1909,0.999,Critical,High CLV,At-Risk,213.0,2.7,Priority Retention — Personal Outreach + Discount
+2205,0.999,Critical,Low CLV,At-Risk,123.0,3.4,Offer Subscription — Email Campaign
+3731,0.999,Critical,Medium CLV,At-Risk,158.0,2.5,Offer Subscription — Email Campaign
+2408,0.999,Critical,Medium CLV,At-Risk,114.0,3.0,Offer Subscription — Email Campaign
+2424,0.9989,Critical,Low CLV,Loyal,243.0,2.8,Offer Subscription — Email Campaign
+2645,0.9989,Critical,Low CLV,Loyal,166.0,3.3,Offer Subscription — Email Campaign
+2762,0.9989,Critical,Low CLV,Loyal,164.0,3.4,Offer Subscription — Email Campaign
+1847,0.9989,Critical,Medium CLV,Loyal,265.0,2.9,Offer Subscription — Email Campaign
+2272,0.9989,Critical,Low CLV,Lost,396.0,3.4,Offer Subscription — Email Campaign
+1841,0.9989,Critical,Medium CLV,Lost,490.0,2.6,Offer Subscription — Email Campaign
+1097,0.9989,Critical,Medium CLV,Lost,207.0,2.6,Offer Subscription — Email Campaign
+3147,0.9989,Critical,Low CLV,At-Risk,415.0,4.9,Offer Subscription — Email Campaign
+5086,0.9989,Critical,High CLV,Champion,2312.12,3.0,Priority Retention — Personal Outreach + Discount
+1218,0.9989,Critical,Low CLV,Loyal,170.1,2.6,Offer Subscription — Email Campaign
+3583,0.9989,Critical,Low CLV,Loyal,123.0,3.4,Offer Subscription — Email Campaign
+2288,0.9989,Critical,Low CLV,Loyal,180.0,3.0,Offer Subscription — Email Campaign
+3030,0.9989,Critical,Low CLV,Loyal,164.0,3.1,Offer Subscription — Email Campaign
+3813,0.9989,Critical,Low CLV,Loyal,300.0,2.8,Offer Subscription — Email Campaign
+1842,0.9989,Critical,Low CLV,Loyal,171.0,3.0,Offer Subscription — Email Campaign
+3725,0.9989,Critical,Low CLV,Loyal,142.0,3.1,Offer Subscription — Email Campaign
+3215,0.9989,Critical,Low CLV,Loyal,312.0,3.1,Offer Subscription — Email Campaign
+2603,0.9989,Critical,Low CLV,Loyal,220.0,2.9,Offer Subscription — Email Campaign
+2512,0.9989,Critical,Low CLV,Loyal,132.0,2.7,Offer Subscription — Email Campaign
+2376,0.9989,Critical,Low CLV,Loyal,315.0,2.9,Offer Subscription — Email Campaign
+3396,0.9989,Critical,Low CLV,Loyal,129.0,3.1,Offer Subscription — Email Campaign
+2604,0.9989,Critical,Low CLV,Loyal,290.0,2.7,Offer Subscription — Email Campaign
+4877,0.9989,Critical,Medium CLV,Loyal,292.5,1.0,Offer Subscription — Email Campaign
+4013,0.9989,Critical,Medium CLV,Loyal,260.0,2.0,Offer Subscription — Email Campaign
+1321,0.9989,Critical,Low CLV,Loyal,139.5,3.1,Offer Subscription — Email Campaign
+2616,0.9989,Critical,Low CLV,Loyal,248.0,3.1,Offer Subscription — Email Campaign
+3043,0.9989,Critical,Low CLV,Loyal,135.0,2.9,Offer Subscription — Email Campaign
+2325,0.9989,Critical,Low CLV,At-Risk,28.0,3.5,Offer Subscription — Email Campaign
+2557,0.9989,Critical,Medium CLV,Loyal,264.0,3.1,Offer Subscription — Email Campaign
+1382,0.9989,Critical,Medium CLV,Lost,387.0,2.9,Offer Subscription — Email Campaign
+3269,0.9989,Critical,Low CLV,Loyal,194.0,2.8,Offer Subscription — Email Campaign
+3027,0.9989,Critical,Low CLV,Loyal,280.0,2.5,Offer Subscription — Email Campaign
+3470,0.9989,Critical,Low CLV,Loyal,170.0,3.3,Offer Subscription — Email Campaign
+3086,0.9989,Critical,Low CLV,Loyal,200.0,2.8,Offer Subscription — Email Campaign
+1291,0.9989,Critical,Low CLV,Loyal,157.5,3.4,Offer Subscription — Email Campaign
+1185,0.9989,Critical,Low CLV,Loyal,131.4,3.4,Offer Subscription — Email Campaign
+2095,0.9989,Critical,Low CLV,Loyal,125.0,3.4,Offer Subscription — Email Campaign
+2777,0.9989,Critical,Low CLV,Loyal,310.0,2.9,Offer Subscription — Email Campaign
+2542,0.9989,Critical,Low CLV,Loyal,174.0,2.7,Offer Subscription — Email Campaign
+2050,0.9989,Critical,Medium CLV,Loyal,120.0,2.7,Offer Subscription — Email Campaign
+3354,0.9989,Critical,Low CLV,At-Risk,132.0,4.6,Offer Subscription — Email Campaign
+4102,0.9989,Critical,Medium CLV,Loyal,466.45,3.0,Offer Subscription — Email Campaign
+3580,0.9989,Critical,Medium CLV,At-Risk,264.0,4.8,Offer Subscription — Email Campaign
+3655,0.9989,Critical,Low CLV,Loyal,294.0,3.3,Offer Subscription — Email Campaign
+3003,0.9988,Critical,Low CLV,At-Risk,58.0,3.6,Offer Subscription — Email Campaign
+3004,0.9988,Critical,Low CLV,Loyal,53.0,2.8,Offer Subscription — Email Campaign
+3596,0.9988,Critical,Low CLV,Loyal,82.0,3.1,Offer Subscription — Email Campaign
+1455,0.9988,Critical,Low CLV,Loyal,45.0,2.9,Offer Subscription — Email Campaign
+2185,0.9988,Critical,Low CLV,Loyal,34.0,3.2,Offer Subscription — Email Campaign
+1207,0.9988,Critical,Low CLV,Loyal,53.1,3.0,Offer Subscription — Email Campaign
+2521,0.9988,Critical,Low CLV,Loyal,224.0,3.1,Offer Subscription — Email Campaign
+2749,0.9988,Critical,Low CLV,Loyal,98.0,3.0,Offer Subscription — Email Campaign
+1753,0.9988,Critical,Low CLV,Loyal,29.0,3.3,Offer Subscription — Email Campaign
+2475,0.9988,Critical,Low CLV,Loyal,380.0,3.2,Offer Subscription — Email Campaign
+1203,0.9988,Critical,Low CLV,Loyal,26.1,2.9,Offer Subscription — Email Campaign
+1249,0.9988,Critical,Low CLV,Loyal,66.6,3.0,Offer Subscription — Email Campaign
+2875,0.9988,Critical,Low CLV,Loyal,29.0,3.1,Offer Subscription — Email Campaign
+1832,0.9988,Critical,Low CLV,Loyal,71.0,3.3,Offer Subscription — Email Campaign
+1414,0.9988,Critical,Low CLV,Loyal,284.4,2.7,Offer Subscription — Email Campaign
+3125,0.9988,Critical,Low CLV,Loyal,102.0,3.4,Offer Subscription — Email Campaign
+3349,0.9988,Critical,Low CLV,Loyal,370.0,2.8,Offer Subscription — Email Campaign
+3165,0.9988,Critical,Low CLV,Loyal,96.0,2.6,Offer Subscription — Email Campaign
+2789,0.9988,Critical,Medium CLV,Loyal,368.0,3.1,Offer Subscription — Email Campaign
+1773,0.9988,Critical,Low CLV,Loyal,34.0,3.1,Offer Subscription — Email Campaign
+1927,0.9988,Critical,Low CLV,Loyal,93.0,3.0,Offer Subscription — Email Campaign
+3284,0.9988,Critical,Low CLV,Loyal,48.0,2.9,Offer Subscription — Email Campaign
+3045,0.9988,Critical,Low CLV,Loyal,67.0,2.7,Offer Subscription — Email Campaign
+1774,0.9988,Critical,Low CLV,Loyal,92.0,2.7,Offer Subscription — Email Campaign
+3386,0.9988,Critical,Medium CLV,Loyal,415.0,2.8,Offer Subscription — Email Campaign
+5019,0.9988,Critical,Low CLV,Loyal,58.5,3.0,Offer Subscription — Email Campaign
+1304,0.9988,Critical,Low CLV,Loyal,86.4,3.1,Offer Subscription — Email Campaign
+2130,0.9988,Critical,Low CLV,Loyal,57.0,2.8,Offer Subscription — Email Campaign
+3871,0.9988,Critical,Low CLV,Loyal,92.0,3.2,Offer Subscription — Email Campaign
+3823,0.9988,Critical,Low CLV,Loyal,205.0,3.2,Offer Subscription — Email Campaign
+3216,0.9988,Critical,Low CLV,Loyal,450.0,2.7,Offer Subscription — Email Campaign
+2313,0.9988,Critical,Low CLV,At-Risk,30.0,3.7,Offer Subscription — Email Campaign
+3633,0.9988,Critical,Low CLV,Loyal,73.0,3.2,Offer Subscription — Email Campaign
+1540,0.9988,Critical,Low CLV,At-Risk,49.5,5.0,Offer Subscription — Email Campaign
+3598,0.9988,Critical,Low CLV,Loyal,284.0,3.1,Offer Subscription — Email Campaign
+1628,0.9988,Critical,Low CLV,Loyal,94.5,2.9,Offer Subscription — Email Campaign
+2553,0.9988,Critical,Low CLV,Loyal,48.0,3.2,Offer Subscription — Email Campaign
+1105,0.9988,Critical,Low CLV,Loyal,25.2,3.1,Offer Subscription — Email Campaign
+1741,0.9988,Critical,Low CLV,Loyal,63.0,3.3,Offer Subscription — Email Campaign
+1991,0.9988,Critical,Low CLV,Loyal,475.0,3.4,Offer Subscription — Email Campaign
+4995,0.9987,Critical,Medium CLV,At-Risk,195.0,3.7,Offer Subscription — Email Campaign
+1719,0.9987,Critical,Low CLV,Loyal,480.0,3.4,Offer Subscription — Email Campaign
+5015,0.9987,Critical,High CLV,Champion,6463.71,3.7,Priority Retention — Personal Outreach + Discount
+4055,0.9985,Critical,High CLV,Champion,2688.41,3.7,Priority Retention — Personal Outreach + Discount
+4627,0.9985,Critical,High CLV,Champion,2324.46,3.7,Priority Retention — Personal Outreach + Discount
+4380,0.9983,Critical,High CLV,Champion,4461.0,2.0,Priority Retention — Personal Outreach + Discount
+1106,0.9982,Critical,Low CLV,At-Risk,149.4,3.0,Offer Subscription — Email Campaign
+1709,0.9982,Critical,Low CLV,At-Risk,290.0,3.2,Offer Subscription — Email Campaign
+1777,0.9982,Critical,Low CLV,At-Risk,256.0,3.4,Offer Subscription — Email Campaign
+1375,0.9982,Critical,Low CLV,At-Risk,349.2,2.7,Offer Subscription — Email Campaign
+3410,0.9982,Critical,Low CLV,At-Risk,186.0,3.2,Offer Subscription — Email Campaign
+2550,0.9982,Critical,Medium CLV,At-Risk,240.0,2.7,Offer Subscription — Email Campaign
+4296,0.9981,Critical,Medium CLV,Champion,2958.8,3.0,Offer Subscription — Email Campaign
+3500,0.998,Critical,Low CLV,At-Risk,29.0,3.0,Offer Subscription — Email Campaign
+2208,0.998,Critical,Low CLV,At-Risk,76.0,2.9,Offer Subscription — Email Campaign
+2873,0.998,Critical,Low CLV,At-Risk,48.0,2.6,Offer Subscription — Email Campaign
+1447,0.998,Critical,Low CLV,At-Risk,63.0,3.2,Offer Subscription — Email Campaign
+3572,0.998,Critical,Low CLV,At-Risk,54.0,3.2,Offer Subscription — Email Campaign
+1216,0.998,Critical,Low CLV,At-Risk,36.0,2.6,Offer Subscription — Email Campaign
+2675,0.998,Critical,Low CLV,At-Risk,82.0,3.3,Offer Subscription — Email Campaign
+1611,0.998,Critical,Low CLV,At-Risk,111.6,3.4,Offer Subscription — Email Campaign
+2063,0.998,Critical,Low CLV,At-Risk,63.0,2.8,Offer Subscription — Email Campaign
+1988,0.998,Critical,Low CLV,At-Risk,46.0,3.4,Offer Subscription — Email Campaign
+2547,0.998,Critical,Low CLV,At-Risk,21.0,3.0,Offer Subscription — Email Campaign
+3024,0.998,Critical,Low CLV,At-Risk,62.0,2.9,Offer Subscription — Email Campaign
+2112,0.998,Critical,Low CLV,At-Risk,85.0,2.6,Offer Subscription — Email Campaign
+1928,0.998,Critical,Low CLV,At-Risk,58.0,2.9,Offer Subscription — Email Campaign
+1442,0.998,Critical,Low CLV,At-Risk,67.5,3.4,Offer Subscription — Email Campaign
+5070,0.998,Critical,Low CLV,At-Risk,65.0,2.0,Offer Subscription — Email Campaign
+2008,0.998,Critical,Low CLV,At-Risk,75.0,3.2,Offer Subscription — Email Campaign
+4656,0.9978,Critical,Low CLV,At-Risk,117.0,1.0,Offer Subscription — Email Campaign
+176,0.9967,Critical,Low CLV,At-Risk,232.2,2.8,Service Recovery — Follow-up Call
+195,0.9967,Critical,High CLV,At-Risk,338.4,3.1,Priority Retention — Personal Outreach + Discount
+904,0.9967,Critical,Low CLV,At-Risk,162.0,3.3,Re-engagement — Loyalty Points Offer
+4911,0.9967,Critical,Medium CLV,At-Risk,1054.63,1.0,Service Recovery — Follow-up Call
+287,0.9967,Critical,Low CLV,At-Risk,137.7,2.6,Service Recovery — Follow-up Call
+9,0.9967,Critical,Low CLV,At-Risk,261.9,2.6,Service Recovery — Follow-up Call
+313,0.9967,Critical,Low CLV,At-Risk,320.4,3.4,Re-engagement — Loyalty Points Offer
+519,0.9967,Critical,Low CLV,At-Risk,450.0,2.9,Service Recovery — Follow-up Call
+4816,0.9967,Critical,High CLV,At-Risk,325.0,3.0,Priority Retention — Personal Outreach + Discount
+4832,0.9967,Critical,High CLV,At-Risk,322.81,1.0,Priority Retention — Personal Outreach + Discount
+225,0.9967,Critical,Low CLV,At-Risk,149.4,2.9,Service Recovery — Follow-up Call
+702,0.9967,Critical,Low CLV,At-Risk,243.0,3.3,Re-engagement — Loyalty Points Offer
+637,0.9967,Critical,Low CLV,At-Risk,135.0,2.8,Service Recovery — Follow-up Call
+183,0.9967,Critical,Medium CLV,At-Risk,259.2,2.8,Service Recovery — Follow-up Call
+261,0.9967,Critical,Low CLV,At-Risk,205.2,3.2,Re-engagement — Loyalty Points Offer
+229,0.9967,Critical,Medium CLV,At-Risk,213.3,2.9,Service Recovery — Follow-up Call
+644,0.9967,Critical,Low CLV,At-Risk,256.5,3.2,Re-engagement — Loyalty Points Offer
+755,0.9967,Critical,Low CLV,At-Risk,184.5,2.9,Service Recovery — Follow-up Call
+869,0.9967,Critical,Low CLV,At-Risk,224.1,3.2,Re-engagement — Loyalty Points Offer
+365,0.9967,Critical,Low CLV,At-Risk,158.4,3.0,Re-engagement — Loyalty Points Offer
+319,0.9967,Critical,Low CLV,At-Risk,120.6,2.5,Service Recovery — Follow-up Call
+232,0.9965,Critical,Low CLV,At-Risk,23.4,3.1,Re-engagement — Loyalty Points Offer
+476,0.9965,Critical,Low CLV,At-Risk,59.4,2.7,Service Recovery — Follow-up Call
+320,0.9965,Critical,Low CLV,At-Risk,66.6,2.6,Service Recovery — Follow-up Call
+1017,0.9965,Critical,Low CLV,At-Risk,108.0,3.4,Re-engagement — Loyalty Points Offer
+1010,0.9965,Critical,Low CLV,At-Risk,54.0,3.1,Re-engagement — Loyalty Points Offer
+538,0.9965,Critical,Low CLV,At-Risk,44.1,3.0,Re-engagement — Loyalty Points Offer
+412,0.9965,Critical,Low CLV,At-Risk,26.1,2.8,Service Recovery — Follow-up Call
+856,0.9965,Critical,Low CLV,At-Risk,68.4,3.0,Re-engagement — Loyalty Points Offer
+586,0.9965,Critical,Low CLV,At-Risk,41.4,2.8,Service Recovery — Follow-up Call
+1018,0.9965,Critical,Low CLV,At-Risk,95.4,2.5,Service Recovery — Follow-up Call
+906,0.9965,Critical,Low CLV,At-Risk,61.2,2.8,Service Recovery — Follow-up Call
+219,0.9965,Critical,Low CLV,At-Risk,81.0,2.9,Service Recovery — Follow-up Call
+705,0.9965,Critical,Low CLV,At-Risk,59.4,3.2,Re-engagement — Loyalty Points Offer
+947,0.994,Critical,Low CLV,At-Risk,21.6,2.8,Service Recovery — Follow-up Call
+137,0.9939,Critical,Low CLV,At-Risk,232.2,3.3,Re-engagement — Loyalty Points Offer
+618,0.9795,Critical,Medium CLV,At-Risk,205.2,2.6,Service Recovery — Follow-up Call
+761,0.9792,Critical,Low CLV,At-Risk,180.0,3.4,Re-engagement — Loyalty Points Offer
+426,0.9792,Critical,Low CLV,At-Risk,234.9,3.3,Re-engagement — Loyalty Points Offer
+502,0.9783,Critical,Low CLV,At-Risk,202.5,2.9,Service Recovery — Follow-up Call
+801,0.9783,Critical,Low CLV,At-Risk,72.0,2.6,Service Recovery — Follow-up Call
+609,0.9783,Critical,Low CLV,At-Risk,112.5,3.3,Re-engagement — Loyalty Points Offer
+743,0.9783,Critical,Low CLV,At-Risk,105.3,3.1,Re-engagement — Loyalty Points Offer
+4830,0.9783,Critical,Low CLV,At-Risk,123.26,2.0,Service Recovery — Follow-up Call
+73,0.9783,Critical,Low CLV,At-Risk,117.0,2.9,Service Recovery — Follow-up Call
+823,0.9783,Critical,Low CLV,At-Risk,106.2,3.4,Re-engagement — Loyalty Points Offer
+154,0.9782,Critical,Low CLV,At-Risk,99.0,3.2,Re-engagement — Loyalty Points Offer
+616,0.9782,Critical,Low CLV,At-Risk,450.0,2.6,Service Recovery — Follow-up Call
+1446,0.9725,Critical,Low CLV,Loyal,183.6,3.1,Offer Subscription — Email Campaign
+512,0.9721,Critical,Low CLV,At-Risk,82.8,3.1,Re-engagement — Loyalty Points Offer
+1065,0.9693,Critical,Low CLV,Potential,75.6,3.5,Offer Subscription — Email Campaign
+2316,0.9693,Critical,Low CLV,Potential,316.0,3.5,Offer Subscription — Email Campaign
+3526,0.9693,Critical,Low CLV,Potential,38.0,3.5,Offer Subscription — Email Campaign
+2506,0.9693,Critical,Low CLV,Potential,225.0,3.5,Offer Subscription — Email Campaign
+1558,0.9693,Critical,Low CLV,Potential,122.4,3.5,Offer Subscription — Email Campaign
+2195,0.9693,Critical,Medium CLV,Potential,145.0,3.5,Offer Subscription — Email Campaign
+3332,0.9693,Critical,Low CLV,Potential,290.0,3.5,Offer Subscription — Email Campaign
+3438,0.9693,Critical,Low CLV,Potential,62.0,3.5,Offer Subscription — Email Campaign
+3084,0.9693,Critical,Low CLV,Potential,40.0,3.5,Offer Subscription — Email Campaign
+2308,0.9693,Critical,High CLV,Potential,480.0,3.5,Priority Retention — Personal Outreach + Discount
+3859,0.9693,Critical,Medium CLV,Potential,385.0,3.5,Offer Subscription — Email Campaign
+3495,0.9693,Critical,Low CLV,Potential,114.0,3.5,Offer Subscription — Email Campaign
+3890,0.9693,Critical,Low CLV,Potential,65.0,3.5,Offer Subscription — Email Campaign
+3033,0.9693,Critical,Low CLV,Potential,58.0,3.5,Offer Subscription — Email Campaign
+3087,0.9693,Critical,Low CLV,Potential,292.0,3.5,Offer Subscription — Email Campaign
+3538,0.9693,Critical,Low CLV,Potential,184.0,3.5,Offer Subscription — Email Campaign
+1234,0.9677,Critical,Low CLV,Potential,328.5,3.5,Offer Subscription — Email Campaign
+3405,0.9667,Critical,Medium CLV,Potential,170.0,3.9,Offer Subscription — Email Campaign
+1364,0.9667,Critical,Low CLV,Potential,81.0,4.0,Offer Subscription — Email Campaign
+1125,0.9667,Critical,Low CLV,Potential,18.0,3.7,Offer Subscription — Email Campaign
+1481,0.9667,Critical,Low CLV,Potential,66.6,3.6,Offer Subscription — Email Campaign
+2739,0.9667,Critical,Medium CLV,Potential,243.0,4.3,Offer Subscription — Email Campaign
+4401,0.9667,Critical,Low CLV,Potential,292.5,4.0,Offer Subscription — Email Campaign
+2528,0.9667,Critical,Medium CLV,Potential,144.0,3.6,Offer Subscription — Email Campaign
+2787,0.9667,Critical,Low CLV,Potential,255.0,3.8,Offer Subscription — Email Campaign
+3710,0.9667,Critical,Low CLV,Potential,43.0,3.6,Offer Subscription — Email Campaign
+1261,0.9667,Critical,Medium CLV,Potential,418.5,4.1,Offer Subscription — Email Campaign
+3131,0.9667,Critical,Low CLV,Potential,20.0,4.5,Offer Subscription — Email Campaign
+1829,0.9667,Critical,Low CLV,Potential,320.0,3.9,Offer Subscription — Email Campaign
+2455,0.9667,Critical,Medium CLV,Potential,216.0,4.6,Offer Subscription — Email Campaign
+3503,0.9667,Critical,Low CLV,Potential,62.0,4.7,Offer Subscription — Email Campaign
+2963,0.9667,Critical,Low CLV,Potential,40.0,4.0,Offer Subscription — Email Campaign
+2257,0.9667,Critical,Low CLV,Potential,110.0,5.0,Offer Subscription — Email Campaign
+3382,0.9667,Critical,High CLV,Potential,330.0,4.7,Priority Retention — Personal Outreach + Discount
+1827,0.9667,Critical,Low CLV,Potential,300.0,4.2,Offer Subscription — Email Campaign
+2833,0.9667,Critical,Low CLV,Potential,111.0,4.6,Offer Subscription — Email Campaign
+1687,0.9667,Critical,Low CLV,Potential,375.0,4.2,Offer Subscription — Email Campaign
+3051,0.9667,Critical,Low CLV,Potential,152.0,3.6,Offer Subscription — Email Campaign
+2652,0.9667,Critical,Low CLV,Potential,43.0,4.6,Offer Subscription — Email Campaign
+2191,0.9667,Critical,Medium CLV,Potential,225.0,4.6,Offer Subscription — Email Campaign
+2525,0.9667,Critical,Low CLV,Potential,118.0,3.7,Offer Subscription — Email Campaign
+2467,0.9667,Critical,Low CLV,Potential,168.0,3.7,Offer Subscription — Email Campaign
+2270,0.9667,Critical,Medium CLV,Potential,114.0,4.4,Offer Subscription — Email Campaign
+2348,0.9667,Critical,Low CLV,Potential,256.0,4.2,Offer Subscription — Email Campaign
+4748,0.9667,Critical,High CLV,Potential,1142.16,5.0,Priority Retention — Personal Outreach + Discount
+1633,0.9667,Critical,Low CLV,Potential,25.2,4.7,Offer Subscription — Email Campaign
+1316,0.9667,Critical,Low CLV,Potential,135.0,4.2,Offer Subscription — Email Campaign
+2028,0.9667,Critical,Medium CLV,Potential,219.0,4.8,Offer Subscription — Email Campaign
+2554,0.9667,Critical,Medium CLV,Potential,100.0,4.5,Offer Subscription — Email Campaign
+1082,0.9667,Critical,Medium CLV,Potential,135.0,4.5,Offer Subscription — Email Campaign
+4206,0.9667,Critical,Low CLV,Potential,130.0,3.7,Offer Subscription — Email Campaign
+1230,0.9667,Critical,Low CLV,Potential,140.4,3.6,Offer Subscription — Email Campaign
+1398,0.9667,Critical,Medium CLV,Potential,241.2,4.7,Offer Subscription — Email Campaign
+2171,0.9667,Critical,Low CLV,Potential,64.0,4.0,Offer Subscription — Email Campaign
+4418,0.9667,Critical,Medium CLV,Potential,195.0,3.7,Offer Subscription — Email Campaign
+2085,0.9667,Critical,Low CLV,Potential,282.0,4.0,Offer Subscription — Email Campaign
+2517,0.9667,Critical,Medium CLV,Potential,365.0,4.6,Offer Subscription — Email Campaign
+2131,0.9667,Critical,Low CLV,Potential,136.0,3.7,Offer Subscription — Email Campaign
+3133,0.9667,Critical,Low CLV,Potential,291.0,4.2,Offer Subscription — Email Campaign
+4963,0.9667,Critical,Medium CLV,Potential,234.0,3.7,Offer Subscription — Email Campaign
+4595,0.9667,Critical,Low CLV,Potential,58.5,3.7,Offer Subscription — Email Campaign
+4173,0.9667,Critical,High CLV,Potential,1287.2,5.0,Priority Retention — Personal Outreach + Discount
+2179,0.9667,Critical,Low CLV,Potential,294.0,4.7,Offer Subscription — Email Campaign
+1521,0.9667,Critical,Low CLV,Potential,118.8,4.4,Offer Subscription — Email Campaign
+3039,0.9667,Critical,Low CLV,Potential,78.0,4.2,Offer Subscription — Email Campaign
+2699,0.9667,Critical,Low CLV,Potential,57.0,3.6,Offer Subscription — Email Campaign
+3825,0.9667,Critical,Low CLV,Potential,130.0,4.0,Offer Subscription — Email Campaign
+2690,0.9667,Critical,Medium CLV,Potential,175.0,3.9,Offer Subscription — Email Campaign
+4246,0.9667,Critical,Low CLV,Potential,58.5,5.0,Offer Subscription — Email Campaign
+1193,0.9667,Critical,Low CLV,Potential,201.6,4.0,Offer Subscription — Email Campaign
+1198,0.9667,Critical,Low CLV,Potential,165.6,3.9,Offer Subscription — Email Campaign
+1766,0.9667,Critical,Low CLV,Potential,352.0,4.1,Offer Subscription — Email Campaign
+5078,0.9667,Critical,Medium CLV,Potential,130.0,3.7,Offer Subscription — Email Campaign
+4769,0.9667,Critical,Medium CLV,Potential,260.0,3.7,Offer Subscription — Email Campaign
+2417,0.9667,Critical,High CLV,Potential,415.0,4.0,Priority Retention — Personal Outreach + Discount
+3660,0.9667,Critical,Medium CLV,Potential,231.0,4.9,Offer Subscription — Email Campaign
+2014,0.9667,Critical,Medium CLV,Potential,280.0,4.9,Offer Subscription — Email Campaign
+5004,0.9667,Critical,Low CLV,Potential,65.0,3.7,Offer Subscription — Email Campaign
+2255,0.9667,Critical,Medium CLV,Potential,237.0,4.2,Offer Subscription — Email Campaign
+4497,0.9667,Critical,High CLV,Potential,2028.64,4.0,Priority Retention — Personal Outreach + Discount
+1625,0.9667,Critical,Low CLV,Potential,86.4,3.6,Offer Subscription — Email Campaign
+3822,0.9667,Critical,Low CLV,Potential,48.0,4.6,Offer Subscription — Email Campaign
+2354,0.9667,Critical,Medium CLV,Potential,142.0,4.1,Offer Subscription — Email Campaign
+3529,0.9667,Critical,Low CLV,Potential,134.0,4.5,Offer Subscription — Email Campaign
+1819,0.9667,Critical,Low CLV,Potential,78.0,3.8,Offer Subscription — Email Campaign
+2700,0.9667,Critical,Low CLV,Potential,192.0,3.6,Offer Subscription — Email Campaign
+3369,0.9667,Critical,Low CLV,Potential,25.0,4.8,Offer Subscription — Email Campaign
+2982,0.9667,Critical,Medium CLV,Potential,180.0,4.9,Offer Subscription — Email Campaign
+2899,0.9667,Critical,Low CLV,Potential,165.0,4.6,Offer Subscription — Email Campaign
+4327,0.9667,Critical,Medium CLV,Potential,234.0,5.0,Offer Subscription — Email Campaign
+3025,0.9667,Critical,High CLV,Potential,328.0,4.0,Priority Retention — Personal Outreach + Discount
+3506,0.9667,Critical,Low CLV,Potential,42.0,3.7,Offer Subscription — Email Campaign
+3182,0.9667,Critical,Low CLV,Potential,51.0,4.4,Offer Subscription — Email Campaign
+3730,0.9667,Critical,Low CLV,Potential,164.0,4.7,Offer Subscription — Email Campaign
+2468,0.9667,Critical,Low CLV,Potential,288.0,3.6,Offer Subscription — Email Campaign
+2935,0.9667,Critical,Low CLV,Potential,88.0,4.7,Offer Subscription — Email Campaign
+3156,0.9667,Critical,Low CLV,Potential,450.0,4.3,Offer Subscription — Email Campaign
+4943,0.9667,Critical,High CLV,Potential,1891.1,3.7,Priority Retention — Personal Outreach + Discount
+4738,0.9667,Critical,Low CLV,Potential,65.0,3.7,Offer Subscription — Email Campaign
+2999,0.9667,Critical,Low CLV,Potential,159.0,4.7,Offer Subscription — Email Campaign
+1192,0.9667,Critical,Medium CLV,Potential,315.0,4.1,Offer Subscription — Email Campaign
+4493,0.9667,Critical,High CLV,Potential,1529.8,3.7,Priority Retention — Personal Outreach + Discount
+2754,0.9667,Critical,Low CLV,Potential,177.0,3.6,Offer Subscription — Email Campaign
+1445,0.9667,Critical,Low CLV,Potential,162.0,3.8,Offer Subscription — Email Campaign
+3337,0.9667,Critical,Low CLV,Potential,135.0,4.0,Offer Subscription — Email Campaign
+1392,0.9667,Critical,Low CLV,Potential,78.3,3.6,Offer Subscription — Email Campaign
+2643,0.9667,Critical,High CLV,Potential,348.0,4.0,Priority Retention — Personal Outreach + Discount
+3780,0.9667,Critical,Medium CLV,Potential,300.0,4.0,Offer Subscription — Email Campaign
+2639,0.9667,Critical,Low CLV,Potential,68.0,4.2,Offer Subscription — Email Campaign
+3764,0.9667,Critical,Low CLV,Potential,48.0,4.5,Offer Subscription — Email Campaign
+1055,0.9667,Critical,Low CLV,Potential,86.4,4.9,Offer Subscription — Email Campaign
+2624,0.9667,Critical,Low CLV,Potential,152.0,4.8,Offer Subscription — Email Campaign
+2034,0.9667,Critical,Low CLV,Potential,110.0,3.6,Offer Subscription — Email Campaign
+4443,0.9667,Critical,Medium CLV,Potential,234.0,3.7,Offer Subscription — Email Campaign
+1815,0.9667,Critical,Low CLV,Potential,92.0,3.8,Offer Subscription — Email Campaign
+1488,0.9667,Critical,Low CLV,Potential,79.2,4.6,Offer Subscription — Email Campaign
+4584,0.9667,Critical,Medium CLV,Potential,234.0,5.0,Offer Subscription — Email Campaign
+2090,0.9667,Critical,Low CLV,Potential,114.0,3.6,Offer Subscription — Email Campaign
+3718,0.9667,Critical,Medium CLV,Potential,425.0,4.2,Offer Subscription — Email Campaign
+4905,0.9667,Critical,Low CLV,Potential,58.5,3.7,Offer Subscription — Email Campaign
+2372,0.9667,Critical,Low CLV,Potential,75.0,3.7,Offer Subscription — Email Campaign
+2295,0.9667,Critical,Medium CLV,Potential,190.0,5.0,Offer Subscription — Email Campaign
+4591,0.9667,Critical,Low CLV,Potential,58.5,3.7,Offer Subscription — Email Campaign
+3434,0.9667,Critical,Low CLV,Potential,372.0,4.5,Offer Subscription — Email Campaign
+4373,0.9667,Critical,Medium CLV,Potential,690.62,3.7,Offer Subscription — Email Campaign
+2823,0.9667,Critical,Medium CLV,Potential,185.0,4.1,Offer Subscription — Email Campaign
+4930,0.9667,Critical,Low CLV,Potential,255.28,5.0,Offer Subscription — Email Campaign
+3377,0.9667,Critical,Low CLV,Potential,92.0,4.1,Offer Subscription — Email Campaign
+3705,0.9667,Critical,Low CLV,Potential,61.0,4.0,Offer Subscription — Email Campaign
+2392,0.9667,Critical,Low CLV,Potential,370.0,4.6,Offer Subscription — Email Campaign
+3770,0.9667,Critical,Low CLV,Potential,174.0,3.6,Offer Subscription — Email Campaign
+4129,0.9667,Critical,Low CLV,Potential,210.18,3.7,Offer Subscription — Email Campaign
+2142,0.9667,Critical,Low CLV,Potential,392.0,4.1,Offer Subscription — Email Campaign
+1342,0.9667,Critical,Low CLV,Potential,48.6,3.7,Offer Subscription — Email Campaign
+2174,0.9667,Critical,Low CLV,Potential,97.0,5.0,Offer Subscription — Email Campaign
+1393,0.9667,Critical,Low CLV,Potential,82.8,4.2,Offer Subscription — Email Campaign
+1934,0.9667,Critical,Low CLV,Potential,67.0,4.1,Offer Subscription — Email Campaign
+1465,0.9667,Critical,Medium CLV,Potential,414.0,4.6,Offer Subscription — Email Campaign
+1944,0.9667,Critical,Low CLV,Potential,53.0,3.8,Offer Subscription — Email Campaign
+4215,0.9667,Critical,Medium CLV,Potential,117.0,3.7,Offer Subscription — Email Campaign
+1794,0.9667,Critical,High CLV,Potential,460.0,3.8,Priority Retention — Personal Outreach + Discount
+3065,0.9667,Critical,Low CLV,Potential,152.0,3.6,Offer Subscription — Email Campaign
+3519,0.9667,Critical,Low CLV,Potential,485.0,4.2,Offer Subscription — Email Campaign
+2049,0.9667,Critical,Low CLV,Potential,64.0,3.9,Offer Subscription — Email Campaign
+2791,0.9667,Critical,Low CLV,Potential,189.0,4.5,Offer Subscription — Email Campaign
+1419,0.9667,Critical,Low CLV,Potential,337.5,4.1,Offer Subscription — Email Campaign
+1357,0.9667,Critical,Low CLV,Potential,164.7,4.0,Offer Subscription — Email Campaign
+2473,0.9667,Critical,Low CLV,Potential,73.0,4.1,Offer Subscription — Email Campaign
+2238,0.9667,Critical,Low CLV,Potential,170.0,3.8,Offer Subscription — Email Campaign
+1298,0.9667,Critical,Low CLV,Potential,382.5,4.6,Offer Subscription — Email Campaign
+4455,0.9667,Critical,Low CLV,Potential,195.0,3.7,Offer Subscription — Email Campaign
+2743,0.9667,Critical,Low CLV,Potential,172.0,3.9,Offer Subscription — Email Campaign
+2330,0.9667,Critical,Low CLV,Potential,291.0,4.8,Offer Subscription — Email Campaign
+4502,0.9667,Critical,Medium CLV,Potential,278.88,3.7,Offer Subscription — Email Campaign
+1699,0.9667,Critical,Low CLV,Potential,82.0,4.8,Offer Subscription — Email Campaign
+4025,0.9667,Critical,Medium CLV,Potential,234.0,3.7,Offer Subscription — Email Campaign
+3187,0.9667,Critical,Low CLV,Potential,465.0,4.8,Offer Subscription — Email Campaign
+3851,0.9667,Critical,Low CLV,Potential,148.0,4.4,Offer Subscription — Email Campaign
+2849,0.9667,Critical,Medium CLV,Potential,216.0,4.9,Offer Subscription — Email Campaign
+2881,0.9667,Critical,Low CLV,Potential,122.0,4.8,Offer Subscription — Email Campaign
+4367,0.9667,Critical,High CLV,Potential,471.34,3.7,Priority Retention — Personal Outreach + Discount
+3249,0.9667,Critical,Low CLV,Potential,79.0,4.2,Offer Subscription — Email Campaign
+1623,0.9667,Critical,Low CLV,Potential,38.7,4.0,Offer Subscription — Email Campaign
+2145,0.9667,Critical,Low CLV,Potential,46.0,3.7,Offer Subscription — Email Campaign
+1581,0.9667,Critical,Medium CLV,Potential,191.7,3.7,Offer Subscription — Email Campaign
+3318,0.9667,Critical,Low CLV,Potential,67.0,4.7,Offer Subscription — Email Campaign
+1187,0.9667,Critical,Medium CLV,Potential,306.0,4.1,Offer Subscription — Email Campaign
+2588,0.9667,Critical,Low CLV,Potential,58.0,3.7,Offer Subscription — Email Campaign
+3440,0.9667,Critical,Low CLV,Potential,186.0,4.5,Offer Subscription — Email Campaign
+2672,0.9667,Critical,Low CLV,Potential,64.0,4.8,Offer Subscription — Email Campaign
+4243,0.9667,Critical,Medium CLV,Potential,260.0,3.7,Offer Subscription — Email Campaign
+3852,0.9667,Critical,High CLV,Potential,332.0,3.9,Priority Retention — Personal Outreach + Discount
+3781,0.9667,Critical,Medium CLV,Potential,228.0,4.1,Offer Subscription — Email Campaign
+2951,0.9667,Critical,Low CLV,Potential,91.0,4.1,Offer Subscription — Email Campaign
+3017,0.9667,Critical,Low CLV,Potential,26.0,4.9,Offer Subscription — Email Campaign
+1749,0.9667,Critical,Low CLV,Potential,279.0,3.9,Offer Subscription — Email Campaign
+2845,0.9667,Critical,Medium CLV,Potential,316.0,4.4,Offer Subscription — Email Campaign
+4487,0.9667,Critical,Medium CLV,Potential,234.0,5.0,Offer Subscription — Email Campaign
+1208,0.9667,Critical,Medium CLV,Potential,324.0,4.1,Offer Subscription — Email Campaign
+2119,0.9667,Critical,Low CLV,Potential,88.0,4.2,Offer Subscription — Email Campaign
+2573,0.9667,Critical,Low CLV,Potential,42.0,3.9,Offer Subscription — Email Campaign
+1284,0.9667,Critical,Low CLV,Potential,253.8,3.9,Offer Subscription — Email Campaign
+1190,0.9667,Critical,High CLV,Potential,436.5,3.7,Priority Retention — Personal Outreach + Discount
+1840,0.9667,Critical,Medium CLV,Potential,234.0,3.7,Offer Subscription — Email Campaign
+3839,0.9667,Critical,Low CLV,Potential,25.0,4.2,Offer Subscription — Email Campaign
+2969,0.9667,Critical,Medium CLV,Potential,240.0,4.9,Offer Subscription — Email Campaign
+4205,0.9667,Critical,High CLV,Potential,325.0,5.0,Priority Retention — Personal Outreach + Discount
+3508,0.9667,Critical,Low CLV,Potential,65.0,4.2,Offer Subscription — Email Campaign
+1702,0.9667,Critical,Medium CLV,Potential,205.0,3.8,Offer Subscription — Email Campaign
+2362,0.9667,Critical,Low CLV,Potential,128.0,4.3,Offer Subscription — Email Campaign
+1426,0.9667,Critical,Low CLV,Potential,72.0,3.7,Offer Subscription — Email Campaign
+2543,0.9667,Critical,Low CLV,Potential,22.0,3.7,Offer Subscription — Email Campaign
+2537,0.9667,Critical,Low CLV,Potential,78.0,4.9,Offer Subscription — Email Campaign
+2826,0.9667,Critical,Low CLV,Potential,124.0,4.3,Offer Subscription — Email Campaign
+5000,0.9667,Critical,High CLV,Potential,429.59,3.7,Priority Retention — Personal Outreach + Discount
+4786,0.9667,Critical,High CLV,Potential,478.97,5.0,Priority Retention — Personal Outreach + Discount
+3313,0.9667,Critical,Low CLV,Potential,150.0,3.9,Offer Subscription — Email Campaign
+3588,0.9667,Critical,Low CLV,Potential,90.0,4.4,Offer Subscription — Email Campaign
+4024,0.9667,Critical,High CLV,Potential,325.0,3.7,Priority Retention — Personal Outreach + Discount
+2774,0.9667,Critical,Low CLV,Potential,294.0,4.6,Offer Subscription — Email Campaign
+3413,0.9667,Critical,Medium CLV,Potential,249.0,3.8,Offer Subscription — Email Campaign
+1221,0.9667,Critical,Low CLV,Potential,57.6,3.7,Offer Subscription — Email Campaign
+3271,0.9667,Critical,Low CLV,Potential,25.0,4.7,Offer Subscription — Email Campaign
+2300,0.9667,Critical,Medium CLV,Potential,57.0,3.7,Offer Subscription — Email Campaign
+2181,0.9667,Critical,Medium CLV,Potential,148.0,4.1,Offer Subscription — Email Campaign
+2021,0.9667,Critical,Low CLV,Potential,23.0,4.8,Offer Subscription — Email Campaign
+1812,0.9667,Critical,Medium CLV,Potential,385.0,3.6,Offer Subscription — Email Campaign
+2453,0.9667,Critical,Low CLV,Potential,67.0,4.1,Offer Subscription — Email Campaign
+1307,0.9667,Critical,Low CLV,Potential,89.1,4.5,Offer Subscription — Email Campaign
+1883,0.9667,Critical,Medium CLV,Potential,162.0,5.0,Offer Subscription — Email Campaign
+2485,0.9667,Critical,Low CLV,Potential,194.0,4.8,Offer Subscription — Email Campaign
+2286,0.9667,Critical,Low CLV,Potential,500.0,4.6,Offer Subscription — Email Campaign
+1136,0.9667,Critical,Medium CLV,Potential,405.0,3.6,Offer Subscription — Email Campaign
+1951,0.9667,Critical,Low CLV,Potential,312.0,4.6,Offer Subscription — Email Campaign
+2146,0.9667,Critical,Medium CLV,Potential,292.0,4.8,Offer Subscription — Email Campaign
+1930,0.9667,Critical,Medium CLV,Potential,165.0,4.7,Offer Subscription — Email Campaign
+4069,0.9667,Critical,Low CLV,Potential,130.0,3.7,Offer Subscription — Email Campaign
+1429,0.9667,Critical,Medium CLV,Potential,261.9,4.9,Offer Subscription — Email Campaign
+1855,0.9667,Critical,Low CLV,Potential,183.0,3.8,Offer Subscription — Email Campaign
+1368,0.9667,Critical,Medium CLV,Potential,283.5,3.8,Offer Subscription — Email Campaign
+3163,0.9667,Critical,Low CLV,Potential,170.0,3.9,Offer Subscription — Email Campaign
+4781,0.9667,Critical,Medium CLV,Potential,234.0,5.0,Offer Subscription — Email Campaign
+3375,0.9667,Critical,Medium CLV,Potential,47.0,3.7,Offer Subscription — Email Campaign
+2846,0.9667,Critical,Low CLV,Potential,154.0,4.1,Offer Subscription — Email Campaign
+3155,0.9667,Critical,Medium CLV,Potential,275.0,4.4,Offer Subscription — Email Campaign
+1371,0.9667,Critical,Medium CLV,Potential,180.9,3.7,Offer Subscription — Email Campaign
+2778,0.9667,Critical,Low CLV,Potential,24.0,4.8,Offer Subscription — Email Campaign
+1254,0.9667,Critical,Low CLV,Potential,82.8,4.9,Offer Subscription — Email Campaign
+3870,0.9667,Critical,Low CLV,Potential,320.0,3.8,Offer Subscription — Email Campaign
+3052,0.9667,Critical,Low CLV,Potential,128.0,4.6,Offer Subscription — Email Campaign
+4711,0.9667,Critical,Medium CLV,Potential,650.55,3.7,Offer Subscription — Email Campaign
+3022,0.9667,Critical,Low CLV,Potential,154.0,4.5,Offer Subscription — Email Campaign
+1070,0.9667,Critical,Low CLV,Potential,72.9,4.3,Offer Subscription — Email Campaign
+2628,0.9667,Critical,Low CLV,Potential,26.0,3.6,Offer Subscription — Email Campaign
+2783,0.9667,Critical,Low CLV,Potential,136.0,3.8,Offer Subscription — Email Campaign
+4036,0.9667,Critical,Medium CLV,Potential,260.0,5.0,Offer Subscription — Email Campaign
+1238,0.965,Critical,Medium CLV,Potential,414.0,4.4,Offer Subscription — Email Campaign
+1462,0.965,Critical,High CLV,Potential,342.0,5.0,Priority Retention — Personal Outreach + Discount
+3139,0.965,Critical,Low CLV,Potential,475.0,4.6,Offer Subscription — Email Campaign
+2419,0.965,Critical,High CLV,Potential,345.0,4.0,Priority Retention — Personal Outreach + Discount
+4691,0.965,Critical,Medium CLV,Potential,757.7,4.0,Offer Subscription — Email Campaign
+4763,0.965,Critical,High CLV,Potential,767.02,4.0,Priority Retention — Personal Outreach + Discount
+2843,0.965,Critical,Medium CLV,Potential,400.0,4.3,Offer Subscription — Email Campaign
+1793,0.9633,Critical,Low CLV,Loyal,118.0,3.0,Offer Subscription — Email Campaign
+1122,0.9633,Critical,Low CLV,Loyal,261.0,3.2,Offer Subscription — Email Campaign
+2099,0.9633,Critical,Low CLV,Loyal,28.0,3.3,Offer Subscription — Email Campaign
+1063,0.9633,Critical,Low CLV,Loyal,67.5,2.6,Offer Subscription — Email Campaign
+2213,0.9633,Critical,Low CLV,Loyal,77.0,3.3,Offer Subscription — Email Campaign
+1451,0.9633,Critical,Low CLV,Loyal,198.0,3.4,Offer Subscription — Email Campaign
+2648,0.9633,Critical,Low CLV,Loyal,58.0,3.3,Offer Subscription — Email Campaign
+2061,0.9633,Critical,Low CLV,Loyal,63.0,3.2,Offer Subscription — Email Campaign
+4896,0.9633,Critical,Low CLV,Loyal,58.5,3.0,Offer Subscription — Email Campaign
+2092,0.9633,Critical,Low CLV,Loyal,194.0,3.0,Offer Subscription — Email Campaign
+3759,0.9633,Critical,Low CLV,Loyal,108.0,2.7,Offer Subscription — Email Campaign
+1061,0.9633,Critical,Low CLV,Loyal,126.0,2.6,Offer Subscription — Email Campaign
+2642,0.9633,Critical,Low CLV,Loyal,120.0,2.7,Offer Subscription — Email Campaign
+4011,0.9633,Critical,Low CLV,Loyal,58.5,3.0,Offer Subscription — Email Campaign
+1668,0.9633,Critical,Low CLV,Loyal,144.0,3.4,Offer Subscription — Email Campaign
+4866,0.9633,Critical,Low CLV,Loyal,292.5,3.0,Offer Subscription — Email Campaign
+2161,0.9633,Critical,Low CLV,Loyal,276.0,3.3,Offer Subscription — Email Campaign
+2681,0.9633,Critical,Low CLV,Loyal,111.0,3.3,Offer Subscription — Email Campaign
+2110,0.9633,Critical,Low CLV,Loyal,62.0,2.7,Offer Subscription — Email Campaign
+3335,0.9633,Critical,Low CLV,Loyal,92.0,3.4,Offer Subscription — Email Campaign
+2078,0.9633,Critical,Low CLV,Loyal,68.0,3.3,Offer Subscription — Email Campaign
+3697,0.9633,Critical,Low CLV,Loyal,96.0,3.4,Offer Subscription — Email Campaign
+3704,0.9633,Critical,Low CLV,Loyal,83.0,2.9,Offer Subscription — Email Campaign
+1068,0.9633,Critical,Low CLV,Loyal,77.4,2.7,Offer Subscription — Email Campaign
+1359,0.9633,Critical,Low CLV,Loyal,59.4,2.5,Offer Subscription — Email Campaign
+3898,0.9633,Critical,Low CLV,Loyal,132.0,2.9,Offer Subscription — Email Campaign
+1865,0.9633,Critical,Low CLV,Loyal,72.0,3.2,Offer Subscription — Email Campaign
+3798,0.9633,Critical,Low CLV,Loyal,88.0,2.5,Offer Subscription — Email Campaign
+1662,0.9633,Critical,Low CLV,Loyal,154.8,2.7,Offer Subscription — Email Campaign
+3176,0.9607,Critical,Low CLV,Loyal,42.0,3.4,Offer Subscription — Email Campaign
+1450,0.9607,Critical,Low CLV,Loyal,147.6,2.5,Offer Subscription — Email Campaign
+1223,0.9607,Critical,Low CLV,Loyal,62.1,3.4,Offer Subscription — Email Campaign
+2771,0.9607,Critical,Low CLV,Loyal,132.0,3.3,Offer Subscription — Email Campaign
+1500,0.9601,Critical,Low CLV,Loyal,153.0,3.4,Offer Subscription — Email Campaign
+2291,0.9601,Critical,Low CLV,Loyal,144.0,3.3,Offer Subscription — Email Campaign
+2748,0.9601,Critical,Low CLV,Loyal,248.0,3.1,Offer Subscription — Email Campaign
+4252,0.9578,Critical,Low CLV,Champion,4038.44,3.0,Re-engagement — Loyalty Points Offer
+4927,0.9577,Critical,Low CLV,Loyal,260.0,3.0,Offer Subscription — Email Campaign
+3047,0.9577,Critical,Medium CLV,Loyal,245.0,3.2,Offer Subscription — Email Campaign
+3263,0.9577,Critical,Medium CLV,Loyal,175.0,2.7,Offer Subscription — Email Campaign
+2432,0.9577,Critical,Low CLV,Loyal,146.0,3.4,Offer Subscription — Email Campaign
+1801,0.957,Critical,High CLV,Potential,232.0,2.7,Priority Retention — Personal Outreach + Discount
+2170,0.957,Critical,Medium CLV,Potential,42.0,2.9,Offer Subscription — Email Campaign
+3058,0.957,Critical,High CLV,Potential,88.0,3.4,Priority Retention — Personal Outreach + Discount
+1977,0.957,Critical,Medium CLV,Potential,153.0,3.2,Offer Subscription — Email Campaign
+3466,0.957,Critical,High CLV,Potential,212.0,3.4,Priority Retention — Personal Outreach + Discount
+1328,0.957,Critical,High CLV,Potential,180.0,2.8,Priority Retention — Personal Outreach + Discount
+2322,0.957,Critical,Medium CLV,Potential,155.0,3.0,Offer Subscription — Email Campaign
+1586,0.957,Critical,Medium CLV,Potential,22.5,3.0,Offer Subscription — Email Campaign
+4162,0.957,Critical,Medium CLV,Potential,58.5,1.0,Offer Subscription — Email Campaign
+1721,0.957,Critical,Medium CLV,Potential,84.0,2.8,Offer Subscription — Email Campaign
+3421,0.957,Critical,Medium CLV,Potential,300.0,3.4,Offer Subscription — Email Campaign
+3472,0.957,Critical,High CLV,Potential,198.0,3.1,Priority Retention — Personal Outreach + Discount
+2209,0.957,Critical,Low CLV,Potential,230.0,2.7,Offer Subscription — Email Campaign
+1495,0.957,Critical,High CLV,Potential,205.2,3.0,Priority Retention — Personal Outreach + Discount
+1789,0.957,Critical,Medium CLV,Potential,164.0,3.1,Offer Subscription — Email Campaign
+1563,0.957,Critical,Medium CLV,Potential,135.0,3.2,Offer Subscription — Email Campaign
+4758,0.957,Critical,High CLV,Potential,195.0,3.0,Priority Retention — Personal Outreach + Discount
+4696,0.957,Critical,High CLV,Potential,325.0,1.0,Priority Retention — Personal Outreach + Discount
+2482,0.957,Critical,High CLV,Potential,276.0,2.9,Priority Retention — Personal Outreach + Discount
+1439,0.957,Critical,Low CLV,Potential,34.2,2.9,Offer Subscription — Email Campaign
+2044,0.957,Critical,High CLV,Potential,132.0,2.7,Priority Retention — Personal Outreach + Discount
+3178,0.957,Critical,Medium CLV,Potential,52.0,3.2,Offer Subscription — Email Campaign
+3531,0.957,Critical,High CLV,Potential,180.0,3.4,Priority Retention — Personal Outreach + Discount
+3253,0.957,Critical,Medium CLV,Potential,84.0,2.7,Offer Subscription — Email Campaign
+1246,0.957,Critical,Medium CLV,Potential,55.8,3.4,Offer Subscription — Email Campaign
+3621,0.957,Critical,High CLV,Potential,328.0,2.9,Priority Retention — Personal Outreach + Discount
+1983,0.957,Critical,Medium CLV,Potential,154.0,2.7,Offer Subscription — Email Campaign
+5008,0.957,Critical,Low CLV,Potential,58.5,2.0,Offer Subscription — Email Campaign
+2449,0.957,Critical,Medium CLV,Potential,75.0,3.0,Offer Subscription — Email Campaign
+4504,0.957,Critical,Medium CLV,Potential,117.0,2.0,Offer Subscription — Email Campaign
+4536,0.957,Critical,High CLV,Potential,404.24,2.0,Priority Retention — Personal Outreach + Discount
+2329,0.957,Critical,Medium CLV,Potential,180.0,2.6,Offer Subscription — Email Campaign
+2163,0.957,Critical,High CLV,Potential,192.0,2.7,Priority Retention — Personal Outreach + Discount
+2006,0.957,Critical,High CLV,Potential,246.0,3.4,Priority Retention — Personal Outreach + Discount
+1803,0.957,Critical,Medium CLV,Potential,192.0,2.6,Offer Subscription — Email Campaign
+1745,0.957,Critical,Low CLV,Potential,63.0,3.0,Offer Subscription — Email Campaign
+2405,0.957,Critical,Medium CLV,Potential,99.0,3.1,Offer Subscription — Email Campaign
+3071,0.957,Critical,Medium CLV,Potential,26.0,2.6,Offer Subscription — Email Campaign
+1242,0.957,Critical,High CLV,Potential,91.8,3.1,Priority Retention — Personal Outreach + Discount
+4474,0.957,Critical,High CLV,At-Risk,2000.64,3.7,Priority Retention — Personal Outreach + Discount
+3864,0.957,Critical,Medium CLV,Potential,105.0,3.3,Offer Subscription — Email Campaign
+2804,0.957,Critical,Low CLV,Potential,44.0,3.3,Offer Subscription — Email Campaign
+1372,0.957,Critical,Medium CLV,Potential,57.6,2.8,Offer Subscription — Email Campaign
+2182,0.957,Critical,Medium CLV,Potential,63.0,3.2,Offer Subscription — Email Campaign
+3741,0.957,Critical,High CLV,Potential,192.0,2.6,Priority Retention — Personal Outreach + Discount
+4718,0.957,Critical,Medium CLV,Potential,65.0,1.0,Offer Subscription — Email Campaign
+2794,0.957,Critical,Medium CLV,Potential,171.0,3.1,Offer Subscription — Email Campaign
+4953,0.957,Critical,Medium CLV,Potential,207.05,3.0,Offer Subscription — Email Campaign
+4233,0.957,Critical,Medium CLV,Potential,191.16,3.0,Offer Subscription — Email Campaign
+1378,0.957,Critical,Medium CLV,Potential,145.8,3.0,Offer Subscription — Email Campaign
+3700,0.957,Critical,High CLV,Potential,275.0,2.6,Priority Retention — Personal Outreach + Discount
+2341,0.957,Critical,Medium CLV,Potential,48.0,2.6,Offer Subscription — Email Campaign
+2779,0.957,Critical,High CLV,Potential,171.0,3.2,Priority Retention — Personal Outreach + Discount
+2862,0.957,Critical,Medium CLV,Potential,54.0,3.4,Offer Subscription — Email Campaign
+1542,0.957,Critical,Medium CLV,Potential,69.3,2.9,Offer Subscription — Email Campaign
+3439,0.957,Critical,Medium CLV,Potential,213.0,3.0,Offer Subscription — Email Campaign
+3610,0.957,Critical,Medium CLV,Potential,117.0,3.0,Offer Subscription — Email Campaign
+2559,0.957,Critical,Medium CLV,Potential,160.0,2.7,Offer Subscription — Email Campaign
+1706,0.957,Critical,Medium CLV,Potential,116.0,3.4,Offer Subscription — Email Campaign
+2363,0.957,Critical,Medium CLV,Potential,41.0,2.7,Offer Subscription — Email Campaign
+2206,0.957,Critical,Medium CLV,Potential,68.0,2.7,Offer Subscription — Email Campaign
+3745,0.957,Critical,Medium CLV,Potential,255.0,2.7,Offer Subscription — Email Campaign
+1851,0.957,Critical,High CLV,Potential,304.0,2.8,Priority Retention — Personal Outreach + Discount
+1448,0.957,Critical,Medium CLV,Potential,205.2,3.0,Offer Subscription — Email Campaign
+4936,0.957,Critical,High CLV,Potential,325.0,2.0,Priority Retention — Personal Outreach + Discount
+4648,0.957,Critical,High CLV,Potential,244.62,2.0,Priority Retention — Personal Outreach + Discount
+2368,0.957,Critical,Medium CLV,Potential,85.0,3.4,Offer Subscription — Email Campaign
+3247,0.957,Critical,Medium CLV,Potential,196.0,2.9,Offer Subscription — Email Campaign
+2176,0.957,Critical,High CLV,Potential,200.0,3.3,Priority Retention — Personal Outreach + Discount
+2499,0.957,Critical,High CLV,Potential,156.0,2.6,Priority Retention — Personal Outreach + Discount
+3698,0.957,Critical,High CLV,Potential,132.0,3.0,Priority Retention — Personal Outreach + Discount
+4416,0.957,Critical,High CLV,Potential,1622.34,1.0,Priority Retention — Personal Outreach + Discount
+2701,0.957,Critical,Medium CLV,Potential,136.0,3.2,Offer Subscription — Email Campaign
+3040,0.957,Critical,Medium CLV,Potential,240.0,3.2,Offer Subscription — Email Campaign
+2679,0.957,Critical,Medium CLV,Potential,182.0,3.4,Offer Subscription — Email Campaign
+2551,0.957,Critical,Medium CLV,Potential,104.0,3.0,Offer Subscription — Email Campaign
+1527,0.957,Critical,Low CLV,Potential,99.0,3.1,Offer Subscription — Email Campaign
+4109,0.957,Critical,High CLV,Potential,175.5,1.0,Priority Retention — Personal Outreach + Discount
+1403,0.957,Critical,Medium CLV,Potential,56.7,3.1,Offer Subscription — Email Campaign
+1499,0.957,Critical,Medium CLV,Potential,28.8,3.1,Offer Subscription — Email Campaign
+4567,0.957,Critical,Medium CLV,Potential,195.0,3.0,Offer Subscription — Email Campaign
+2883,0.957,Critical,Medium CLV,Potential,204.0,2.6,Offer Subscription — Email Campaign
+4316,0.957,Critical,Medium CLV,Potential,130.0,1.0,Offer Subscription — Email Campaign
+2379,0.957,Critical,Medium CLV,Potential,71.0,2.7,Offer Subscription — Email Campaign
+4462,0.957,Critical,High CLV,Potential,130.0,3.0,Priority Retention — Personal Outreach + Discount
+3164,0.957,Critical,Low CLV,Potential,66.0,2.8,Offer Subscription — Email Campaign
+1350,0.957,Critical,Medium CLV,Potential,32.4,3.2,Offer Subscription — Email Campaign
+1399,0.957,Critical,High CLV,Potential,202.5,2.5,Priority Retention — Personal Outreach + Discount
+3167,0.957,Critical,High CLV,Potential,240.0,2.7,Priority Retention — Personal Outreach + Discount
+5095,0.957,Critical,High CLV,Potential,130.0,2.0,Priority Retention — Personal Outreach + Discount
+2040,0.957,Critical,Medium CLV,Potential,255.0,3.1,Offer Subscription — Email Campaign
+3124,0.957,Critical,Medium CLV,Potential,154.0,3.3,Offer Subscription — Email Campaign
+1590,0.957,Critical,High CLV,Potential,259.2,2.7,Priority Retention — Personal Outreach + Discount
+1109,0.957,Critical,Medium CLV,Potential,90.0,2.8,Offer Subscription — Email Campaign
+2026,0.957,Critical,Medium CLV,Potential,29.0,3.0,Offer Subscription — Email Campaign
+2263,0.957,Critical,Medium CLV,Potential,88.0,3.1,Offer Subscription — Email Campaign
+1666,0.957,Critical,Medium CLV,Potential,73.8,3.4,Offer Subscription — Email Campaign
+2670,0.957,Critical,High CLV,Potential,112.0,2.8,Priority Retention — Personal Outreach + Discount
+1077,0.957,Critical,High CLV,Potential,259.2,2.9,Priority Retention — Personal Outreach + Discount
+3422,0.957,Critical,High CLV,Potential,120.0,2.9,Priority Retention — Personal Outreach + Discount
+3883,0.957,Critical,High CLV,Potential,380.0,2.6,Priority Retention — Personal Outreach + Discount
+1060,0.957,Critical,Medium CLV,Potential,122.4,2.5,Offer Subscription — Email Campaign
+2602,0.957,Critical,Medium CLV,Potential,132.0,2.9,Offer Subscription — Email Campaign
+2705,0.957,Critical,High CLV,Potential,270.0,3.4,Priority Retention — Personal Outreach + Discount
+2840,0.957,Critical,Medium CLV,Potential,160.0,2.8,Offer Subscription — Email Campaign
+1269,0.957,Critical,High CLV,Potential,237.6,2.9,Priority Retention — Personal Outreach + Discount
+1103,0.957,Critical,High CLV,Potential,298.8,2.9,Priority Retention — Personal Outreach + Discount
+4565,0.957,Critical,Medium CLV,Potential,117.0,1.0,Offer Subscription — Email Campaign
+2842,0.957,Critical,Medium CLV,Potential,66.0,3.0,Offer Subscription — Email Campaign
+4197,0.957,Critical,High CLV,Potential,438.12,1.0,Priority Retention — Personal Outreach + Discount
+1247,0.957,Critical,Medium CLV,Potential,216.0,2.7,Offer Subscription — Email Campaign
+1202,0.957,Critical,Medium CLV,Potential,109.8,3.1,Offer Subscription — Email Campaign
+2084,0.957,Critical,Medium CLV,Potential,59.0,2.7,Offer Subscription — Email Campaign
+1616,0.957,Critical,Medium CLV,Potential,55.8,3.2,Offer Subscription — Email Campaign
+4175,0.957,Critical,High CLV,At-Risk,2219.92,3.7,Priority Retention — Personal Outreach + Discount
+4172,0.957,Critical,High CLV,Potential,842.0,1.0,Priority Retention — Personal Outreach + Discount
+3063,0.957,Critical,Medium CLV,Potential,192.0,3.3,Offer Subscription — Email Campaign
+2395,0.957,Critical,Medium CLV,Potential,94.0,2.9,Offer Subscription — Email Campaign
+3309,0.957,Critical,Medium CLV,Potential,140.0,2.6,Offer Subscription — Email Campaign
+3266,0.957,Critical,Medium CLV,Potential,200.0,3.2,Offer Subscription — Email Campaign
+2676,0.957,Critical,Medium CLV,Potential,76.0,3.4,Offer Subscription — Email Campaign
+3088,0.957,Critical,Low CLV,Potential,84.0,3.1,Offer Subscription — Email Campaign
+2943,0.957,Critical,Medium CLV,Potential,63.0,2.6,Offer Subscription — Email Campaign
+3227,0.957,Critical,High CLV,Potential,213.0,3.3,Priority Retention — Personal Outreach + Discount
+1874,0.957,Critical,High CLV,Potential,176.0,2.9,Priority Retention — Personal Outreach + Discount
+1162,0.957,Critical,Medium CLV,Potential,234.0,3.1,Offer Subscription — Email Campaign
+3836,0.957,Critical,Medium CLV,Potential,290.0,2.6,Offer Subscription — Email Campaign
+2452,0.957,Critical,Medium CLV,Potential,180.0,3.4,Offer Subscription — Email Campaign
+1292,0.957,Critical,Medium CLV,Potential,183.6,3.2,Offer Subscription — Email Campaign
+3325,0.957,Critical,High CLV,Potential,96.0,3.3,Priority Retention — Personal Outreach + Discount
+2659,0.957,Critical,Low CLV,Potential,47.0,3.2,Offer Subscription — Email Campaign
+3085,0.957,Critical,Medium CLV,Potential,74.0,3.2,Offer Subscription — Email Campaign
+2031,0.957,Critical,Medium CLV,Potential,67.0,2.8,Offer Subscription — Email Campaign
+4441,0.957,Critical,High CLV,Potential,1911.14,3.0,Priority Retention — Personal Outreach + Discount
+4041,0.957,Critical,Medium CLV,Potential,130.0,3.0,Offer Subscription — Email Campaign
+3230,0.957,Critical,Medium CLV,Potential,201.0,2.7,Offer Subscription — Email Campaign
+4155,0.957,Critical,High CLV,Potential,292.5,3.0,Priority Retention — Personal Outreach + Discount
+1952,0.957,Critical,High CLV,Potential,212.0,2.7,Priority Retention — Personal Outreach + Discount
+1707,0.957,Critical,High CLV,Potential,348.0,3.0,Priority Retention — Personal Outreach + Discount
+3761,0.957,Critical,High CLV,Potential,240.0,3.1,Priority Retention — Personal Outreach + Discount
+3154,0.957,Critical,Medium CLV,Potential,88.0,3.1,Offer Subscription — Email Campaign
+3371,0.957,Critical,Medium CLV,Potential,62.0,2.8,Offer Subscription — Email Campaign
+2381,0.957,Critical,High CLV,Potential,330.0,2.5,Priority Retention — Personal Outreach + Discount
+2810,0.9539,Critical,Medium CLV,Loyal,294.0,3.0,Offer Subscription — Email Campaign
+4471,0.9539,Critical,Medium CLV,Loyal,292.5,3.0,Offer Subscription — Email Campaign
+4893,0.9538,Critical,Low CLV,Loyal,58.5,1.0,Offer Subscription — Email Campaign
+4979,0.9538,Critical,Medium CLV,Loyal,175.5,1.0,Offer Subscription — Email Campaign
+1326,0.9537,Critical,High CLV,At-Risk,328.5,3.5,Priority Retention — Personal Outreach + Discount
+3093,0.9537,Critical,Medium CLV,At-Risk,162.0,3.5,Offer Subscription — Email Campaign
+3357,0.9537,Critical,Medium CLV,At-Risk,96.0,3.5,Offer Subscription — Email Campaign
+3728,0.9537,Critical,High CLV,At-Risk,249.0,3.5,Priority Retention — Personal Outreach + Discount
+1402,0.9537,Critical,High CLV,At-Risk,265.5,3.5,Priority Retention — Personal Outreach + Discount
+2345,0.9537,Critical,High CLV,At-Risk,276.0,3.5,Priority Retention — Personal Outreach + Discount
+1970,0.9537,Critical,Medium CLV,At-Risk,160.0,3.5,Offer Subscription — Email Campaign
+1473,0.9537,Critical,Medium CLV,At-Risk,21.6,3.5,Offer Subscription — Email Campaign
+2666,0.9537,Critical,High CLV,At-Risk,355.0,3.5,Priority Retention — Personal Outreach + Discount
+3893,0.9537,Critical,High CLV,At-Risk,344.0,3.5,Priority Retention — Personal Outreach + Discount
+2271,0.9537,Critical,High CLV,At-Risk,216.0,3.5,Priority Retention — Personal Outreach + Discount
+4085,0.9532,Critical,High CLV,Potential,354.35,2.0,Priority Retention — Personal Outreach + Discount
+2064,0.9532,Critical,High CLV,Potential,430.0,2.9,Priority Retention — Personal Outreach + Discount
+1895,0.9532,Critical,High CLV,Potential,360.0,2.5,Priority Retention — Personal Outreach + Discount
+3524,0.9532,Critical,High CLV,Potential,236.0,2.8,Priority Retention — Personal Outreach + Discount
+1980,0.9532,Critical,High CLV,Potential,490.0,2.8,Priority Retention — Personal Outreach + Discount
+2977,0.9532,Critical,High CLV,Potential,485.0,2.8,Priority Retention — Personal Outreach + Discount
+1071,0.9532,Critical,High CLV,Potential,337.5,3.3,Priority Retention — Personal Outreach + Discount
+1296,0.9532,Critical,High CLV,Potential,270.0,2.8,Priority Retention — Personal Outreach + Discount
+2597,0.9532,Critical,Medium CLV,Potential,312.0,3.0,Offer Subscription — Email Campaign
+2767,0.9532,Critical,High CLV,Potential,364.0,2.8,Priority Retention — Personal Outreach + Discount
+4872,0.9532,Critical,High CLV,Potential,325.0,3.0,Priority Retention — Personal Outreach + Discount
+1155,0.9532,Critical,High CLV,Potential,221.4,2.9,Priority Retention — Personal Outreach + Discount
+2803,0.9532,Critical,High CLV,Potential,400.0,3.1,Priority Retention — Personal Outreach + Discount
+3739,0.9532,Critical,Medium CLV,Potential,225.0,2.7,Offer Subscription — Email Campaign
+2140,0.9532,Critical,High CLV,Potential,475.0,3.0,Priority Retention — Personal Outreach + Discount
+1084,0.9532,Critical,High CLV,Potential,349.2,3.3,Priority Retention — Personal Outreach + Discount
+3837,0.9532,Critical,High CLV,Potential,420.0,2.5,Priority Retention — Personal Outreach + Discount
+1783,0.9532,Critical,High CLV,Potential,264.0,2.7,Priority Retention — Personal Outreach + Discount
+1915,0.9532,Critical,High CLV,Potential,291.0,3.4,Priority Retention — Personal Outreach + Discount
+2912,0.9527,Critical,Low CLV,Lost,76.0,2.9,Offer Subscription — Email Campaign
+1205,0.9516,Critical,Low CLV,Loyal,338.4,3.2,Offer Subscription — Email Campaign
+5056,0.9516,Critical,High CLV,Loyal,842.2,3.0,Priority Retention — Personal Outreach + Discount
+1592,0.9516,Critical,Medium CLV,Loyal,270.0,2.9,Offer Subscription — Email Campaign
+4802,0.9516,Critical,High CLV,Loyal,893.6,3.0,Priority Retention — Personal Outreach + Discount
+1734,0.9516,Critical,High CLV,Loyal,340.0,3.4,Priority Retention — Personal Outreach + Discount
+1975,0.9498,Critical,Medium CLV,At-Risk,176.0,4.6,Offer Subscription — Email Campaign
+1110,0.9498,Critical,High CLV,At-Risk,174.6,3.7,Priority Retention — Personal Outreach + Discount
+2921,0.9498,Critical,High CLV,At-Risk,360.0,4.9,Priority Retention — Personal Outreach + Discount
+2150,0.9498,Critical,Medium CLV,At-Risk,42.0,4.0,Offer Subscription — Email Campaign
+1163,0.9498,Critical,High CLV,At-Risk,165.6,4.2,Priority Retention — Personal Outreach + Discount
+4174,0.9498,Critical,Low CLV,At-Risk,130.0,5.0,Offer Subscription — Email Campaign
+3212,0.9498,Critical,High CLV,At-Risk,325.0,4.9,Priority Retention — Personal Outreach + Discount
+2864,0.9498,Critical,Low CLV,At-Risk,56.0,3.9,Offer Subscription — Email Campaign
+2952,0.9498,Critical,High CLV,At-Risk,396.0,4.6,Priority Retention — Personal Outreach + Discount
+1632,0.9498,Critical,Medium CLV,At-Risk,129.6,3.9,Offer Subscription — Email Campaign
+3528,0.9498,Critical,High CLV,At-Risk,485.0,4.7,Priority Retention — Personal Outreach + Discount
+2729,0.9498,Critical,High CLV,At-Risk,140.0,4.0,Priority Retention — Personal Outreach + Discount
+2953,0.9498,Critical,Low CLV,At-Risk,48.0,4.9,Offer Subscription — Email Campaign
+2305,0.9498,Critical,High CLV,At-Risk,292.0,4.7,Priority Retention — Personal Outreach + Discount
+1327,0.9498,Critical,Medium CLV,At-Risk,180.0,3.7,Offer Subscription — Email Campaign
+1201,0.9498,Critical,Medium CLV,At-Risk,79.2,4.4,Offer Subscription — Email Campaign
+3082,0.9498,Critical,High CLV,At-Risk,220.0,4.9,Priority Retention — Personal Outreach + Discount
+1610,0.9498,Critical,High CLV,At-Risk,334.8,4.1,Priority Retention — Personal Outreach + Discount
+3346,0.9498,Critical,High CLV,At-Risk,364.0,4.0,Priority Retention — Personal Outreach + Discount
+1564,0.9498,Critical,Medium CLV,At-Risk,118.8,4.3,Offer Subscription — Email Campaign
+4271,0.9498,Critical,Medium CLV,At-Risk,175.5,3.7,Offer Subscription — Email Campaign
+1112,0.9498,Critical,High CLV,At-Risk,237.6,4.1,Priority Retention — Personal Outreach + Discount
+3622,0.9498,Critical,Medium CLV,At-Risk,128.0,4.0,Offer Subscription — Email Campaign
+3037,0.9498,Critical,Medium CLV,At-Risk,290.0,4.3,Offer Subscription — Email Campaign
+3170,0.9498,Critical,Medium CLV,At-Risk,59.0,3.8,Offer Subscription — Email Campaign
+1994,0.9498,Critical,High CLV,At-Risk,384.0,5.0,Priority Retention — Personal Outreach + Discount
+2677,0.9498,Critical,High CLV,At-Risk,231.0,3.6,Priority Retention — Personal Outreach + Discount
+2941,0.9498,Critical,High CLV,At-Risk,340.0,4.8,Priority Retention — Personal Outreach + Discount
+3812,0.9498,Critical,Low CLV,At-Risk,30.0,4.0,Offer Subscription — Email Campaign
+2096,0.9498,Critical,High CLV,At-Risk,252.0,4.0,Priority Retention — Personal Outreach + Discount
+3543,0.9498,Critical,Medium CLV,At-Risk,112.0,4.2,Offer Subscription — Email Campaign
+1239,0.9498,Critical,High CLV,At-Risk,207.9,3.7,Priority Retention — Personal Outreach + Discount
+3448,0.9498,Critical,High CLV,At-Risk,290.0,4.3,Priority Retention — Personal Outreach + Discount
+1104,0.9498,Critical,Low CLV,At-Risk,41.4,4.3,Offer Subscription — Email Campaign
+4012,0.9498,Critical,High CLV,At-Risk,599.9399999999999,3.7,Priority Retention — Personal Outreach + Discount
+2442,0.9498,Critical,Medium CLV,At-Risk,108.0,4.7,Offer Subscription — Email Campaign
+2992,0.9498,Critical,Medium CLV,At-Risk,71.0,3.9,Offer Subscription — Email Campaign
+3221,0.9498,Critical,Medium CLV,At-Risk,87.0,4.1,Offer Subscription — Email Campaign
+1484,0.9498,Critical,Medium CLV,At-Risk,109.8,4.7,Offer Subscription — Email Campaign
+1366,0.9498,Critical,Medium CLV,At-Risk,62.1,4.5,Offer Subscription — Email Campaign
+1817,0.9498,Critical,Medium CLV,At-Risk,79.0,4.0,Offer Subscription — Email Campaign
+2487,0.9498,Critical,High CLV,At-Risk,232.0,4.4,Priority Retention — Personal Outreach + Discount
+1101,0.9498,Critical,High CLV,At-Risk,126.0,4.4,Priority Retention — Personal Outreach + Discount
+1938,0.9498,Critical,Medium CLV,At-Risk,265.0,4.5,Offer Subscription — Email Campaign
+1612,0.9498,Critical,Low CLV,At-Risk,23.4,4.5,Offer Subscription — Email Campaign
+1480,0.9498,Critical,Medium CLV,At-Risk,90.0,4.0,Offer Subscription — Email Campaign
+3786,0.9498,Critical,High CLV,At-Risk,376.0,3.8,Priority Retention — Personal Outreach + Discount
+2229,0.9498,Critical,Medium CLV,At-Risk,50.0,3.7,Offer Subscription — Email Campaign
+4640,0.9498,Critical,Low CLV,At-Risk,58.5,3.7,Offer Subscription — Email Campaign
+2929,0.9498,Critical,High CLV,At-Risk,160.0,3.6,Priority Retention — Personal Outreach + Discount
+2377,0.9498,Critical,High CLV,At-Risk,470.0,4.1,Priority Retention — Personal Outreach + Discount
+4827,0.9498,Critical,Medium CLV,At-Risk,130.0,3.7,Offer Subscription — Email Campaign
+3014,0.9498,Critical,Medium CLV,At-Risk,165.0,4.2,Offer Subscription — Email Campaign
+1809,0.9498,Critical,High CLV,At-Risk,355.0,4.3,Priority Retention — Personal Outreach + Discount
+2133,0.9498,Critical,High CLV,At-Risk,348.0,4.7,Priority Retention — Personal Outreach + Discount
+3516,0.9498,Critical,High CLV,At-Risk,400.0,4.0,Priority Retention — Personal Outreach + Discount
+3691,0.9498,Critical,High CLV,At-Risk,115.0,3.7,Priority Retention — Personal Outreach + Discount
+3077,0.9498,Critical,Medium CLV,At-Risk,138.0,3.6,Offer Subscription — Email Campaign
+4377,0.9498,Critical,High CLV,At-Risk,195.0,3.7,Priority Retention — Personal Outreach + Discount
+4512,0.9498,Critical,Low CLV,At-Risk,58.5,3.7,Offer Subscription — Email Campaign
+1552,0.9498,Critical,Low CLV,At-Risk,26.1,3.7,Offer Subscription — Email Campaign
+5088,0.9498,Critical,High CLV,At-Risk,234.0,3.7,Priority Retention — Personal Outreach + Discount
+3326,0.9498,Critical,Medium CLV,At-Risk,194.0,3.7,Offer Subscription — Email Campaign
+4575,0.9498,Critical,Medium CLV,Loyal,130.0,1.0,Offer Subscription — Email Campaign
+2102,0.9498,Critical,Medium CLV,At-Risk,69.0,3.6,Offer Subscription — Email Campaign
+2983,0.9498,Critical,High CLV,At-Risk,225.0,3.6,Priority Retention — Personal Outreach + Discount
+3694,0.9498,Critical,Low CLV,At-Risk,46.0,4.7,Offer Subscription — Email Campaign
+3140,0.9498,Critical,High CLV,At-Risk,170.0,4.4,Priority Retention — Personal Outreach + Discount
+2832,0.9498,Critical,High CLV,At-Risk,106.0,5.0,Priority Retention — Personal Outreach + Discount
+3116,0.9498,Critical,Medium CLV,At-Risk,53.0,4.1,Offer Subscription — Email Campaign
+2184,0.9498,Critical,Medium CLV,At-Risk,148.0,4.7,Offer Subscription — Email Campaign
+3841,0.9498,Critical,Medium CLV,At-Risk,42.0,3.7,Offer Subscription — Email Campaign
+3492,0.9498,Critical,Medium CLV,At-Risk,112.0,4.3,Offer Subscription — Email Campaign
+2386,0.9498,Critical,Medium CLV,At-Risk,62.0,3.8,Offer Subscription — Email Campaign
+1715,0.9498,Critical,Low CLV,At-Risk,142.0,4.4,Offer Subscription — Email Campaign
+3081,0.9498,Critical,Medium CLV,At-Risk,84.0,4.1,Offer Subscription — Email Campaign
+1536,0.9498,Critical,High CLV,At-Risk,333.0,4.0,Priority Retention — Personal Outreach + Discount
+3885,0.9498,Critical,Medium CLV,At-Risk,58.0,4.9,Offer Subscription — Email Campaign
+3378,0.9498,Critical,Medium CLV,At-Risk,96.0,4.6,Offer Subscription — Email Campaign
+1497,0.9498,Critical,High CLV,At-Risk,441.0,5.0,Priority Retention — Personal Outreach + Discount
+1460,0.9498,Critical,Medium CLV,At-Risk,126.0,4.8,Offer Subscription — Email Campaign
+3511,0.9498,Critical,High CLV,At-Risk,480.0,4.9,Priority Retention — Personal Outreach + Discount
+3248,0.9498,Critical,Medium CLV,At-Risk,91.0,3.7,Offer Subscription — Email Campaign
+2217,0.9498,Critical,Medium CLV,At-Risk,180.0,4.0,Offer Subscription — Email Campaign
+2981,0.9498,Critical,Medium CLV,At-Risk,93.0,4.4,Offer Subscription — Email Campaign
+1491,0.9498,Critical,Medium CLV,At-Risk,187.2,4.9,Offer Subscription — Email Campaign
+1245,0.9498,Critical,Medium CLV,At-Risk,136.8,3.9,Offer Subscription — Email Campaign
+1799,0.9498,Critical,High CLV,At-Risk,328.0,3.7,Priority Retention — Personal Outreach + Discount
+2011,0.9498,Critical,Medium CLV,At-Risk,84.0,4.4,Offer Subscription — Email Campaign
+2839,0.9498,Critical,High CLV,At-Risk,250.0,3.7,Priority Retention — Personal Outreach + Discount
+1264,0.9498,Critical,Medium CLV,At-Risk,189.0,4.6,Offer Subscription — Email Campaign
+2029,0.9498,Critical,Medium CLV,At-Risk,84.0,3.7,Offer Subscription — Email Campaign
+3171,0.9498,Critical,Medium CLV,At-Risk,164.0,4.4,Offer Subscription — Email Campaign
+2196,0.9498,Critical,Low CLV,At-Risk,62.0,3.7,Offer Subscription — Email Campaign
+3053,0.9498,Critical,Medium CLV,At-Risk,114.0,4.5,Offer Subscription — Email Campaign
+3234,0.9498,Critical,Medium CLV,At-Risk,74.0,3.8,Offer Subscription — Email Campaign
+2388,0.9498,Critical,Low CLV,At-Risk,190.0,4.0,Offer Subscription — Email Campaign
+1385,0.9498,Critical,High CLV,At-Risk,259.2,4.6,Priority Retention — Personal Outreach + Discount
+1893,0.9498,Critical,High CLV,At-Risk,90.0,4.6,Priority Retention — Personal Outreach + Discount
+3778,0.9498,Critical,Medium CLV,At-Risk,65.0,4.3,Offer Subscription — Email Campaign
+3507,0.9498,Critical,High CLV,At-Risk,228.0,3.7,Priority Retention — Personal Outreach + Discount
+1477,0.9498,Critical,Medium CLV,At-Risk,252.0,4.1,Offer Subscription — Email Campaign
+2691,0.9498,Critical,Low CLV,At-Risk,32.0,4.7,Offer Subscription — Email Campaign
+3801,0.9498,Critical,Medium CLV,At-Risk,130.0,4.8,Offer Subscription — Email Campaign
+3404,0.9498,Critical,Medium CLV,At-Risk,130.0,3.9,Offer Subscription — Email Campaign
+2415,0.9498,Critical,Medium CLV,At-Risk,78.0,3.7,Offer Subscription — Email Campaign
+3792,0.9498,Critical,High CLV,At-Risk,204.0,3.7,Priority Retention — Personal Outreach + Discount
+3275,0.9498,Critical,Medium CLV,At-Risk,60.0,3.9,Offer Subscription — Email Campaign
+1644,0.9498,Critical,Medium CLV,At-Risk,207.9,3.9,Offer Subscription — Email Campaign
+1572,0.9498,Critical,High CLV,At-Risk,316.8,4.5,Priority Retention — Personal Outreach + Discount
+1954,0.9498,Critical,Medium CLV,At-Risk,66.0,4.8,Offer Subscription — Email Campaign
+3111,0.9498,Critical,Medium CLV,At-Risk,46.0,4.6,Offer Subscription — Email Campaign
+3616,0.9498,Critical,Low CLV,At-Risk,62.0,4.4,Offer Subscription — Email Campaign
+2023,0.9498,Critical,Medium CLV,At-Risk,76.0,4.0,Offer Subscription — Email Campaign
+1525,0.9498,Critical,High CLV,At-Risk,342.0,4.4,Priority Retention — Personal Outreach + Discount
+2276,0.9498,Critical,Medium CLV,At-Risk,72.0,4.4,Offer Subscription — Email Campaign
+1225,0.9498,Critical,High CLV,At-Risk,225.0,3.7,Priority Retention — Personal Outreach + Discount
+2311,0.9498,Critical,Medium CLV,At-Risk,272.0,4.6,Offer Subscription — Email Campaign
+3746,0.9498,Critical,Low CLV,At-Risk,82.0,4.3,Offer Subscription — Email Campaign
+2243,0.9498,Critical,Medium CLV,At-Risk,132.0,3.8,Offer Subscription — Email Campaign
+2016,0.9498,Critical,High CLV,At-Risk,246.0,4.5,Priority Retention — Personal Outreach + Discount
+3426,0.9498,Critical,Medium CLV,At-Risk,162.0,4.3,Offer Subscription — Email Campaign
+1107,0.9498,Critical,Medium CLV,At-Risk,86.4,3.6,Offer Subscription — Email Campaign
+1282,0.9498,Critical,High CLV,At-Risk,291.6,4.5,Priority Retention — Personal Outreach + Discount
+3146,0.9498,Critical,Medium CLV,At-Risk,58.0,4.6,Offer Subscription — Email Campaign
+1838,0.9498,Critical,Low CLV,At-Risk,77.0,4.8,Offer Subscription — Email Campaign
+1775,0.9498,Critical,Medium CLV,At-Risk,78.0,3.7,Offer Subscription — Email Campaign
+2650,0.9498,Critical,Medium CLV,At-Risk,84.0,3.9,Offer Subscription — Email Campaign
+1882,0.9498,Critical,Medium CLV,At-Risk,123.0,4.3,Offer Subscription — Email Campaign
+3295,0.9498,Critical,Medium CLV,At-Risk,120.0,4.5,Offer Subscription — Email Campaign
+4975,0.9498,Critical,High CLV,At-Risk,117.0,5.0,Priority Retention — Personal Outreach + Discount
+3445,0.9498,Critical,Medium CLV,At-Risk,63.0,3.8,Offer Subscription — Email Campaign
+2162,0.9498,Critical,High CLV,At-Risk,345.0,3.8,Priority Retention — Personal Outreach + Discount
+3485,0.9498,Critical,Medium CLV,At-Risk,75.0,4.2,Offer Subscription — Email Campaign
+3777,0.9498,Critical,Medium CLV,At-Risk,50.0,4.1,Offer Subscription — Email Campaign
+3453,0.9498,Critical,Medium CLV,At-Risk,40.0,3.7,Offer Subscription — Email Campaign
+1696,0.9498,Critical,High CLV,At-Risk,380.0,4.7,Priority Retention — Personal Outreach + Discount
+2612,0.9498,Critical,High CLV,At-Risk,297.0,4.2,Priority Retention — Personal Outreach + Discount
+3001,0.9498,Critical,High CLV,At-Risk,350.0,3.7,Priority Retention — Personal Outreach + Discount
+1325,0.9498,Critical,High CLV,At-Risk,277.2,3.8,Priority Retention — Personal Outreach + Discount
+1369,0.9498,Critical,High CLV,At-Risk,97.2,4.9,Priority Retention — Personal Outreach + Discount
+4593,0.9498,Critical,High CLV,At-Risk,234.0,3.7,Priority Retention — Personal Outreach + Discount
+3593,0.9498,Critical,High CLV,At-Risk,328.0,4.4,Priority Retention — Personal Outreach + Discount
+3330,0.9498,Critical,Medium CLV,At-Risk,108.0,3.8,Offer Subscription — Email Campaign
+1894,0.9498,Critical,Medium CLV,At-Risk,60.0,3.7,Offer Subscription — Email Campaign
+1986,0.9498,Critical,High CLV,At-Risk,388.0,3.9,Priority Retention — Personal Outreach + Discount
+3283,0.9498,Critical,Medium CLV,At-Risk,282.0,4.8,Offer Subscription — Email Campaign
+1505,0.9498,Critical,Low CLV,At-Risk,72.0,4.2,Offer Subscription — Email Campaign
+1730,0.9498,Critical,Medium CLV,At-Risk,105.0,3.8,Offer Subscription — Email Campaign
+4350,0.9498,Critical,High CLV,At-Risk,495.02,4.0,Priority Retention — Personal Outreach + Discount
+1276,0.9498,Critical,Medium CLV,At-Risk,86.4,4.5,Offer Subscription — Email Campaign
+4498,0.9498,Critical,High CLV,At-Risk,65.0,5.0,Priority Retention — Personal Outreach + Discount
+2711,0.9498,Critical,High CLV,At-Risk,255.0,4.7,Priority Retention — Personal Outreach + Discount
+2965,0.9498,Critical,Medium CLV,At-Risk,125.0,3.8,Offer Subscription — Email Campaign
+1210,0.9498,Critical,Low CLV,At-Risk,111.6,3.8,Offer Subscription — Email Campaign
+1597,0.9498,Critical,Medium CLV,At-Risk,54.0,4.7,Offer Subscription — Email Campaign
+3334,0.9498,Critical,Low CLV,At-Risk,70.0,4.2,Offer Subscription — Email Campaign
+2335,0.9498,Critical,Medium CLV,At-Risk,158.0,4.2,Offer Subscription — Email Campaign
+1257,0.9498,Critical,Medium CLV,At-Risk,43.2,3.6,Offer Subscription — Email Campaign
+1779,0.9498,Critical,High CLV,At-Risk,470.0,4.9,Priority Retention — Personal Outreach + Discount
+3319,0.9498,Critical,Medium CLV,At-Risk,184.0,3.9,Offer Subscription — Email Campaign
+2571,0.9498,Critical,Medium CLV,At-Risk,108.0,4.0,Offer Subscription — Email Campaign
+3308,0.9498,Critical,Medium CLV,At-Risk,108.0,4.0,Offer Subscription — Email Campaign
+3816,0.9498,Critical,Medium CLV,At-Risk,44.0,4.3,Offer Subscription — Email Campaign
+1653,0.9498,Critical,Medium CLV,At-Risk,157.5,4.0,Offer Subscription — Email Campaign
+3520,0.9498,Critical,Low CLV,At-Risk,66.0,3.7,Offer Subscription — Email Campaign
+3300,0.9498,Critical,Medium CLV,At-Risk,128.0,4.0,Offer Subscription — Email Campaign
+2233,0.9498,Critical,Medium CLV,At-Risk,128.0,4.0,Offer Subscription — Email Campaign
+3048,0.9498,Critical,High CLV,At-Risk,370.0,4.1,Priority Retention — Personal Outreach + Discount
+2172,0.9498,Critical,Medium CLV,At-Risk,196.0,4.6,Offer Subscription — Email Campaign
+2706,0.9498,Critical,High CLV,At-Risk,162.0,5.0,Priority Retention — Personal Outreach + Discount
+1595,0.9498,Critical,Medium CLV,At-Risk,147.6,3.7,Offer Subscription — Email Campaign
+2938,0.9498,Critical,Medium CLV,At-Risk,39.0,4.3,Offer Subscription — Email Campaign
+3676,0.9498,Critical,Medium CLV,At-Risk,320.0,4.5,Offer Subscription — Email Campaign
+4876,0.9498,Critical,Medium CLV,At-Risk,65.0,3.7,Offer Subscription — Email Campaign
+4521,0.9498,Critical,High CLV,At-Risk,130.0,5.0,Priority Retention — Personal Outreach + Discount
+1092,0.9498,Critical,High CLV,At-Risk,360.0,4.7,Priority Retention — Personal Outreach + Discount
+3487,0.9498,Critical,High CLV,At-Risk,267.0,4.9,Priority Retention — Personal Outreach + Discount
+2598,0.9498,Critical,Medium CLV,At-Risk,25.0,4.4,Offer Subscription — Email Campaign
+1578,0.9498,Critical,Medium CLV,At-Risk,122.4,4.0,Offer Subscription — Email Campaign
+1697,0.9498,Critical,Low CLV,At-Risk,69.0,4.0,Offer Subscription — Email Campaign
+2688,0.9498,Critical,High CLV,At-Risk,300.0,3.6,Priority Retention — Personal Outreach + Discount
+2445,0.9498,Critical,High CLV,At-Risk,325.0,3.7,Priority Retention — Personal Outreach + Discount
+1569,0.9498,Critical,Medium CLV,At-Risk,136.8,4.6,Offer Subscription — Email Campaign
+3659,0.9498,Critical,High CLV,At-Risk,360.0,4.6,Priority Retention — Personal Outreach + Discount
+1923,0.9498,Critical,Medium CLV,At-Risk,189.0,4.6,Offer Subscription — Email Campaign
+3117,0.9498,Critical,High CLV,At-Risk,198.0,3.7,Priority Retention — Personal Outreach + Discount
+1519,0.9498,Critical,Medium CLV,At-Risk,65.7,4.1,Offer Subscription — Email Campaign
+1317,0.9498,Critical,Medium CLV,At-Risk,115.2,4.6,Offer Subscription — Email Campaign
+1929,0.9498,Critical,High CLV,At-Risk,460.0,3.7,Priority Retention — Personal Outreach + Discount
+5028,0.9498,Critical,Low CLV,At-Risk,58.5,3.7,Offer Subscription — Email Campaign
+2332,0.9498,Critical,High CLV,At-Risk,385.0,4.3,Priority Retention — Personal Outreach + Discount
+3537,0.9498,Critical,Medium CLV,At-Risk,84.0,4.5,Offer Subscription — Email Campaign
+4378,0.9498,Critical,High CLV,At-Risk,292.5,3.7,Priority Retention — Personal Outreach + Discount
+3259,0.9498,Critical,Medium CLV,At-Risk,51.0,4.3,Offer Subscription — Email Campaign
+1464,0.9498,Critical,Low CLV,At-Risk,88.2,4.9,Offer Subscription — Email Campaign
+2936,0.9498,Critical,Low CLV,At-Risk,54.0,4.6,Offer Subscription — Email Campaign
+4771,0.9498,Critical,High CLV,At-Risk,498.64,3.7,Priority Retention — Personal Outreach + Discount
+3663,0.9498,Critical,High CLV,At-Risk,320.0,4.9,Priority Retention — Personal Outreach + Discount
+1545,0.9498,Critical,High CLV,At-Risk,108.0,3.9,Priority Retention — Personal Outreach + Discount
+4464,0.9498,Critical,Medium CLV,At-Risk,58.5,3.7,Offer Subscription — Email Campaign
+4272,0.9472,Critical,Medium CLV,Loyal,234.0,2.0,Offer Subscription — Email Campaign
+4761,0.9472,Critical,Medium CLV,Loyal,260.0,1.0,Offer Subscription — Email Campaign
+4349,0.9472,Critical,High CLV,Loyal,292.5,1.0,Priority Retention — Personal Outreach + Discount
+1571,0.9453,Critical,Low CLV,At-Risk,184.5,4.8,Offer Subscription — Email Campaign
+1831,0.9453,Critical,Low CLV,At-Risk,400.0,4.8,Offer Subscription — Email Campaign
+3765,0.9453,Critical,Medium CLV,At-Risk,42.0,3.5,Offer Subscription — Email Campaign
+1354,0.9453,Critical,Low CLV,At-Risk,373.5,4.1,Offer Subscription — Email Campaign
+1463,0.9453,Critical,Low CLV,At-Risk,324.0,4.8,Offer Subscription — Email Campaign
+2451,0.9453,Critical,Low CLV,At-Risk,380.0,4.5,Offer Subscription — Email Campaign
+3880,0.9453,Critical,Low CLV,At-Risk,126.0,4.1,Offer Subscription — Email Campaign
+2074,0.9453,Critical,Low CLV,At-Risk,125.0,3.5,Offer Subscription — Email Campaign
+4587,0.9418,Critical,High CLV,Champion,2505.64,2.0,Priority Retention — Personal Outreach + Discount
+2647,0.9416,Critical,Low CLV,At-Risk,112.0,3.9,Offer Subscription — Email Campaign
+2945,0.9416,Critical,Low CLV,At-Risk,95.0,3.9,Offer Subscription — Email Campaign
+1559,0.9414,Critical,Low CLV,Loyal,270.0,3.5,Offer Subscription — Email Campaign
+1456,0.9412,Critical,Low CLV,At-Risk,213.3,4.9,Offer Subscription — Email Campaign
+1211,0.9412,Critical,Low CLV,At-Risk,280.8,4.1,Offer Subscription — Email Campaign
+4562,0.9412,Critical,Medium CLV,At-Risk,292.5,4.0,Offer Subscription — Email Campaign
+4849,0.9412,Critical,Medium CLV,At-Risk,175.5,5.0,Offer Subscription — Email Campaign
+2406,0.9412,Critical,Medium CLV,At-Risk,194.0,5.0,Offer Subscription — Email Campaign
+2338,0.9412,Critical,Medium CLV,At-Risk,228.0,3.6,Offer Subscription — Email Campaign
+2491,0.9412,Critical,Medium CLV,At-Risk,390.0,4.0,Offer Subscription — Email Campaign
+3671,0.9412,Critical,Low CLV,At-Risk,250.0,3.8,Offer Subscription — Email Campaign
+2946,0.9412,Critical,Low CLV,At-Risk,245.0,4.8,Offer Subscription — Email Campaign
+2007,0.9412,Critical,Low CLV,At-Risk,388.0,4.4,Offer Subscription — Email Campaign
+3643,0.9412,Critical,Low CLV,At-Risk,213.0,4.4,Offer Subscription — Email Campaign
+1562,0.9412,Critical,Medium CLV,At-Risk,171.0,3.8,Offer Subscription — Email Campaign
+4366,0.9412,Critical,Low CLV,At-Risk,130.0,3.7,Offer Subscription — Email Campaign
+1922,0.9412,Critical,Low CLV,At-Risk,144.0,3.5,Offer Subscription — Email Campaign
+1862,0.9408,Critical,Medium CLV,At-Risk,300.0,3.6,Offer Subscription — Email Campaign
+1834,0.9408,Critical,Medium CLV,At-Risk,159.0,4.5,Offer Subscription — Email Campaign
+2251,0.9408,Critical,Medium CLV,At-Risk,356.0,4.6,Offer Subscription — Email Campaign
+2149,0.9408,Critical,Medium CLV,At-Risk,45.0,4.6,Offer Subscription — Email Campaign
+2708,0.9408,Critical,High CLV,At-Risk,440.0,4.2,Priority Retention — Personal Outreach + Discount
+1712,0.9408,Critical,Medium CLV,At-Risk,186.0,4.7,Offer Subscription — Email Campaign
+3599,0.9408,Critical,High CLV,At-Risk,380.0,4.6,Priority Retention — Personal Outreach + Discount
+2462,0.9408,Critical,High CLV,At-Risk,258.0,4.8,Priority Retention — Personal Outreach + Discount
+1228,0.9408,Critical,Medium CLV,At-Risk,166.5,4.9,Offer Subscription — Email Campaign
+2219,0.9398,Critical,Low CLV,At-Risk,201.0,3.5,Offer Subscription — Email Campaign
+1358,0.9398,Critical,Low CLV,At-Risk,178.2,3.5,Offer Subscription — Email Campaign
+3737,0.9396,Critical,Low CLV,At-Risk,56.0,4.6,Offer Subscription — Email Campaign
+2532,0.9396,Critical,Low CLV,At-Risk,56.0,4.6,Offer Subscription — Email Campaign
+2683,0.9396,Critical,Low CLV,At-Risk,65.0,3.9,Offer Subscription — Email Campaign
+2596,0.9395,Critical,Medium CLV,At-Risk,112.0,3.2,Offer Subscription — Email Campaign
+2574,0.938,Critical,Low CLV,Loyal,360.0,4.4,Offer Subscription — Email Campaign
+3385,0.938,Critical,Low CLV,Loyal,120.0,3.8,Offer Subscription — Email Campaign
+3442,0.938,Critical,Low CLV,Loyal,384.0,4.1,Offer Subscription — Email Campaign
+1584,0.938,Critical,Low CLV,Loyal,414.0,4.3,Offer Subscription — Email Campaign
+2713,0.938,Critical,Low CLV,Loyal,380.0,4.6,Offer Subscription — Email Campaign
+2577,0.938,Critical,Low CLV,Loyal,200.0,4.2,Offer Subscription — Email Campaign
+2707,0.9374,Critical,Low CLV,Lost,40.0,3.1,Offer Subscription — Email Campaign
+2496,0.9374,Critical,Low CLV,Lost,74.0,3.1,Offer Subscription — Email Campaign
+3274,0.9374,Critical,Low CLV,Lost,45.0,2.6,Offer Subscription — Email Campaign
+1617,0.9374,Critical,Low CLV,Lost,36.9,3.4,Offer Subscription — Email Campaign
+1961,0.9374,Critical,Low CLV,Lost,72.0,3.3,Offer Subscription — Email Campaign
+3678,0.9374,Critical,Low CLV,Lost,30.0,2.8,Offer Subscription — Email Campaign
+1315,0.9374,Critical,Low CLV,Lost,60.3,3.4,Offer Subscription — Email Campaign
+1724,0.9374,Critical,Low CLV,Lost,40.0,3.3,Offer Subscription — Email Campaign
+2732,0.9374,Critical,Low CLV,Lost,33.0,2.5,Offer Subscription — Email Campaign
+3750,0.9374,Critical,Low CLV,Lost,95.0,2.9,Offer Subscription — Email Campaign
+2041,0.9374,Critical,Low CLV,Lost,25.0,2.9,Offer Subscription — Email Campaign
+3831,0.9374,Critical,Low CLV,Lost,81.0,3.0,Offer Subscription — Email Campaign
+1945,0.9374,Critical,Low CLV,Lost,45.0,2.7,Offer Subscription — Email Campaign
+3603,0.9374,Critical,Low CLV,Lost,36.0,3.3,Offer Subscription — Email Campaign
+3128,0.9374,Critical,Low CLV,Lost,94.0,3.4,Offer Subscription — Email Campaign
+2410,0.9374,Critical,Low CLV,Lost,74.0,3.0,Offer Subscription — Email Campaign
+3231,0.9374,Critical,Low CLV,Lost,98.0,2.5,Offer Subscription — Email Campaign
+3239,0.9374,Critical,Low CLV,Lost,84.0,3.4,Offer Subscription — Email Campaign
+1636,0.9374,Critical,Low CLV,Lost,64.8,3.2,Offer Subscription — Email Campaign
+2139,0.9374,Critical,Low CLV,Lost,84.0,2.8,Offer Subscription — Email Campaign
+1153,0.9373,Critical,Low CLV,At-Risk,88.2,4.0,Offer Subscription — Email Campaign
+2298,0.9373,Critical,Low CLV,At-Risk,83.0,4.7,Offer Subscription — Email Campaign
+2522,0.9373,Critical,Low CLV,At-Risk,66.0,4.4,Offer Subscription — Email Campaign
+3076,0.9365,Critical,Medium CLV,Loyal,450.0,3.6,Offer Subscription — Email Campaign
+4465,0.9365,Critical,High CLV,Loyal,198.9,3.7,Priority Retention — Personal Outreach + Discount
+4681,0.9353,Critical,High CLV,Champion,2567.32,2.0,Priority Retention — Personal Outreach + Discount
+3651,0.9353,Critical,Low CLV,Loyal,120.0,3.5,Offer Subscription — Email Campaign
+3558,0.9353,Critical,Low CLV,Loyal,130.0,4.9,Offer Subscription — Email Campaign
+3322,0.9353,Critical,Low CLV,Loyal,400.0,4.3,Offer Subscription — Email Campaign
+3409,0.9353,Critical,Low CLV,Loyal,360.0,4.4,Offer Subscription — Email Campaign
+4002,0.9353,Critical,High CLV,Champion,2313.82,2.0,Priority Retention — Personal Outreach + Discount
+1579,0.9353,Critical,Low CLV,Loyal,349.2,4.9,Offer Subscription — Email Campaign
+4546,0.9353,Critical,High CLV,Champion,5400.18,3.0,Priority Retention — Personal Outreach + Discount
+1726,0.9353,Critical,Low CLV,Lost,33.0,3.0,Offer Subscription — Email Campaign
+4365,0.9353,Critical,High CLV,Champion,2139.62,1.0,Priority Retention — Personal Outreach + Discount
+4342,0.9353,Critical,High CLV,Champion,3649.46,2.0,Priority Retention — Personal Outreach + Discount
+3232,0.9353,Critical,Low CLV,Loyal,388.0,4.4,Offer Subscription — Email Campaign
+3835,0.9353,Critical,Low CLV,Loyal,118.0,4.1,Offer Subscription — Email Campaign
+4284,0.9353,Critical,High CLV,Champion,3470.65,1.0,Priority Retention — Personal Outreach + Discount
+4839,0.9353,Critical,High CLV,Champion,2870.88,3.0,Priority Retention — Personal Outreach + Discount
+4084,0.9353,Critical,High CLV,Champion,2201.6,3.0,Priority Retention — Personal Outreach + Discount
+1066,0.9351,Critical,Low CLV,At-Risk,72.0,4.1,Offer Subscription — Email Campaign
+1876,0.9351,Critical,Low CLV,At-Risk,71.0,3.9,Offer Subscription — Email Campaign
+2342,0.9348,Critical,Low CLV,At-Risk,124.0,4.5,Offer Subscription — Email Campaign
+3223,0.9348,Critical,Low CLV,At-Risk,252.0,4.6,Offer Subscription — Email Campaign
+2662,0.9348,Critical,Low CLV,At-Risk,384.0,4.8,Offer Subscription — Email Campaign
+3512,0.9348,Critical,Low CLV,At-Risk,81.0,3.9,Offer Subscription — Email Campaign
+3083,0.9348,Critical,Low CLV,At-Risk,198.0,4.0,Offer Subscription — Email Campaign
+2378,0.9348,Critical,Low CLV,At-Risk,188.0,4.0,Offer Subscription — Email Campaign
+2631,0.9348,Critical,Low CLV,At-Risk,410.0,4.2,Offer Subscription — Email Campaign
+1940,0.9348,Critical,Low CLV,At-Risk,114.0,3.7,Offer Subscription — Email Campaign
+2125,0.9348,Critical,Low CLV,At-Risk,180.0,4.2,Offer Subscription — Email Campaign
+2339,0.9348,Critical,Low CLV,At-Risk,204.0,4.0,Offer Subscription — Email Campaign
+3672,0.9348,Critical,Low CLV,At-Risk,66.0,4.8,Offer Subscription — Email Campaign
+3432,0.9348,Critical,Low CLV,At-Risk,98.0,4.2,Offer Subscription — Email Campaign
+2285,0.9348,Critical,Low CLV,At-Risk,63.0,4.1,Offer Subscription — Email Campaign
+3460,0.9348,Critical,Low CLV,At-Risk,111.0,3.8,Offer Subscription — Email Campaign
+2253,0.9348,Critical,Medium CLV,At-Risk,480.0,3.9,Offer Subscription — Email Campaign
+1474,0.9348,Critical,Medium CLV,At-Risk,226.8,4.3,Offer Subscription — Email Campaign
+3062,0.9348,Critical,Low CLV,At-Risk,295.0,4.5,Offer Subscription — Email Campaign
+1401,0.9348,Critical,Low CLV,At-Risk,82.8,3.6,Offer Subscription — Email Campaign
+2138,0.9348,Critical,Low CLV,At-Risk,102.0,4.6,Offer Subscription — Email Campaign
+1647,0.9348,Critical,Medium CLV,At-Risk,277.2,3.7,Offer Subscription — Email Campaign
+3484,0.9348,Critical,Low CLV,At-Risk,148.0,3.9,Offer Subscription — Email Campaign
+3107,0.9348,Critical,Low CLV,At-Risk,285.0,4.7,Offer Subscription — Email Campaign
+2520,0.9348,Critical,Low CLV,At-Risk,270.0,4.9,Offer Subscription — Email Campaign
+1367,0.9347,Critical,Medium CLV,Loyal,180.0,3.1,Offer Subscription — Email Campaign
+3109,0.9347,Critical,Medium CLV,Loyal,276.0,3.2,Offer Subscription — Email Campaign
+4369,0.9347,Critical,Low CLV,Loyal,58.5,1.0,Offer Subscription — Email Campaign
+2002,0.9347,Critical,Medium CLV,Loyal,180.0,2.6,Offer Subscription — Email Campaign
+2561,0.9347,Critical,High CLV,Loyal,248.0,2.7,Priority Retention — Personal Outreach + Discount
+3477,0.9347,Critical,High CLV,Loyal,297.0,3.2,Priority Retention — Personal Outreach + Discount
+3168,0.9347,Critical,High CLV,Loyal,234.0,2.8,Priority Retention — Personal Outreach + Discount
+3296,0.9347,Critical,Medium CLV,Loyal,102.0,2.8,Offer Subscription — Email Campaign
+3423,0.9347,Critical,Low CLV,Loyal,91.0,3.2,Offer Subscription — Email Campaign
+2772,0.9347,Critical,Medium CLV,Loyal,156.0,3.1,Offer Subscription — Email Campaign
+2488,0.9347,Critical,Medium CLV,Loyal,84.0,3.0,Offer Subscription — Email Campaign
+3570,0.9347,Critical,Medium CLV,Loyal,94.0,3.3,Offer Subscription — Email Campaign
+1744,0.9347,Critical,High CLV,Loyal,216.0,3.3,Priority Retention — Personal Outreach + Discount
+3066,0.9347,Critical,High CLV,Loyal,295.0,2.8,Priority Retention — Personal Outreach + Discount
+1262,0.9347,Critical,Medium CLV,Loyal,26.1,2.8,Offer Subscription — Email Campaign
+1606,0.9347,Critical,Medium CLV,Loyal,41.4,3.4,Offer Subscription — Email Campaign
+3279,0.9347,Critical,High CLV,Loyal,140.0,3.3,Priority Retention — Personal Outreach + Discount
+1879,0.9347,Critical,Low CLV,Loyal,29.0,3.4,Offer Subscription — Email Campaign
+2820,0.9347,Critical,Low CLV,Loyal,27.0,3.0,Offer Subscription — Email Campaign
+2193,0.9347,Critical,Medium CLV,Loyal,140.0,3.2,Offer Subscription — Email Campaign
+3291,0.9347,Critical,Medium CLV,Loyal,246.0,3.1,Offer Subscription — Email Campaign
+1897,0.9347,Critical,Medium CLV,Loyal,51.0,2.9,Offer Subscription — Email Campaign
+3122,0.9347,Critical,High CLV,Loyal,152.0,2.6,Priority Retention — Personal Outreach + Discount
+1603,0.9347,Critical,Medium CLV,Loyal,129.6,2.8,Offer Subscription — Email Campaign
+1948,0.9347,Critical,Low CLV,Loyal,32.0,2.6,Offer Subscription — Email Campaign
+2584,0.9347,Critical,High CLV,Loyal,279.0,2.5,Priority Retention — Personal Outreach + Discount
+1227,0.9347,Critical,High CLV,Loyal,245.7,3.4,Priority Retention — Personal Outreach + Discount
+3645,0.9347,Critical,High CLV,Loyal,160.0,2.6,Priority Retention — Personal Outreach + Discount
+2220,0.9347,Critical,Medium CLV,Loyal,182.0,2.8,Offer Subscription — Email Campaign
+2042,0.9347,Critical,Medium CLV,Loyal,32.0,3.2,Offer Subscription — Email Campaign
+2884,0.9347,Critical,High CLV,Loyal,240.0,3.2,Priority Retention — Personal Outreach + Discount
+3420,0.9347,Critical,Medium CLV,Loyal,78.0,3.1,Offer Subscription — Email Campaign
+1811,0.9347,Critical,Medium CLV,Loyal,28.0,2.7,Offer Subscription — Email Campaign
+1810,0.9347,Critical,High CLV,Loyal,495.0,3.4,Priority Retention — Personal Outreach + Discount
+1332,0.9347,Critical,High CLV,Loyal,409.5,3.2,Priority Retention — Personal Outreach + Discount
+2898,0.9347,Critical,Medium CLV,Loyal,59.0,2.5,Offer Subscription — Email Campaign
+3333,0.9347,Critical,Medium CLV,Loyal,92.0,3.1,Offer Subscription — Email Campaign
+1898,0.9347,Critical,High CLV,Loyal,291.0,2.9,Priority Retention — Personal Outreach + Discount
+3106,0.9347,Critical,Medium CLV,Loyal,66.0,2.7,Offer Subscription — Email Campaign
+1297,0.9347,Critical,Medium CLV,Loyal,26.1,2.8,Offer Subscription — Email Campaign
+2045,0.9347,Critical,Medium CLV,Loyal,68.0,3.0,Offer Subscription — Email Campaign
+3581,0.9347,Critical,Medium CLV,Loyal,166.0,3.2,Offer Subscription — Email Campaign
+3686,0.9347,Critical,Medium CLV,Loyal,168.0,2.6,Offer Subscription — Email Campaign
+3329,0.9347,Critical,Medium CLV,Loyal,175.0,3.2,Offer Subscription — Email Campaign
+2765,0.9347,Critical,High CLV,Loyal,164.0,2.6,Priority Retention — Personal Outreach + Discount
+2509,0.9347,Critical,High CLV,Loyal,270.0,3.1,Priority Retention — Personal Outreach + Discount
+2492,0.9347,Critical,Low CLV,Loyal,47.0,2.5,Offer Subscription — Email Campaign
+3793,0.9347,Critical,Medium CLV,Loyal,116.0,2.6,Offer Subscription — Email Campaign
+1290,0.9347,Critical,Medium CLV,Loyal,43.2,2.9,Offer Subscription — Email Campaign
+1757,0.9347,Critical,High CLV,Loyal,275.0,2.8,Priority Retention — Personal Outreach + Discount
+3577,0.9347,Critical,Medium CLV,Loyal,48.0,3.0,Offer Subscription — Email Campaign
+1318,0.9347,Critical,Low CLV,Loyal,77.4,2.8,Offer Subscription — Email Campaign
+3304,0.9347,Critical,Medium CLV,Loyal,120.0,3.4,Offer Subscription — Email Campaign
+2939,0.9347,Critical,Medium CLV,Loyal,159.0,3.0,Offer Subscription — Email Campaign
+2180,0.9347,Critical,Medium CLV,Loyal,164.0,2.9,Offer Subscription — Email Campaign
+1723,0.9347,Critical,Medium CLV,Loyal,204.0,3.3,Offer Subscription — Email Campaign
+1126,0.9347,Critical,High CLV,Loyal,405.0,2.7,Priority Retention — Personal Outreach + Discount
+2013,0.9347,Critical,High CLV,Loyal,265.0,3.2,Priority Retention — Personal Outreach + Discount
+2727,0.9347,Critical,High CLV,Loyal,276.0,3.3,Priority Retention — Personal Outreach + Discount
+2178,0.9347,Critical,Medium CLV,Loyal,186.0,3.0,Offer Subscription — Email Campaign
+3889,0.9347,Critical,High CLV,Loyal,207.0,3.4,Priority Retention — Personal Outreach + Discount
+3882,0.9347,Critical,High CLV,Loyal,125.0,2.8,Priority Retention — Personal Outreach + Discount
+1255,0.9347,Critical,Medium CLV,Loyal,201.6,3.3,Offer Subscription — Email Campaign
+3281,0.9347,Critical,Low CLV,Loyal,285.0,2.7,Offer Subscription — Email Campaign
+1347,0.9347,Critical,High CLV,Loyal,245.7,3.0,Priority Retention — Personal Outreach + Discount
+2173,0.9347,Critical,High CLV,Loyal,267.0,2.8,Priority Retention — Personal Outreach + Discount
+3034,0.9347,Critical,Low CLV,Loyal,112.0,2.6,Offer Subscription — Email Campaign
+2307,0.9347,Critical,High CLV,Loyal,312.0,3.4,Priority Retention — Personal Outreach + Discount
+2974,0.9347,Critical,Medium CLV,Loyal,195.0,2.7,Offer Subscription — Email Campaign
+4181,0.9347,Critical,Medium CLV,Loyal,18.22,1.0,Offer Subscription — Email Campaign
+1589,0.9347,Critical,Low CLV,Loyal,43.2,3.2,Offer Subscription — Email Campaign
+2928,0.9347,Critical,Medium CLV,Loyal,72.0,2.7,Offer Subscription — Email Campaign
+3708,0.9347,Critical,High CLV,Loyal,316.0,3.4,Priority Retention — Personal Outreach + Discount
+2504,0.9347,Critical,High CLV,Loyal,385.0,2.5,Priority Retention — Personal Outreach + Discount
+1299,0.9347,Critical,Low CLV,Loyal,72.9,3.0,Offer Subscription — Email Campaign
+1161,0.9347,Critical,Medium CLV,Loyal,189.0,3.2,Offer Subscription — Email Campaign
+3118,0.9347,Critical,Medium CLV,Loyal,50.0,3.0,Offer Subscription — Email Campaign
+4306,0.9347,Critical,High CLV,Loyal,175.5,1.0,Priority Retention — Personal Outreach + Discount
+4947,0.9347,Critical,High CLV,Loyal,292.5,1.0,Priority Retention — Personal Outreach + Discount
+4674,0.9347,Critical,High CLV,Loyal,279.26,1.0,Priority Retention — Personal Outreach + Discount
+3388,0.9347,Critical,Medium CLV,Loyal,156.0,3.4,Offer Subscription — Email Campaign
+4533,0.9347,Critical,Medium CLV,Loyal,130.0,1.0,Offer Subscription — Email Campaign
+2854,0.9347,Critical,High CLV,Loyal,192.0,3.2,Priority Retention — Personal Outreach + Discount
+3689,0.9347,Critical,Medium CLV,Loyal,182.0,3.0,Offer Subscription — Email Campaign
+3624,0.9343,Critical,High CLV,Loyal,178.0,2.7,Priority Retention — Personal Outreach + Discount
+1213,0.9343,Critical,Medium CLV,Loyal,66.6,2.5,Offer Subscription — Email Campaign
+2116,0.9343,Critical,High CLV,Loyal,340.0,3.4,Priority Retention — Personal Outreach + Discount
+2484,0.9343,Critical,Medium CLV,Loyal,288.0,2.9,Offer Subscription — Email Campaign
+2434,0.9343,Critical,High CLV,Loyal,292.0,3.4,Priority Retention — Personal Outreach + Discount
+1149,0.9343,Critical,Medium CLV,Loyal,59.4,2.6,Offer Subscription — Email Campaign
+3803,0.9343,Critical,Low CLV,Loyal,72.0,3.2,Offer Subscription — Email Campaign
+3225,0.9343,Critical,Medium CLV,Loyal,240.0,2.7,Offer Subscription — Email Campaign
+3243,0.9343,Critical,Medium CLV,Loyal,74.0,2.8,Offer Subscription — Email Campaign
+2066,0.9343,Critical,Medium CLV,Loyal,120.0,2.9,Offer Subscription — Email Campaign
+2987,0.9343,Critical,Medium CLV,Loyal,255.0,3.3,Offer Subscription — Email Campaign
+2834,0.9343,Critical,Medium CLV,Loyal,168.0,3.3,Offer Subscription — Email Campaign
+1386,0.9343,Critical,Medium CLV,Loyal,115.2,2.6,Offer Subscription — Email Campaign
+3095,0.9343,Critical,High CLV,Loyal,236.0,2.7,Priority Retention — Personal Outreach + Discount
+2710,0.9343,Critical,Medium CLV,Loyal,54.0,2.9,Offer Subscription — Email Campaign
+1718,0.9343,Critical,Medium CLV,Loyal,100.0,2.9,Offer Subscription — Email Campaign
+3096,0.9343,Critical,Medium CLV,Loyal,159.0,3.4,Offer Subscription — Email Campaign
+1913,0.9343,Critical,Medium CLV,Loyal,168.0,3.4,Offer Subscription — Email Campaign
+2457,0.9343,Critical,Low CLV,Loyal,83.0,3.3,Offer Subscription — Email Campaign
+1197,0.9343,Critical,Medium CLV,Loyal,158.4,3.2,Offer Subscription — Email Campaign
+3636,0.9343,Critical,Medium CLV,Loyal,64.0,3.3,Offer Subscription — Email Campaign
+2610,0.9343,Critical,Medium CLV,Loyal,95.0,3.0,Offer Subscription — Email Campaign
+2071,0.9343,Critical,Low CLV,Loyal,88.0,3.1,Offer Subscription — Email Campaign
+3102,0.9343,Critical,High CLV,Loyal,246.0,2.7,Priority Retention — Personal Outreach + Discount
+2874,0.9343,Critical,Low CLV,Loyal,200.0,2.6,Offer Subscription — Email Campaign
+1199,0.9339,Critical,Low CLV,Loyal,44.1,3.9,Offer Subscription — Email Campaign
+2321,0.9339,Critical,Low CLV,Loyal,110.0,3.7,Offer Subscription — Email Campaign
+2248,0.9339,Critical,Low CLV,Loyal,74.0,4.4,Offer Subscription — Email Campaign
+1955,0.9339,Critical,Low CLV,Loyal,77.0,4.2,Offer Subscription — Email Campaign
+2637,0.9339,Critical,Low CLV,Loyal,40.0,4.2,Offer Subscription — Email Campaign
+3244,0.9339,Critical,Low CLV,Loyal,99.0,5.0,Offer Subscription — Email Campaign
+4484,0.9338,Critical,High CLV,Champion,4970.12,1.0,Priority Retention — Personal Outreach + Discount
+1280,0.9335,Critical,Medium CLV,Loyal,201.6,3.7,Offer Subscription — Email Campaign
+1416,0.9335,Critical,Low CLV,Loyal,162.0,3.7,Offer Subscription — Email Campaign
+2863,0.9335,Critical,Medium CLV,Loyal,300.0,4.7,Offer Subscription — Email Campaign
+1430,0.9335,Critical,Medium CLV,Loyal,171.0,4.7,Offer Subscription — Email Campaign
+1534,0.9335,Critical,Low CLV,Loyal,212.4,3.6,Offer Subscription — Email Campaign
+4127,0.9335,Critical,High CLV,Champion,3398.91,3.0,Priority Retention — Personal Outreach + Discount
+3020,0.9335,Critical,Low CLV,Loyal,176.0,3.9,Offer Subscription — Email Campaign
+2503,0.9335,Critical,Low CLV,Loyal,188.0,4.1,Offer Subscription — Email Campaign
+2261,0.9335,Critical,Low CLV,Loyal,164.0,4.9,Offer Subscription — Email Campaign
+3544,0.9335,Critical,Low CLV,Loyal,166.0,4.1,Offer Subscription — Email Campaign
+1323,0.9335,Critical,Low CLV,Loyal,266.4,4.0,Offer Subscription — Email Campaign
+1365,0.9335,Critical,Low CLV,Loyal,202.5,4.7,Offer Subscription — Email Campaign
+1509,0.9335,Critical,Low CLV,Loyal,151.2,4.4,Offer Subscription — Email Campaign
+4263,0.9335,Critical,High CLV,Loyal,325.0,4.0,Priority Retention — Personal Outreach + Discount
+1498,0.9335,Critical,Low CLV,Loyal,118.8,3.8,Offer Subscription — Email Campaign
+3559,0.9335,Critical,Medium CLV,Loyal,282.0,4.8,Offer Subscription — Email Campaign
+3299,0.9335,Critical,Low CLV,Loyal,292.0,3.5,Offer Subscription — Email Campaign
+2923,0.9335,Critical,Medium CLV,Loyal,340.0,3.5,Offer Subscription — Email Campaign
+1751,0.9332,Critical,Low CLV,Lost,85.0,3.1,Offer Subscription — Email Campaign
+1330,0.9321,Critical,Low CLV,Lost,56.7,3.3,Offer Subscription — Email Campaign
+2393,0.9321,Critical,Low CLV,Lost,124.0,2.6,Offer Subscription — Email Campaign
+1180,0.9321,Critical,Low CLV,Lost,29.7,2.8,Offer Subscription — Email Campaign
+2454,0.9321,Critical,Low CLV,Loyal,475.0,4.6,Offer Subscription — Email Campaign
+2315,0.9321,Critical,Low CLV,Loyal,380.0,4.4,Offer Subscription — Email Campaign
+2805,0.9321,Critical,Low CLV,Lost,76.0,2.8,Offer Subscription — Email Campaign
+2814,0.9321,Critical,Low CLV,Lost,100.0,3.3,Offer Subscription — Email Campaign
+3592,0.9321,Critical,Low CLV,Lost,89.0,3.2,Offer Subscription — Email Campaign
+3419,0.9321,Critical,Low CLV,Lost,90.0,2.8,Offer Subscription — Email Campaign
+1551,0.9321,Critical,Low CLV,Lost,70.2,2.8,Offer Subscription — Email Campaign
+3584,0.9321,Critical,Low CLV,Lost,77.0,2.7,Offer Subscription — Email Campaign
+2608,0.9321,Critical,Low CLV,Lost,180.0,3.1,Offer Subscription — Email Campaign
+3488,0.9321,Critical,Low CLV,Lost,48.0,2.9,Offer Subscription — Email Campaign
+1507,0.9321,Critical,Low CLV,Lost,81.0,3.0,Offer Subscription — Email Campaign
+2894,0.9321,Critical,Low CLV,Lost,100.0,3.1,Offer Subscription — Email Campaign
+2426,0.9321,Critical,Low CLV,Lost,245.0,3.0,Offer Subscription — Email Campaign
+1608,0.9321,Critical,Low CLV,Lost,64.8,2.7,Offer Subscription — Email Campaign
+2869,0.9321,Critical,Low CLV,Lost,98.0,2.6,Offer Subscription — Email Campaign
+3387,0.9321,Critical,Low CLV,Lost,186.0,2.6,Offer Subscription — Email Campaign
+3028,0.9321,Critical,Low CLV,Lost,130.0,2.8,Offer Subscription — Email Campaign
+3428,0.9321,Critical,Low CLV,Lost,190.0,2.5,Offer Subscription — Email Campaign
+1236,0.9321,Critical,Low CLV,Lost,99.0,3.0,Offer Subscription — Email Campaign
+2592,0.9321,Critical,Low CLV,Lost,122.0,3.3,Offer Subscription — Email Campaign
+3287,0.9316,Critical,Medium CLV,At-Risk,67.0,5.0,Offer Subscription — Email Campaign
+3779,0.9311,Critical,Low CLV,Lost,120.0,2.9,Offer Subscription — Email Campaign
+1096,0.9311,Critical,Low CLV,Lost,30.6,3.0,Offer Subscription — Email Campaign
+3736,0.9311,Critical,Low CLV,Lost,44.0,3.1,Offer Subscription — Email Campaign
+2474,0.9311,Critical,Low CLV,Lost,98.0,2.6,Offer Subscription — Email Campaign
+1083,0.9311,Critical,Low CLV,Lost,76.5,2.6,Offer Subscription — Email Campaign
+2047,0.9311,Critical,Low CLV,Lost,64.0,2.8,Offer Subscription — Email Campaign
+3595,0.9311,Critical,Low CLV,Lost,87.0,2.6,Offer Subscription — Email Campaign
+2860,0.9311,Critical,Low CLV,Lost,64.0,3.4,Offer Subscription — Email Campaign
+2507,0.931,Critical,Low CLV,Loyal,82.0,4.4,Offer Subscription — Email Campaign
+2924,0.931,Critical,Low CLV,Loyal,70.0,4.2,Offer Subscription — Email Campaign
+2292,0.931,Critical,Low CLV,Loyal,90.0,5.0,Offer Subscription — Email Campaign
+2422,0.931,Critical,Low CLV,Loyal,46.0,4.6,Offer Subscription — Email Campaign
+2960,0.931,Critical,Low CLV,Loyal,56.0,4.7,Offer Subscription — Email Campaign
+3403,0.931,Critical,Low CLV,Loyal,61.0,4.4,Offer Subscription — Email Campaign
+2593,0.931,Critical,Low CLV,Loyal,23.0,4.4,Offer Subscription — Email Campaign
+1062,0.931,Critical,Low CLV,Loyal,55.8,4.4,Offer Subscription — Email Campaign
+2955,0.931,Critical,Low CLV,Loyal,28.0,3.9,Offer Subscription — Email Campaign
+2365,0.931,Critical,Low CLV,Loyal,60.0,4.2,Offer Subscription — Email Campaign
+3652,0.931,Critical,Low CLV,Loyal,32.0,3.8,Offer Subscription — Email Campaign
+2033,0.931,Critical,Low CLV,Loyal,36.0,4.2,Offer Subscription — Email Campaign
+3615,0.931,Critical,Low CLV,Loyal,25.0,4.7,Offer Subscription — Email Campaign
+3320,0.931,Critical,Low CLV,Loyal,62.0,4.3,Offer Subscription — Email Campaign
+3734,0.9306,Critical,Low CLV,Loyal,290.0,4.7,Offer Subscription — Email Campaign
+3381,0.9306,Critical,Medium CLV,Loyal,260.0,3.8,Offer Subscription — Email Campaign
+2541,0.9306,Critical,Low CLV,Loyal,168.0,3.9,Offer Subscription — Email Campaign
+3456,0.9306,Critical,Low CLV,Loyal,267.0,4.7,Offer Subscription — Email Campaign
+1333,0.9306,Critical,Low CLV,Loyal,216.0,4.3,Offer Subscription — Email Campaign
+3785,0.9306,Critical,Low CLV,Loyal,212.0,4.5,Offer Subscription — Email Campaign
+4220,0.9306,Critical,High CLV,Loyal,325.0,3.7,Priority Retention — Personal Outreach + Discount
+2744,0.9306,Critical,Low CLV,Loyal,188.0,4.1,Offer Subscription — Email Campaign
+2226,0.9306,Critical,Low CLV,Loyal,320.0,4.8,Offer Subscription — Email Campaign
+3080,0.9306,Critical,Low CLV,Loyal,124.0,4.0,Offer Subscription — Email Campaign
+1710,0.9306,Critical,Medium CLV,Loyal,332.0,3.8,Offer Subscription — Email Campaign
+3126,0.9306,Critical,Medium CLV,Loyal,130.0,4.0,Offer Subscription — Email Campaign
+4894,0.9306,Critical,Medium CLV,Loyal,130.0,3.7,Offer Subscription — Email Campaign
+1843,0.9306,Critical,Low CLV,Loyal,390.0,4.4,Offer Subscription — Email Campaign
+1692,0.9306,Critical,Low CLV,Loyal,122.0,3.5,Offer Subscription — Email Campaign
+1823,0.9306,Critical,Low CLV,Loyal,255.0,4.4,Offer Subscription — Email Campaign
+2718,0.9306,Critical,Low CLV,Loyal,310.0,4.3,Offer Subscription — Email Campaign
+3431,0.9306,Critical,Low CLV,Loyal,146.0,4.2,Offer Subscription — Email Campaign
+2283,0.9306,Critical,Low CLV,Loyal,194.0,4.2,Offer Subscription — Email Campaign
+1408,0.9306,Critical,Medium CLV,Loyal,219.6,4.5,Offer Subscription — Email Campaign
+1376,0.9306,Critical,Low CLV,Loyal,139.5,4.1,Offer Subscription — Email Campaign
+3067,0.9306,Critical,Low CLV,Loyal,192.0,4.3,Offer Subscription — Email Campaign
+2583,0.9306,Critical,Low CLV,Loyal,490.0,3.6,Offer Subscription — Email Campaign
+2310,0.9306,Critical,Medium CLV,Loyal,190.0,5.0,Offer Subscription — Email Campaign
+3690,0.9306,Critical,Low CLV,Loyal,120.0,4.5,Offer Subscription — Email Campaign
+3722,0.9306,Critical,Medium CLV,Loyal,300.0,4.0,Offer Subscription — Email Campaign
+1306,0.9306,Critical,Low CLV,Loyal,252.0,4.5,Offer Subscription — Email Campaign
+1968,0.9306,Critical,High CLV,Loyal,324.0,3.7,Priority Retention — Personal Outreach + Discount
+3468,0.9306,Critical,High CLV,Loyal,180.0,5.0,Priority Retention — Personal Outreach + Discount
+1168,0.9306,Critical,Medium CLV,Loyal,373.5,3.6,Offer Subscription — Email Campaign
+1324,0.9306,Critical,Medium CLV,Loyal,223.2,4.6,Offer Subscription — Email Campaign
+3260,0.9306,Critical,Medium CLV,Loyal,285.0,3.7,Offer Subscription — Email Campaign
+1305,0.9306,Critical,Low CLV,Loyal,170.1,4.0,Offer Subscription — Email Campaign
+1711,0.9306,Critical,Low CLV,Loyal,118.0,3.8,Offer Subscription — Email Campaign
+2669,0.9306,Critical,Low CLV,Loyal,150.0,4.8,Offer Subscription — Email Campaign
+1215,0.9306,Critical,Low CLV,Loyal,218.7,3.8,Offer Subscription — Email Campaign
+4955,0.9306,Critical,Low CLV,Loyal,195.0,3.7,Offer Subscription — Email Campaign
+3091,0.9306,Critical,Low CLV,Loyal,180.0,4.9,Offer Subscription — Email Campaign
+2564,0.9306,Critical,Low CLV,Loyal,162.0,4.5,Offer Subscription — Email Campaign
+2510,0.9306,Critical,Low CLV,Loyal,192.0,4.4,Offer Subscription — Email Campaign
+1214,0.9306,Critical,Medium CLV,Loyal,140.4,3.7,Offer Subscription — Email Campaign
+3527,0.9306,Critical,High CLV,Loyal,396.0,3.8,Priority Retention — Personal Outreach + Discount
+3834,0.9306,Critical,Low CLV,Loyal,279.0,4.6,Offer Subscription — Email Campaign
+3446,0.9306,Critical,Low CLV,Loyal,174.0,4.9,Offer Subscription — Email Campaign
+4257,0.9302,Critical,High CLV,At-Risk,325.0,3.7,Priority Retention — Personal Outreach + Discount
+4358,0.9302,Critical,Low CLV,At-Risk,130.0,3.7,Re-engagement — Loyalty Points Offer
+67,0.9302,Critical,Low CLV,At-Risk,169.2,4.7,Re-engagement — Loyalty Points Offer
+1541,0.9291,Critical,Medium CLV,Loyal,256.5,2.9,Offer Subscription — Email Campaign
+2725,0.9291,Critical,High CLV,Loyal,455.0,2.5,Priority Retention — Personal Outreach + Discount
+2614,0.9291,Critical,Medium CLV,Loyal,264.0,2.9,Offer Subscription — Email Campaign
+2980,0.9291,Critical,High CLV,Loyal,455.0,2.6,Priority Retention — Personal Outreach + Discount
+5081,0.9291,Critical,High CLV,Loyal,1103.56,3.0,Priority Retention — Personal Outreach + Discount
+3751,0.9291,Critical,High CLV,Loyal,440.0,3.1,Priority Retention — Personal Outreach + Discount
+2548,0.9291,Critical,High CLV,Loyal,388.0,3.2,Priority Retention — Personal Outreach + Discount
+1776,0.9291,Critical,High CLV,Loyal,235.0,3.3,Priority Retention — Personal Outreach + Discount
+1226,0.9291,Critical,High CLV,Loyal,436.5,2.6,Priority Retention — Personal Outreach + Discount
+2786,0.9291,Critical,Medium CLV,Loyal,240.0,2.9,Offer Subscription — Email Campaign
+3328,0.929,Critical,Low CLV,Loyal,64.0,4.1,Offer Subscription — Email Campaign
+2241,0.929,Critical,Low CLV,Loyal,71.0,4.3,Offer Subscription — Email Campaign
+1705,0.929,Critical,Low CLV,Loyal,80.0,3.9,Offer Subscription — Email Campaign
+2633,0.929,Critical,Medium CLV,Loyal,81.0,5.0,Offer Subscription — Email Campaign
+4179,0.9289,Critical,High CLV,Champion,2146.28,3.0,Priority Retention — Personal Outreach + Discount
+2212,0.9287,Critical,Low CLV,Lost,89.0,3.2,Offer Subscription — Email Campaign
+2121,0.9287,Critical,Low CLV,Lost,196.0,3.1,Offer Subscription — Email Campaign
+1413,0.9287,Critical,Low CLV,Lost,360.0,2.6,Offer Subscription — Email Campaign
+3391,0.9287,Critical,Low CLV,Lost,140.0,3.0,Offer Subscription — Email Campaign
+2545,0.9287,Critical,Low CLV,Lost,140.0,2.5,Offer Subscription — Email Campaign
+1737,0.9287,Critical,Low CLV,Lost,305.0,2.6,Offer Subscription — Email Campaign
+1959,0.9287,Critical,Low CLV,Lost,134.0,2.7,Offer Subscription — Email Campaign
+1400,0.9287,Critical,Low CLV,Lost,364.5,3.1,Offer Subscription — Email Campaign
+1836,0.9287,Critical,Low CLV,Lost,150.0,3.2,Offer Subscription — Email Campaign
+2876,0.9287,Critical,High CLV,Loyal,324.0,2.6,Priority Retention — Personal Outreach + Discount
+1524,0.9287,Critical,Low CLV,Lost,158.4,3.3,Offer Subscription — Email Campaign
+2280,0.9287,Critical,Low CLV,Lost,268.0,2.9,Offer Subscription — Email Campaign
+2222,0.9287,Critical,Low CLV,Lost,264.0,3.0,Offer Subscription — Email Campaign
+1657,0.9287,Critical,Low CLV,Lost,189.0,2.6,Offer Subscription — Email Campaign
+2968,0.9287,Critical,Low CLV,Lost,108.0,3.4,Offer Subscription — Email Campaign
+3818,0.9287,Critical,Low CLV,Lost,182.0,2.6,Offer Subscription — Email Campaign
+3099,0.9287,Critical,Low CLV,Lost,320.0,3.3,Offer Subscription — Email Campaign
+3717,0.9287,Critical,Low CLV,Lost,265.0,3.4,Offer Subscription — Email Campaign
+3021,0.9287,Critical,Low CLV,Lost,324.0,2.8,Offer Subscription — Email Campaign
+1417,0.9287,Critical,Low CLV,Lost,151.2,3.4,Offer Subscription — Email Campaign
+3228,0.9287,Critical,Low CLV,Lost,276.0,2.7,Offer Subscription — Email Campaign
+2428,0.9287,Critical,Low CLV,Lost,78.0,3.3,Offer Subscription — Email Campaign
+3642,0.9287,Critical,Low CLV,Lost,225.0,2.7,Offer Subscription — Email Campaign
+3628,0.9287,Critical,Low CLV,Lost,162.0,3.3,Offer Subscription — Email Campaign
+1667,0.9287,Critical,Low CLV,Lost,115.2,3.1,Offer Subscription — Email Campaign
+1150,0.9287,Critical,Low CLV,Lost,189.0,3.3,Offer Subscription — Email Campaign
+2926,0.9287,Critical,Low CLV,Lost,182.0,2.8,Offer Subscription — Email Campaign
+3797,0.9287,Critical,Low CLV,Lost,324.0,3.2,Offer Subscription — Email Campaign
+2694,0.9287,Critical,Low CLV,Lost,140.0,2.6,Offer Subscription — Email Campaign
+2297,0.9287,Critical,Low CLV,Lost,176.0,2.5,Offer Subscription — Email Campaign
+2360,0.9287,Critical,Low CLV,Lost,162.0,3.3,Offer Subscription — Email Campaign
+5087,0.9282,Critical,High CLV,Champion,4004.01,3.0,Priority Retention — Personal Outreach + Discount
+4916,0.9282,Critical,High CLV,Champion,5928.8,2.0,Priority Retention — Personal Outreach + Discount
+2437,0.9281,Critical,Low CLV,Lost,48.0,2.7,Offer Subscription — Email Campaign
+2287,0.9281,Critical,Medium CLV,Lost,152.0,2.5,Offer Subscription — Email Campaign
+1962,0.9275,Critical,Low CLV,Lost,177.0,2.6,Offer Subscription — Email Campaign
+1312,0.9271,Critical,Medium CLV,Loyal,391.5,4.2,Offer Subscription — Email Campaign
+2950,0.9271,Critical,Medium CLV,Loyal,465.0,3.8,Offer Subscription — Email Campaign
+1411,0.9271,Critical,High CLV,Loyal,334.8,4.0,Priority Retention — Personal Outreach + Discount
+2812,0.9271,Critical,High CLV,Loyal,445.0,3.7,Priority Retention — Personal Outreach + Discount
+2269,0.9268,Critical,Medium CLV,At-Risk,78.0,2.7,Offer Subscription — Email Campaign
+1343,0.9268,Critical,Low CLV,At-Risk,193.5,3.4,Offer Subscription — Email Campaign
+2674,0.9268,Critical,Low CLV,At-Risk,42.0,2.6,Offer Subscription — Email Campaign
+2892,0.9268,Critical,Medium CLV,At-Risk,219.0,2.5,Offer Subscription — Email Campaign
+3695,0.9268,Critical,Medium CLV,At-Risk,123.0,2.6,Offer Subscription — Email Campaign
+1486,0.9268,Critical,High CLV,At-Risk,252.0,3.4,Priority Retention — Personal Outreach + Discount
+2658,0.9268,Critical,Medium CLV,At-Risk,81.0,2.7,Offer Subscription — Email Campaign
+3365,0.9268,Critical,Medium CLV,At-Risk,66.0,3.2,Offer Subscription — Email Campaign
+2337,0.9268,Critical,High CLV,At-Risk,282.0,3.1,Priority Retention — Personal Outreach + Discount
+1675,0.9268,Critical,Medium CLV,At-Risk,252.0,3.2,Offer Subscription — Email Campaign
+3680,0.9268,Critical,High CLV,At-Risk,273.0,2.5,Priority Retention — Personal Outreach + Discount
+3474,0.9268,Critical,Medium CLV,At-Risk,40.0,2.5,Offer Subscription — Email Campaign
+3276,0.9268,Critical,High CLV,At-Risk,352.0,2.6,Priority Retention — Personal Outreach + Discount
+2048,0.9263,Critical,Low CLV,Lost,410.0,3.1,Offer Subscription — Email Campaign
+4146,0.9263,Critical,Low CLV,Lost,175.5,3.0,Offer Subscription — Email Campaign
+3397,0.926,Critical,Medium CLV,Loyal,37.0,5.0,Offer Subscription — Email Campaign
+2587,0.926,Critical,Low CLV,Loyal,84.0,4.6,Offer Subscription — Email Campaign
+1253,0.926,Critical,Low CLV,Loyal,36.9,4.0,Offer Subscription — Email Campaign
+2389,0.926,Critical,Low CLV,Loyal,68.0,4.1,Offer Subscription — Email Campaign
+4048,0.926,Critical,Medium CLV,Loyal,58.5,3.7,Offer Subscription — Email Campaign
+1345,0.926,Critical,Low CLV,Loyal,99.9,4.9,Offer Subscription — Email Campaign
+3609,0.926,Critical,Low CLV,Loyal,56.0,4.3,Offer Subscription — Email Campaign
+4130,0.926,Critical,Low CLV,Loyal,39.59,3.7,Offer Subscription — Email Campaign
+3755,0.926,Critical,Low CLV,Loyal,41.0,4.4,Offer Subscription — Email Campaign
+2317,0.926,Critical,Low CLV,Loyal,117.0,3.8,Offer Subscription — Email Campaign
+2638,0.926,Critical,Low CLV,Loyal,69.0,3.7,Offer Subscription — Email Campaign
+2258,0.926,Critical,Low CLV,Loyal,96.0,4.2,Offer Subscription — Email Campaign
+1453,0.926,Critical,Low CLV,Loyal,112.5,4.7,Offer Subscription — Email Campaign
+1979,0.926,Critical,Low CLV,Loyal,78.0,3.8,Offer Subscription — Email Campaign
+3070,0.926,Critical,Low CLV,Loyal,73.0,4.6,Offer Subscription — Email Campaign
+1704,0.926,Critical,Low CLV,Loyal,66.0,4.0,Offer Subscription — Email Campaign
+1170,0.926,Critical,Low CLV,Loyal,84.6,4.5,Offer Subscription — Email Campaign
+3373,0.926,Critical,Low CLV,Loyal,75.0,4.6,Offer Subscription — Email Campaign
+1146,0.9253,Critical,Low CLV,Lost,240.3,3.0,Offer Subscription — Email Campaign
+2114,0.9253,Critical,Low CLV,Lost,80.0,2.7,Offer Subscription — Email Campaign
+1188,0.922,Critical,Low CLV,Lost,160.2,3.0,Offer Subscription — Email Campaign
+2967,0.922,Critical,Medium CLV,Lost,147.0,2.8,Offer Subscription — Email Campaign
+1750,0.922,Critical,Medium CLV,Lost,210.0,3.2,Offer Subscription — Email Campaign
+2829,0.922,Critical,Low CLV,Lost,166.0,2.6,Offer Subscription — Email Campaign
+1494,0.922,Critical,Low CLV,Lost,39.6,2.7,Offer Subscription — Email Campaign
+3347,0.9216,Critical,Low CLV,Lost,495.0,3.4,Offer Subscription — Email Campaign
+831,0.9211,Critical,Medium CLV,At-Risk,342.0,4.2,Re-engagement — Loyalty Points Offer
+10,0.9211,Critical,Low CLV,At-Risk,139.5,4.8,Re-engagement — Loyalty Points Offer
+93,0.9211,Critical,Low CLV,At-Risk,391.5,4.4,Re-engagement — Loyalty Points Offer
+620,0.9211,Critical,Low CLV,At-Risk,153.0,4.6,Re-engagement — Loyalty Points Offer
+4632,0.9211,Critical,High CLV,At-Risk,359.35,4.0,Priority Retention — Personal Outreach + Discount
+718,0.9211,Critical,Low CLV,At-Risk,324.0,4.2,Re-engagement — Loyalty Points Offer
+356,0.9211,Critical,Low CLV,At-Risk,151.2,4.1,Re-engagement — Loyalty Points Offer
+627,0.9211,Critical,High CLV,At-Risk,355.5,3.9,Priority Retention — Personal Outreach + Discount
+789,0.9211,Critical,Medium CLV,At-Risk,229.5,3.8,Re-engagement — Loyalty Points Offer
+520,0.9211,Critical,Low CLV,At-Risk,145.8,4.4,Re-engagement — Loyalty Points Offer
+594,0.9211,Critical,Low CLV,At-Risk,157.5,4.4,Re-engagement — Loyalty Points Offer
+353,0.9211,Critical,Low CLV,At-Risk,127.8,4.9,Re-engagement — Loyalty Points Offer
+875,0.9211,Critical,Low CLV,At-Risk,234.0,4.4,Re-engagement — Loyalty Points Offer
+420,0.9211,Critical,High CLV,At-Risk,327.6,3.7,Priority Retention — Personal Outreach + Discount
+448,0.9211,Critical,Low CLV,At-Risk,147.6,3.6,Re-engagement — Loyalty Points Offer
+385,0.9211,Critical,Low CLV,At-Risk,148.5,4.5,Re-engagement — Loyalty Points Offer
+605,0.9211,Critical,Low CLV,At-Risk,331.2,4.4,Re-engagement — Loyalty Points Offer
+299,0.9211,Critical,Low CLV,At-Risk,143.1,4.0,Re-engagement — Loyalty Points Offer
+222,0.9211,Critical,Low CLV,At-Risk,306.0,4.4,Re-engagement — Loyalty Points Offer
+337,0.9211,Critical,Low CLV,At-Risk,291.6,4.4,Re-engagement — Loyalty Points Offer
+4268,0.9211,Critical,High CLV,At-Risk,292.5,3.7,Priority Retention — Personal Outreach + Discount
+406,0.9211,Critical,Low CLV,At-Risk,199.8,3.8,Re-engagement — Loyalty Points Offer
+265,0.9211,Critical,High CLV,At-Risk,351.0,3.9,Priority Retention — Personal Outreach + Discount
+384,0.9211,Critical,High CLV,At-Risk,346.5,3.7,Priority Retention — Personal Outreach + Discount
+1023,0.9211,Critical,Low CLV,At-Risk,184.5,4.9,Re-engagement — Loyalty Points Offer
+307,0.9211,Critical,Low CLV,At-Risk,132.3,3.6,Re-engagement — Loyalty Points Offer
+583,0.9211,Critical,Low CLV,At-Risk,277.2,4.9,Re-engagement — Loyalty Points Offer
+1025,0.9211,Critical,Low CLV,At-Risk,178.2,3.5,Re-engagement — Loyalty Points Offer
+696,0.9211,Critical,Low CLV,At-Risk,120.6,3.7,Re-engagement — Loyalty Points Offer
+535,0.9211,Critical,Low CLV,At-Risk,324.0,4.5,Re-engagement — Loyalty Points Offer
+753,0.9211,Critical,Low CLV,At-Risk,306.0,4.2,Re-engagement — Loyalty Points Offer
+621,0.9211,Critical,Low CLV,At-Risk,160.2,3.7,Re-engagement — Loyalty Points Offer
+4422,0.9211,Critical,Medium CLV,At-Risk,612.04,3.7,Re-engagement — Loyalty Points Offer
+949,0.9211,Critical,Medium CLV,At-Risk,405.0,4.9,Re-engagement — Loyalty Points Offer
+834,0.9211,Critical,Medium CLV,At-Risk,244.8,3.5,Re-engagement — Loyalty Points Offer
+603,0.9211,Critical,Low CLV,At-Risk,208.8,4.2,Re-engagement — Loyalty Points Offer
+112,0.9211,Critical,Medium CLV,At-Risk,270.0,5.0,Re-engagement — Loyalty Points Offer
+2621,0.9209,Critical,Medium CLV,Lost,115.0,3.0,Offer Subscription — Email Campaign
+1093,0.9208,Critical,Low CLV,At-Risk,45.0,4.1,Offer Subscription — Email Campaign
+1081,0.9208,Critical,Low CLV,At-Risk,53.1,3.8,Offer Subscription — Email Campaign
+4485,0.9204,Critical,Medium CLV,Loyal,282.95,2.0,Offer Subscription — Email Campaign
+4951,0.9204,Critical,High CLV,Loyal,195.0,1.0,Priority Retention — Personal Outreach + Discount
+1108,0.9204,Critical,Medium CLV,Loyal,55.8,2.8,Offer Subscription — Email Campaign
+4573,0.9187,Critical,High CLV,Champion,3892.08,3.7,Priority Retention — Personal Outreach + Discount
+3092,0.9182,Critical,Medium CLV,Lost,243.0,3.4,Offer Subscription — Email Campaign
+1275,0.9182,Critical,Medium CLV,Lost,262.8,3.1,Offer Subscription — Email Campaign
+3282,0.9182,Critical,High CLV,Lost,345.0,3.1,Priority Retention — Personal Outreach + Discount
+3886,0.9182,Critical,Medium CLV,Lost,256.0,3.2,Offer Subscription — Email Campaign
+3089,0.9182,Critical,Low CLV,Lost,320.0,3.3,Offer Subscription — Email Campaign
+2698,0.9182,Critical,Medium CLV,Lost,208.0,3.2,Offer Subscription — Email Campaign
+3166,0.9182,Critical,Medium CLV,Lost,368.0,3.0,Offer Subscription — Email Campaign
+1921,0.9182,Critical,Medium CLV,Lost,252.0,2.8,Offer Subscription — Email Campaign
+2385,0.9182,Critical,Low CLV,Lost,140.0,3.3,Offer Subscription — Email Campaign
+3060,0.9182,Critical,High CLV,Lost,355.0,3.2,Priority Retention — Personal Outreach + Discount
+1270,0.9182,Critical,Medium CLV,Lost,238.5,3.0,Offer Subscription — Email Campaign
+1443,0.9182,Critical,High CLV,Lost,331.2,2.8,Priority Retention — Personal Outreach + Discount
+3152,0.9182,Critical,Medium CLV,Lost,192.0,3.1,Offer Subscription — Email Campaign
+1538,0.9182,Critical,Medium CLV,Lost,240.3,3.2,Offer Subscription — Email Campaign
+2567,0.9182,Critical,Medium CLV,Lost,190.0,3.3,Offer Subscription — Email Campaign
+3273,0.9182,Critical,Medium CLV,Lost,297.0,3.1,Offer Subscription — Email Campaign
+3849,0.9182,Critical,Medium CLV,Lost,240.0,3.0,Offer Subscription — Email Campaign
+2412,0.9182,Critical,Medium CLV,Lost,384.0,2.7,Offer Subscription — Email Campaign
+3331,0.9182,Critical,High CLV,Lost,384.0,3.2,Priority Retention — Personal Outreach + Discount
+2331,0.9182,Critical,Medium CLV,Lost,252.0,2.9,Offer Subscription — Email Campaign
+1892,0.9182,Critical,Medium CLV,Lost,370.0,2.6,Offer Subscription — Email Campaign
+1901,0.9182,Critical,Medium CLV,Lost,255.0,3.3,Offer Subscription — Email Campaign
+1942,0.9182,Critical,High CLV,Lost,396.0,3.3,Priority Retention — Personal Outreach + Discount
+2160,0.9182,Critical,Low CLV,Lost,232.0,3.0,Offer Subscription — Email Campaign
+5010,0.9182,Critical,High CLV,Champion,4789.26,3.0,Priority Retention — Personal Outreach + Discount
+1219,0.9182,Critical,Medium CLV,Lost,355.5,3.1,Offer Subscription — Email Campaign
+8,0.918,Critical,High CLV,At-Risk,122.4,3.2,Priority Retention — Personal Outreach + Discount
+391,0.9178,Critical,Low CLV,Loyal,319.5,3.2,Re-engagement — Loyalty Points Offer
+28,0.916,Critical,Low CLV,At-Risk,50.4,5.0,Re-engagement — Loyalty Points Offer
+411,0.916,Critical,Low CLV,At-Risk,46.8,4.8,Re-engagement — Loyalty Points Offer
+1045,0.916,Critical,Low CLV,At-Risk,81.0,4.4,Re-engagement — Loyalty Points Offer
+4812,0.916,Critical,Medium CLV,At-Risk,117.0,5.0,Re-engagement — Loyalty Points Offer
+471,0.916,Critical,Low CLV,At-Risk,113.4,4.6,Re-engagement — Loyalty Points Offer
+1008,0.916,Critical,Low CLV,At-Risk,111.6,4.8,Re-engagement — Loyalty Points Offer
+446,0.916,Critical,Low CLV,At-Risk,104.4,4.9,Re-engagement — Loyalty Points Offer
+749,0.916,Critical,Low CLV,At-Risk,105.3,3.9,Re-engagement — Loyalty Points Offer
+791,0.916,Critical,Low CLV,At-Risk,33.3,4.9,Re-engagement — Loyalty Points Offer
+876,0.916,Critical,Low CLV,At-Risk,105.3,4.1,Re-engagement — Loyalty Points Offer
+946,0.916,Critical,Low CLV,At-Risk,34.2,4.1,Re-engagement — Loyalty Points Offer
+4717,0.916,Critical,Low CLV,At-Risk,117.0,4.0,Re-engagement — Loyalty Points Offer
+376,0.916,Critical,Low CLV,At-Risk,115.2,4.4,Re-engagement — Loyalty Points Offer
+958,0.916,Critical,Low CLV,At-Risk,20.7,4.7,Re-engagement — Loyalty Points Offer
+658,0.916,Critical,Low CLV,At-Risk,72.0,4.3,Re-engagement — Loyalty Points Offer
+880,0.916,Critical,Low CLV,At-Risk,68.4,4.1,Re-engagement — Loyalty Points Offer
+473,0.916,Critical,Low CLV,At-Risk,70.2,3.9,Re-engagement — Loyalty Points Offer
+966,0.916,Critical,Low CLV,At-Risk,99.0,5.0,Re-engagement — Loyalty Points Offer
+250,0.916,Critical,Low CLV,At-Risk,42.3,4.2,Re-engagement — Loyalty Points Offer
+213,0.916,Critical,Low CLV,At-Risk,75.6,4.2,Re-engagement — Loyalty Points Offer
+775,0.916,Critical,Low CLV,At-Risk,82.8,3.5,Re-engagement — Loyalty Points Offer
+524,0.916,Critical,Low CLV,At-Risk,36.0,4.9,Re-engagement — Loyalty Points Offer
+3250,0.9154,Critical,High CLV,Lost,332.0,3.4,Priority Retention — Personal Outreach + Discount
+4690,0.9152,Critical,High CLV,Champion,4488.4,3.7,Priority Retention — Personal Outreach + Discount
+5013,0.9152,Critical,High CLV,Champion,3878.28,3.7,Priority Retention — Personal Outreach + Discount
+4526,0.9152,Critical,High CLV,Champion,3409.56,3.7,Priority Retention — Personal Outreach + Discount
+5048,0.9152,Critical,High CLV,Champion,4320.86,3.7,Priority Retention — Personal Outreach + Discount
+4859,0.9143,Critical,High CLV,Champion,5110.2,3.0,Priority Retention — Personal Outreach + Discount
+1567,0.9116,Critical,Medium CLV,At-Risk,178.2,3.0,Offer Subscription — Email Campaign
+1943,0.9116,Critical,Low CLV,At-Risk,28.0,3.4,Offer Subscription — Email Campaign
+1086,0.9116,Critical,High CLV,At-Risk,306.0,3.0,Priority Retention — Personal Outreach + Discount
+2523,0.9116,Critical,High CLV,At-Risk,106.0,2.5,Priority Retention — Personal Outreach + Discount
+1539,0.9116,Critical,High CLV,At-Risk,175.5,3.2,Priority Retention — Personal Outreach + Discount
+5090,0.9116,Critical,Medium CLV,At-Risk,58.5,2.0,Offer Subscription — Email Campaign
+2091,0.9116,Critical,Medium CLV,At-Risk,142.0,3.4,Offer Subscription — Email Campaign
+3246,0.9116,Critical,High CLV,At-Risk,380.0,3.2,Priority Retention — Personal Outreach + Discount
+3100,0.9116,Critical,Medium CLV,At-Risk,196.0,2.9,Offer Subscription — Email Campaign
+4554,0.9116,Critical,Low CLV,At-Risk,292.5,3.0,Offer Subscription — Email Campaign
+1600,0.9116,Critical,Medium CLV,At-Risk,243.0,2.8,Offer Subscription — Email Campaign
+2723,0.9116,Critical,High CLV,At-Risk,415.0,2.8,Priority Retention — Personal Outreach + Discount
+1288,0.9116,Critical,Medium CLV,At-Risk,100.8,3.4,Offer Subscription — Email Campaign
+3418,0.9116,Critical,Medium CLV,At-Risk,70.0,2.9,Offer Subscription — Email Campaign
+2717,0.9116,Critical,High CLV,At-Risk,120.0,2.7,Priority Retention — Personal Outreach + Discount
+1615,0.9116,Critical,Medium CLV,At-Risk,147.6,3.4,Offer Subscription — Email Campaign
+3197,0.9116,Critical,Medium CLV,At-Risk,118.0,2.8,Offer Subscription — Email Campaign
+1920,0.9116,Critical,High CLV,At-Risk,224.0,3.1,Priority Retention — Personal Outreach + Discount
+3054,0.9116,Critical,Low CLV,At-Risk,91.0,3.2,Offer Subscription — Email Campaign
+2017,0.9116,Critical,Medium CLV,At-Risk,188.0,3.4,Offer Subscription — Email Campaign
+4100,0.9111,Critical,High CLV,Champion,3944.63,5.0,Priority Retention — Personal Outreach + Discount
+4236,0.911,Critical,Medium CLV,Lost,234.0,2.0,Offer Subscription — Email Campaign
+4611,0.911,Critical,Medium CLV,Lost,175.5,1.0,Offer Subscription — Email Campaign
+3774,0.911,Critical,Low CLV,Lost,60.0,3.5,Offer Subscription — Email Campaign
+4395,0.911,Critical,High CLV,Lost,418.6,1.0,Priority Retention — Personal Outreach + Discount
+3350,0.9101,Critical,Medium CLV,Lost,316.0,2.8,Offer Subscription — Email Campaign
+3714,0.9101,Critical,Medium CLV,Lost,435.0,2.6,Offer Subscription — Email Campaign
+4303,0.9101,Critical,High CLV,Lost,1773.48,3.0,Priority Retention — Personal Outreach + Discount
+1996,0.9101,Critical,High CLV,Lost,320.0,3.0,Priority Retention — Personal Outreach + Discount
+413,0.9098,Critical,Low CLV,At-Risk,333.0,3.1,Re-engagement — Loyalty Points Offer
+790,0.9092,Critical,Medium CLV,At-Risk,75.6,2.7,Service Recovery — Follow-up Call
+38,0.9092,Critical,High CLV,At-Risk,162.0,2.8,Priority Retention — Personal Outreach + Discount
+867,0.9092,Critical,Medium CLV,At-Risk,310.5,2.7,Service Recovery — Follow-up Call
+158,0.9092,Critical,Medium CLV,At-Risk,61.2,3.0,Re-engagement — Loyalty Points Offer
+965,0.9092,Critical,Medium CLV,At-Risk,183.6,2.6,Service Recovery — Follow-up Call
+703,0.9092,Critical,High CLV,At-Risk,127.8,3.4,Priority Retention — Personal Outreach + Discount
+4312,0.9092,Critical,High CLV,At-Risk,873.88,1.0,Priority Retention — Personal Outreach + Discount
+1028,0.9092,Critical,Medium CLV,At-Risk,162.0,2.8,Service Recovery — Follow-up Call
+16,0.9092,Critical,Medium CLV,At-Risk,145.8,2.8,Service Recovery — Follow-up Call
+211,0.9092,Critical,Medium CLV,At-Risk,99.0,3.0,Re-engagement — Loyalty Points Offer
+329,0.9092,Critical,High CLV,At-Risk,135.0,2.8,Priority Retention — Personal Outreach + Discount
+266,0.9092,Critical,Medium CLV,At-Risk,53.1,3.2,Re-engagement — Loyalty Points Offer
+220,0.9092,Critical,High CLV,At-Risk,316.8,3.0,Priority Retention — Personal Outreach + Discount
+4739,0.9092,Critical,Medium CLV,At-Risk,65.0,1.0,Service Recovery — Follow-up Call
+349,0.9092,Critical,Medium CLV,At-Risk,53.1,2.7,Service Recovery — Follow-up Call
+4477,0.9092,Critical,Medium CLV,At-Risk,234.0,3.0,Re-engagement — Loyalty Points Offer
+595,0.9092,Critical,High CLV,At-Risk,373.5,2.5,Priority Retention — Personal Outreach + Discount
+169,0.9092,Critical,Medium CLV,At-Risk,144.0,3.0,Re-engagement — Loyalty Points Offer
+270,0.9092,Critical,Medium CLV,At-Risk,198.0,3.3,Re-engagement — Loyalty Points Offer
+700,0.9092,Critical,High CLV,At-Risk,165.6,2.6,Priority Retention — Personal Outreach + Discount
+903,0.9092,Critical,Medium CLV,At-Risk,158.4,2.8,Service Recovery — Follow-up Call
+150,0.9092,Critical,Low CLV,At-Risk,68.4,3.2,Re-engagement — Loyalty Points Offer
+782,0.9092,Critical,Medium CLV,At-Risk,118.8,3.0,Re-engagement — Loyalty Points Offer
+2,0.9092,Critical,Medium CLV,At-Risk,288.0,3.1,Re-engagement — Loyalty Points Offer
+165,0.9092,Critical,High CLV,At-Risk,234.0,2.6,Priority Retention — Personal Outreach + Discount
+4917,0.9092,Critical,High CLV,At-Risk,362.49,3.0,Priority Retention — Personal Outreach + Discount
+643,0.9092,Critical,Medium CLV,At-Risk,22.5,2.8,Service Recovery — Follow-up Call
+455,0.9092,Critical,Medium CLV,At-Risk,174.6,3.2,Re-engagement — Loyalty Points Offer
+4941,0.9092,Critical,High CLV,At-Risk,183.75,1.0,Priority Retention — Personal Outreach + Discount
+189,0.9092,Critical,Medium CLV,At-Risk,238.5,3.1,Re-engagement — Loyalty Points Offer
+188,0.9092,Critical,Medium CLV,At-Risk,169.2,3.3,Re-engagement — Loyalty Points Offer
+4420,0.9084,Critical,Medium CLV,Loyal,260.0,3.0,Re-engagement — Loyalty Points Offer
+204,0.9075,Critical,High CLV,At-Risk,136.8,3.2,Priority Retention — Personal Outreach + Discount
+721,0.9075,Critical,High CLV,At-Risk,223.2,3.4,Priority Retention — Personal Outreach + Discount
+835,0.9075,Critical,High CLV,At-Risk,320.4,3.1,Priority Retention — Personal Outreach + Discount
+288,0.9075,Critical,Medium CLV,At-Risk,99.9,3.4,Re-engagement — Loyalty Points Offer
+709,0.9075,Critical,Medium CLV,At-Risk,135.0,3.4,Re-engagement — Loyalty Points Offer
+451,0.9075,Critical,Low CLV,At-Risk,94.5,2.7,Service Recovery — Follow-up Call
+4097,0.9075,Critical,Medium CLV,At-Risk,234.0,3.0,Re-engagement — Loyalty Points Offer
+517,0.9075,Critical,Medium CLV,At-Risk,110.7,2.8,Service Recovery — Follow-up Call
+598,0.9075,Critical,Medium CLV,At-Risk,62.1,3.4,Re-engagement — Loyalty Points Offer
+368,0.9075,Critical,Medium CLV,At-Risk,72.0,2.8,Service Recovery — Follow-up Call
+852,0.9075,Critical,High CLV,At-Risk,387.0,2.9,Priority Retention — Personal Outreach + Discount
+4600,0.9069,Critical,High CLV,Champion,2628.92,2.0,Priority Retention — Personal Outreach + Discount
+4209,0.9069,Critical,High CLV,Champion,2672.91,2.0,Priority Retention — Personal Outreach + Discount
+4108,0.9045,Critical,High CLV,Champion,3807.76,3.7,Priority Retention — Personal Outreach + Discount
+4814,0.9039,Critical,High CLV,Champion,3263.9,3.7,Priority Retention — Personal Outreach + Discount
+4700,0.9039,Critical,High CLV,Champion,2307.82,3.7,Priority Retention — Personal Outreach + Discount
+2461,0.9039,Critical,Medium CLV,Lost,108.0,4.0,Offer Subscription — Email Campaign
+2809,0.9039,Critical,Low CLV,Lost,186.0,3.9,Offer Subscription — Email Campaign
+4828,0.9039,Critical,High CLV,Champion,4745.52,5.0,Priority Retention — Personal Outreach + Discount
+2409,0.9039,Critical,Low CLV,Lost,165.0,4.2,Offer Subscription — Email Campaign
+1165,0.9039,Critical,Low CLV,Lost,172.8,4.2,Offer Subscription — Email Campaign
+1660,0.9039,Critical,Low CLV,Lost,66.6,3.9,Offer Subscription — Email Campaign
+3277,0.9039,Critical,Low CLV,Lost,198.0,4.0,Offer Subscription — Email Campaign
+1546,0.9039,Critical,Low CLV,Lost,154.8,4.9,Offer Subscription — Email Campaign
+2030,0.9039,Critical,Low CLV,Lost,23.0,4.6,Offer Subscription — Email Campaign
+3545,0.9039,Critical,Low CLV,Lost,165.0,3.6,Offer Subscription — Email Campaign
+2236,0.9039,Critical,Low CLV,Lost,164.0,4.5,Offer Subscription — Email Campaign
+2871,0.9039,Critical,Low CLV,Lost,136.0,4.8,Offer Subscription — Email Campaign
+1272,0.9039,Critical,Medium CLV,Lost,153.9,4.3,Offer Subscription — Email Campaign
+2394,0.9039,Critical,Low CLV,Lost,291.0,5.0,Offer Subscription — Email Campaign
+2760,0.9039,Critical,Low CLV,Lost,59.0,3.9,Offer Subscription — Email Campaign
+4417,0.9039,Critical,High CLV,Champion,2072.12,3.7,Priority Retention — Personal Outreach + Discount
+4020,0.9039,Critical,High CLV,Champion,2245.16,3.7,Priority Retention — Personal Outreach + Discount
+2154,0.9039,Critical,Low CLV,Lost,94.0,4.2,Offer Subscription — Email Campaign
+1159,0.9039,Critical,Low CLV,Lost,80.1,4.0,Offer Subscription — Email Campaign
+3556,0.9039,Critical,Low CLV,Lost,69.0,4.6,Offer Subscription — Email Campaign
+4151,0.9002,Critical,High CLV,Champion,3737.48,1.0,Priority Retention — Personal Outreach + Discount
+4660,0.9002,Critical,High CLV,Champion,1885.12,1.0,Priority Retention — Personal Outreach + Discount
+2911,0.9002,Critical,Medium CLV,Lost,32.0,2.9,Offer Subscription — Email Campaign
+3549,0.9002,Critical,Medium CLV,Lost,74.0,3.0,Offer Subscription — Email Campaign
+4937,0.9002,Critical,High CLV,Champion,3828.11,3.0,Priority Retention — Personal Outreach + Discount
+3209,0.9002,Critical,High CLV,Lost,90.0,3.3,Priority Retention — Personal Outreach + Discount
+5054,0.9002,Critical,High CLV,Champion,2988.06,3.0,Priority Retention — Personal Outreach + Discount
+2752,0.9002,Critical,Medium CLV,Lost,104.0,3.1,Offer Subscription — Email Campaign
+1151,0.9002,Critical,Medium CLV,Lost,97.2,2.7,Offer Subscription — Email Campaign
+3384,0.9002,Critical,Medium CLV,Lost,43.0,2.6,Offer Subscription — Email Campaign
+1397,0.9002,Critical,Medium CLV,Lost,108.0,3.0,Offer Subscription — Email Campaign
+1949,0.9002,Critical,High CLV,Lost,148.0,3.1,Priority Retention — Personal Outreach + Discount
+1784,0.9002,Critical,Medium CLV,Lost,49.0,3.3,Offer Subscription — Email Campaign
+3894,0.9002,Critical,Medium CLV,Lost,64.0,3.3,Offer Subscription — Email Campaign
+1677,0.9002,Critical,High CLV,Lost,198.0,3.1,Priority Retention — Personal Outreach + Discount
+1380,0.9002,Critical,Medium CLV,Lost,57.6,2.8,Offer Subscription — Email Campaign
+4160,0.9002,Critical,High CLV,Champion,3792.93,2.0,Priority Retention — Personal Outreach + Discount
+960,0.9001,Critical,High CLV,At-Risk,356.4,2.6,Priority Retention — Personal Outreach + Discount
+551,0.9001,Critical,High CLV,At-Risk,167.4,3.3,Priority Retention — Personal Outreach + Discount
+871,0.9001,Critical,High CLV,At-Risk,297.0,2.5,Priority Retention — Personal Outreach + Discount
+956,0.9001,Critical,Medium CLV,At-Risk,202.5,3.4,Re-engagement — Loyalty Points Offer
+1039,0.9001,Critical,High CLV,At-Risk,133.2,3.0,Priority Retention — Personal Outreach + Discount
+774,0.9001,Critical,Medium CLV,At-Risk,151.2,2.6,Service Recovery — Follow-up Call
+4423,0.9001,Critical,High CLV,At-Risk,195.0,2.0,Priority Retention — Personal Outreach + Discount
+4355,0.8992,Critical,High CLV,Lost,1757.5500000000002,4.0,Priority Retention — Personal Outreach + Discount
+1758,0.8992,Critical,Medium CLV,Lost,282.0,3.6,Offer Subscription — Email Campaign
+4592,0.8992,Critical,High CLV,Lost,525.74,5.0,Priority Retention — Personal Outreach + Discount
+4613,0.8992,Critical,High CLV,Champion,2373.08,3.7,Priority Retention — Personal Outreach + Discount
+2166,0.8992,Critical,Low CLV,Lost,275.0,4.2,Offer Subscription — Email Campaign
+694,0.8986,Critical,Low CLV,Potential,140.4,3.1,Re-engagement — Loyalty Points Offer
+381,0.8982,Critical,High CLV,At-Risk,248.4,3.0,Priority Retention — Personal Outreach + Discount
+1049,0.8982,Critical,Medium CLV,At-Risk,138.6,2.7,Service Recovery — Follow-up Call
+5007,0.8944,Critical,High CLV,Champion,2823.96,3.0,Priority Retention — Personal Outreach + Discount
+4361,0.8935,Critical,Low CLV,Potential,214.99,2.0,Service Recovery — Follow-up Call
+611,0.893,Critical,Low CLV,Potential,64.8,2.5,Service Recovery — Follow-up Call
+203,0.893,Critical,Low CLV,Potential,171.0,2.7,Service Recovery — Follow-up Call
+4821,0.8923,Critical,Medium CLV,Potential,234.0,1.0,Service Recovery — Follow-up Call
+2075,0.892,Critical,High CLV,Lost,159.0,3.1,Priority Retention — Personal Outreach + Discount
+1339,0.892,Critical,High CLV,Lost,229.5,2.6,Priority Retention — Personal Outreach + Discount
+1124,0.892,Critical,Medium CLV,Lost,301.5,2.5,Offer Subscription — Email Campaign
+2663,0.892,Critical,High CLV,Lost,392.0,2.8,Priority Retention — Personal Outreach + Discount
+4017,0.892,Critical,High CLV,Champion,3453.25,1.0,Priority Retention — Personal Outreach + Discount
+4140,0.892,Critical,High CLV,Champion,2563.92,1.0,Priority Retention — Personal Outreach + Discount
+3402,0.892,Critical,High CLV,Lost,213.0,3.4,Priority Retention — Personal Outreach + Discount
+1075,0.892,Critical,High CLV,Lost,255.6,2.6,Priority Retention — Personal Outreach + Discount
+3050,0.892,Critical,High CLV,Lost,240.0,3.0,Priority Retention — Personal Outreach + Discount
+3860,0.892,Critical,High CLV,Lost,352.0,3.0,Priority Retention — Personal Outreach + Discount
+1522,0.892,Critical,High CLV,Lost,159.3,2.7,Priority Retention — Personal Outreach + Discount
+343,0.886,Critical,Low CLV,Potential,32.4,2.6,Service Recovery — Follow-up Call
+4637,0.886,Critical,Low CLV,Potential,65.0,2.0,Service Recovery — Follow-up Call
+747,0.886,Critical,Low CLV,Potential,121.5,2.5,Service Recovery — Follow-up Call
+149,0.886,Critical,Medium CLV,Potential,324.0,2.6,Service Recovery — Follow-up Call
+4255,0.886,Critical,High CLV,Lost,325.0,1.0,Priority Retention — Personal Outreach + Discount
+507,0.886,Critical,Low CLV,Potential,108.0,2.7,Service Recovery — Follow-up Call
+4248,0.8859,Critical,High CLV,Potential,2011.84,3.0,Priority Retention — Personal Outreach + Discount
+4099,0.8858,Critical,High CLV,Champion,3794.18,5.0,Priority Retention — Personal Outreach + Discount
+151,0.8839,Critical,Low CLV,At-Risk,172.8,4.9,Re-engagement — Loyalty Points Offer
+106,0.8839,Critical,Low CLV,At-Risk,432.0,3.6,Re-engagement — Loyalty Points Offer
+4556,0.8818,Critical,High CLV,Champion,2963.4,3.0,Priority Retention — Personal Outreach + Discount
+438,0.8818,Critical,Low CLV,Lost,45.0,2.6,Service Recovery — Follow-up Call
+4944,0.8818,Critical,High CLV,Champion,5059.3,2.0,Priority Retention — Personal Outreach + Discount
+4079,0.8818,Critical,High CLV,Champion,3884.03,1.0,Priority Retention — Personal Outreach + Discount
+4390,0.8811,Critical,Medium CLV,Potential,195.0,1.0,Service Recovery — Follow-up Call
+5,0.8811,Critical,Low CLV,Potential,132.3,2.7,Service Recovery — Follow-up Call
+518,0.8811,Critical,Low CLV,Potential,88.2,2.7,Service Recovery — Follow-up Call
+252,0.8811,Critical,Low CLV,Potential,137.7,2.5,Service Recovery — Follow-up Call
+4157,0.8811,Critical,Medium CLV,Potential,54.51,1.0,Service Recovery — Follow-up Call
+4362,0.8811,Critical,Medium CLV,Potential,117.0,1.0,Service Recovery — Follow-up Call
+4269,0.8811,Critical,High CLV,Potential,533.74,1.0,Priority Retention — Personal Outreach + Discount
+177,0.8811,Critical,Medium CLV,Potential,291.6,2.7,Service Recovery — Follow-up Call
+914,0.8811,Critical,Low CLV,Potential,126.9,2.6,Service Recovery — Follow-up Call
+82,0.8811,Critical,High CLV,Potential,345.6,2.6,Priority Retention — Personal Outreach + Discount
+1052,0.8811,Critical,Low CLV,Potential,47.7,2.6,Service Recovery — Follow-up Call
+872,0.8811,Critical,Low CLV,Potential,37.8,2.6,Service Recovery — Follow-up Call
+296,0.8811,Critical,Low CLV,Potential,113.4,2.7,Service Recovery — Follow-up Call
+4264,0.8811,Critical,High CLV,Potential,292.5,2.0,Priority Retention — Personal Outreach + Discount
+668,0.8811,Critical,Low CLV,Potential,136.8,2.6,Service Recovery — Follow-up Call
+191,0.88,Critical,Low CLV,Potential,315.0,3.0,Re-engagement — Loyalty Points Offer
+4003,0.8797,Critical,High CLV,Champion,5135.9,3.0,Priority Retention — Personal Outreach + Discount
+825,0.8793,Critical,Low CLV,Potential,84.6,3.0,Re-engagement — Loyalty Points Offer
+858,0.8793,Critical,Medium CLV,Potential,162.0,3.0,Re-engagement — Loyalty Points Offer
+1038,0.8793,Critical,Low CLV,Lost,45.0,3.4,Re-engagement — Loyalty Points Offer
+463,0.8793,Critical,Low CLV,Lost,291.6,3.3,Re-engagement — Loyalty Points Offer
+7,0.8793,Critical,Medium CLV,Potential,382.5,3.2,Re-engagement — Loyalty Points Offer
+383,0.8793,Critical,Medium CLV,Potential,136.8,3.2,Re-engagement — Loyalty Points Offer
+56,0.8793,Critical,Low CLV,Potential,50.4,3.0,Re-engagement — Loyalty Points Offer
+4193,0.8788,Critical,High CLV,Champion,4463.68,3.7,Priority Retention — Personal Outreach + Discount
+4570,0.8788,Critical,High CLV,Champion,5378.7,3.7,Priority Retention — Personal Outreach + Discount
+5061,0.8788,Critical,High CLV,Champion,4097.48,3.7,Priority Retention — Personal Outreach + Discount
+882,0.8785,Critical,Low CLV,Loyal,274.5,2.7,Service Recovery — Follow-up Call
+537,0.8766,Critical,Low CLV,At-Risk,75.6,4.4,Re-engagement — Loyalty Points Offer
+5051,0.8759,Critical,Low CLV,Loyal,325.0,3.0,Re-engagement — Loyalty Points Offer
+4507,0.8751,Critical,Low CLV,At-Risk,175.5,3.7,Re-engagement — Loyalty Points Offer
+398,0.8749,Critical,Low CLV,Potential,207.0,3.0,Re-engagement — Loyalty Points Offer
+730,0.8749,Critical,Low CLV,Potential,252.0,3.2,Re-engagement — Loyalty Points Offer
+504,0.8749,Critical,Low CLV,Potential,43.2,3.2,Re-engagement — Loyalty Points Offer
+929,0.8741,Critical,Low CLV,Potential,99.9,3.4,Re-engagement — Loyalty Points Offer
+72,0.8741,Critical,Low CLV,Potential,172.8,2.9,Service Recovery — Follow-up Call
+604,0.8741,Critical,Low CLV,Potential,82.8,3.4,Re-engagement — Loyalty Points Offer
+187,0.8741,Critical,Low CLV,Potential,50.4,2.9,Service Recovery — Follow-up Call
+423,0.8741,Critical,Medium CLV,Potential,265.5,3.1,Re-engagement — Loyalty Points Offer
+490,0.8741,Critical,Low CLV,Potential,153.0,3.2,Re-engagement — Loyalty Points Offer
+210,0.8741,Critical,Medium CLV,Potential,436.5,3.2,Re-engagement — Loyalty Points Offer
+593,0.8741,Critical,Low CLV,Potential,26.1,3.2,Re-engagement — Loyalty Points Offer
+737,0.8741,Critical,Low CLV,Potential,52.2,2.9,Service Recovery — Follow-up Call
+4874,0.8741,Critical,Medium CLV,Potential,615.29,3.0,Re-engagement — Loyalty Points Offer
+679,0.8741,Critical,High CLV,Potential,333.0,3.3,Priority Retention — Personal Outreach + Discount
+541,0.8741,Critical,Low CLV,Potential,133.2,3.1,Re-engagement — Loyalty Points Offer
+667,0.8741,Critical,Low CLV,Potential,93.6,3.1,Re-engagement — Loyalty Points Offer
+4966,0.8741,Critical,High CLV,Potential,774.93,3.0,Priority Retention — Personal Outreach + Discount
+1050,0.8741,Critical,Low CLV,Potential,118.8,2.8,Service Recovery — Follow-up Call
+901,0.8741,Critical,Low CLV,Lost,88.2,3.3,Re-engagement — Loyalty Points Offer
+673,0.8741,Critical,Low CLV,Potential,95.4,3.3,Re-engagement — Loyalty Points Offer
+174,0.8741,Critical,Low CLV,Potential,82.8,3.4,Re-engagement — Loyalty Points Offer
+332,0.8741,Critical,Medium CLV,Potential,441.0,3.3,Re-engagement — Loyalty Points Offer
+5023,0.8712,Critical,High CLV,Champion,2044.56,5.0,Priority Retention — Personal Outreach + Discount
+676,0.87,Critical,Low CLV,Loyal,154.8,2.6,Service Recovery — Follow-up Call
+389,0.87,Critical,Low CLV,Loyal,295.2,2.7,Service Recovery — Follow-up Call
+308,0.8657,Critical,Low CLV,Loyal,144.0,3.2,Re-engagement — Loyalty Points Offer
+768,0.8654,Critical,Low CLV,Loyal,138.6,2.5,Service Recovery — Follow-up Call
+941,0.8654,Critical,Low CLV,Loyal,158.4,2.6,Service Recovery — Follow-up Call
+582,0.8654,Critical,Low CLV,Loyal,180.0,2.7,Service Recovery — Follow-up Call
+260,0.8625,Critical,Medium CLV,Loyal,256.5,2.9,Service Recovery — Follow-up Call
+938,0.862,Critical,Low CLV,Loyal,86.4,2.7,Service Recovery — Follow-up Call
+840,0.862,Critical,Low CLV,Loyal,111.6,2.6,Service Recovery — Follow-up Call
+766,0.8577,Critical,Low CLV,Loyal,445.5,3.0,Re-engagement — Loyalty Points Offer
+4254,0.8577,Critical,Medium CLV,Loyal,888.11,3.0,Re-engagement — Loyalty Points Offer
+814,0.8577,Critical,Low CLV,Loyal,202.5,2.9,Service Recovery — Follow-up Call
+259,0.8577,Critical,Medium CLV,Loyal,333.0,2.8,Service Recovery — Follow-up Call
+483,0.8571,Critical,Low CLV,Loyal,37.8,2.5,Service Recovery — Follow-up Call
+475,0.8571,Critical,Low CLV,Loyal,68.4,2.6,Service Recovery — Follow-up Call
+117,0.856,Critical,Low CLV,Loyal,154.8,3.4,Re-engagement — Loyalty Points Offer
+554,0.856,Critical,Low CLV,Loyal,212.4,3.2,Re-engagement — Loyalty Points Offer
+899,0.8531,Critical,Low CLV,At-Risk,189.0,3.5,Re-engagement — Loyalty Points Offer
+912,0.8531,Critical,Low CLV,Loyal,133.2,2.8,Service Recovery — Follow-up Call
+771,0.8514,Critical,Low CLV,Loyal,145.8,3.3,Re-engagement — Loyalty Points Offer
+751,0.8514,Critical,Medium CLV,Loyal,342.0,3.4,Re-engagement — Loyalty Points Offer
+589,0.849,High,Low CLV,Loyal,54.0,3.0,Re-engagement — Loyalty Points Offer
+315,0.8473,High,Low CLV,Loyal,86.4,3.3,Re-engagement — Loyalty Points Offer
+284,0.8473,High,Low CLV,Loyal,27.0,3.2,Re-engagement — Loyalty Points Offer
+226,0.8473,High,Low CLV,Loyal,79.2,3.2,Re-engagement — Loyalty Points Offer
+170,0.8425,High,Low CLV,Loyal,81.0,3.3,Re-engagement — Loyalty Points Offer
+824,0.8304,High,Low CLV,Loyal,24.3,2.5,Service Recovery — Follow-up Call
+4867,0.8163,High,High CLV,Champion,2783.24,3.7,Priority Retention — Personal Outreach + Discount
+523,0.8128,High,Medium CLV,Potential,396.0,2.5,Service Recovery — Follow-up Call
+382,0.8074,High,Low CLV,Loyal,67.5,3.4,Re-engagement — Loyalty Points Offer
+4882,0.7989,High,High CLV,Champion,5327.73,3.7,Priority Retention — Personal Outreach + Discount
+4804,0.7989,High,High CLV,Champion,4597.78,4.0,Priority Retention — Personal Outreach + Discount
